@@ -2,9 +2,9 @@
 
 A 3D internship game set in a wheel factory. It runs in the browser, on phone or desktop, in English and Turkish.
 
-**[Play it here](https://gecginserhat.github.io/bottleneck-the-intern/)**
+**[Play it here](https://bottleneck-the-intern.vercel.app/)**
 
-[![The factory: casting press, machining, paint booth and shipping](docs/cover.jpg)](https://gecginserhat.github.io/bottleneck-the-intern/)
+[![The factory: casting press, machining, paint booth and shipping](docs/cover.jpg)](https://bottleneck-the-intern.vercel.app/)
 
 You are the new engineering intern and the line is losing money. Every week you work in one unit and solve one problem:
 
