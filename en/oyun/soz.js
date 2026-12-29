@@ -1,0 +1,2 @@
+// Generated. English plural rules: 1 wheels -> 1 wheel.
+export const DIL = 'en', cogul = s => s.replace(/(?<![\d.,:\-#])1 ((?:[a-z]+ )?)(wheels|minutes|units|days|mails|times|cycles|questions|rows|findings|problems|pallets|seconds|rejects|orders|batches|changes|stops|trips|amps|inserts|degrees|microns|starts|points|intervals|drums|proposals|sources)\b/g, (_, a, b) => '1 ' + a + (b === 'batches' ? 'batch' : b.slice(0, -1)));

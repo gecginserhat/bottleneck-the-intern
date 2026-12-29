@@ -1,0 +1,1368 @@
+{
+ "id": "enerji",
+ "birim": "Enerji ve pano",
+ "surum": 1,
+ "tohum": 313,
+ "firma": "Yeldere Jant",
+ "hedef": 138,
+ "netDakika": 480,
+ "katki": 850,
+ "gunler": [
+  "30 Mart Pazartesi",
+  "31 Mart Salı",
+  "1 Nisan Çarşamba",
+  "2 Nisan Perşembe",
+  "3 Nisan Cuma"
+ ],
+ "ilkDakika": 30,
+ "karsilama": "Bu hafta enerji ve pano tarafındasın, yöneticin yine Kenan Avcı. Döküm panosunun şalteri gün içinde defalarca atıyor, pres her seferinde yeniden ısınmayı bekliyor.",
+ "sureler": {
+  "gozlem": 30,
+  "olcum": 60,
+  "konusma": 20,
+  "kayit": 30,
+  "hesap": 10,
+  "mail": 15,
+  "danisman": 10
+ },
+ "takvim": [
+  {
+   "gun": 1,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Ekiple tanışma"
+  },
+  {
+   "gun": 1,
+   "dk": 420,
+   "sure": 45,
+   "ad": "Pano güvenliği ve kilitleme eğitimi"
+  },
+  {
+   "gun": 2,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah elektrik toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah elektrik toplantısı"
+  },
+  {
+   "gun": 4,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah elektrik toplantısı"
+  },
+  {
+   "gun": 5,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah elektrik toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 390,
+   "sure": 60,
+   "ad": "Topraklama ölçümüne eşlik"
+  }
+ ],
+ "ayar": {
+  "hiz": [
+   0.85,
+   1,
+   1,
+   1
+  ],
+  "robot": [
+   1,
+   1.3,
+   1,
+   1
+  ],
+  "asinma": [
+   0,
+   0.003,
+   0.002,
+   0.002
+  ],
+  "akim": {
+   "ocak": 230,
+   "ocakAc": 24,
+   "ocakKapa": 15,
+   "komp": 90,
+   "kompAc": 18,
+   "kompKapa": 85,
+   "kalkis": 2.4,
+   "kalkisSure": 0.8,
+   "pres": 45,
+   "sinir": 400,
+   "ana": 450,
+   "sure": [
+    42,
+    66
+   ],
+   "kilit": false
+  }
+ },
+ "gecmis": [
+  {
+   "gun": "23 Mar Pzt"
+  },
+  {
+   "gun": "24 Mar Sal"
+  },
+  {
+   "gun": "25 Mar Çar"
+  },
+  {
+   "gun": "26 Mar Per"
+  },
+  {
+   "gun": "27 Mar Cum"
+  }
+ ],
+ "durumAd": {
+  "ariza": "Şalter attı"
+ },
+ "ilkIstasyon": 0,
+ "sorun": [
+  {
+   "id": "fatura",
+   "metin": "Dökümün elektrik faturası çok yüksek."
+  },
+  {
+   "id": "kalip",
+   "metin": "Pres kalıbı sık sık sıkışıyor."
+  },
+  {
+   "id": "salter",
+   "metin": "Döküm panosunun şalteri gün içinde sık atıyor, hat günde 138 jantı bulamıyor."
+  }
+ ],
+ "dogruSorun": "salter",
+ "nedenler": [
+  {
+   "id": "bozuk",
+   "ad": "Şalter bozuk, boş yere atıyor"
+  },
+  {
+   "id": "cakisma",
+   "ad": "Kompresör, ocak ısıtırken kalkınca akım sınırı aşılıyor"
+  },
+  {
+   "id": "kacak",
+   "ad": "Ocağın ısıtıcısında kaçak var"
+  },
+  {
+   "id": "pres",
+   "ad": "Pres motoru zorlanıp fazla akım çekiyor"
+  },
+  {
+   "id": "sebeke",
+   "ad": "Şebeke gerilimi dalgalanıyor"
+  }
+ ],
+ "kok": "cakisma",
+ "gozlem": [
+  {
+   "soru": "Preste ne görüyorsun?",
+   "say": null,
+   "ad": "Döküm gözlemi",
+   "hazirla": "ariza0",
+   "kamera": 5,
+   "secenek": [
+    {
+     "id": "calisiyor",
+     "metin": "Pres durmadan çalışıyor",
+     "dogru": [
+      "calisiyor",
+      0.55
+     ],
+     "not": "Pres izlediğim sürede çalıştı.",
+     "destek": []
+    },
+    {
+     "id": "ariza",
+     "metin": "Kırmızı ışık yanıyor, ekip geldi. Kalıpta sıkışan bir şey yok, elektrik kesilmiş",
+     "dogru": [
+      "ariza",
+      0.3
+     ],
+     "not": "Pres kırmızı ışıkla durdu. Kalıpta sıkışma yok, panonun şalteri inmiş. Ekip şalteri kaldırıp ısınmayı bekledi.",
+     "destek": [],
+     "curutur": [
+      "pres"
+     ]
+    },
+    {
+     "id": "dolu",
+     "metin": "Robot jantı elinde tutuyor, bant dolu",
+     "dogru": [
+      "dolu",
+      0.3
+     ],
+     "not": "Dökümün robotu bandın boşalmasını bekliyor.",
+     "destek": []
+    },
+    {
+     "id": "malzeme",
+     "metin": "Külçe bekliyor",
+     "dogru": [
+      "malzeme",
+      0.3
+     ],
+     "not": "Döküm külçe bekliyor.",
+     "destek": []
+    }
+   ]
+  },
+  null,
+  null,
+  null
+ ],
+ "olcum": {
+  "akim": {
+   "cihaz": "akim",
+   "ad": "Akım kaydına bak",
+   "istasyon": [
+    0
+   ],
+   "acik": "Panodaki üç yükün akımını oku",
+   "kamera": 15,
+   "soru": "Şalterin attığı anda ne oluyordu?",
+   "secenek": [
+    {
+     "id": "bozuk",
+     "metin": "Toplam akım sınırın altındaydı, şalter yine de attı",
+     "not": "Okuduğum anda toplam {top} amper, sınır {sinir}. Şalter sınırın altında atmış.",
+     "destek": [
+      "bozuk"
+     ]
+    },
+    {
+     "id": "kacak",
+     "metin": "Ocağın akımı tek başına sınıra çıkmıştı",
+     "not": "Okuduğum anda ocak {ocak} amper, toplam {top}.",
+     "destek": [
+      "kacak"
+     ]
+    },
+    {
+     "id": "pres",
+     "metin": "Presin akımı birden yükselmişti",
+     "not": "Okuduğum anda pres {pres} amper, toplam {top}.",
+     "destek": [
+      "pres"
+     ]
+    },
+    {
+     "id": "cakisma",
+     "metin": "Ocak ısıtırken kompresör kalktı, toplam sınırı geçti",
+     "not": "Şalterin attığı anda toplam {top} amper: ocak {ocak}, kompresör {komp}, pres {pres}. Sınır {sinir} amper.",
+     "destek": [
+      "cakisma"
+     ],
+     "curutur": [
+      "bozuk",
+      "kacak",
+      "pres"
+     ]
+    },
+    {
+     "id": "normal",
+     "metin": "Toplam akım sınıra ulaşmadı, şalter atmadı",
+     "not": "Kayıt boyunca şalter atmadı. Okuduğum anda toplam {top} amper.",
+     "destek": [],
+     "curutur": [
+      "cakisma"
+     ]
+    }
+   ]
+  }
+ },
+ "tablolar": [
+  {
+   "id": "atma",
+   "ad": "Şalter atma kayıtları",
+   "alt": "Pano olay kaydı",
+   "tur": "atma",
+   "aciklama": "Şalter kalktıktan sonra ocak yeniden sıcaklığa gelene kadar pres bekler.",
+   "kanit": [
+    {
+     "id": "kay.atma.gun",
+     "metin": "Döküm şalteri atınca günde ortalama {gunOrt} dakika duruyoruz.",
+     "destek": [],
+     "curutur": [],
+     "grup": "Gün",
+     "suz": {}
+    },
+    {
+     "id": "kay.atma.saat",
+     "metin": "Şalter günün her saatinde atıyor, belli bir saate toplanmıyor. En çok {enAd} diliminde.",
+     "destek": [],
+     "curutur": [],
+     "grup": "Saat",
+     "suz": {}
+    }
+   ],
+   "deger": "Dakika",
+   "birim": "dakika duruş"
+  },
+  {
+   "id": "komp",
+   "ad": "Kompresör kalkış kaydı",
+   "alt": "Kompresörün kendi sayacı",
+   "tur": "komp",
+   "aciklama": "Kompresör basınç düşünce kendi kendine kalkar. Saatler pano kaydıyla aynıdır.",
+   "kanit": [
+    {
+     "id": "kay.komp.isit",
+     "metin": "Kompresör, ocak ısıtırken {toplam} kez kalkmış, şalter {Attı} kez atmış.",
+     "destek": [
+      "cakisma"
+     ],
+     "curutur": [
+      "bozuk"
+     ],
+     "grup": "Şalter",
+     "suz": {
+      "Ocak": "Isıtıyor"
+     }
+    },
+    {
+     "id": "kay.komp.bek",
+     "metin": "Kompresör, ocak beklerken {toplam} kez kalkmış, şalter {Attı} kez atmış.",
+     "destek": [
+      "cakisma"
+     ],
+     "curutur": [
+      "bozuk"
+     ],
+     "grup": "Şalter",
+     "suz": {
+      "Ocak": "Bekliyor"
+     }
+    },
+    {
+     "id": "kay.komp.ocak",
+     "metin": "Kompresörün {toplam} kalkışından {Isıtıyor} tanesi ocağın ısıttığı ana denk gelmiş.",
+     "destek": [],
+     "curutur": [],
+     "grup": "Ocak",
+     "suz": {}
+    }
+   ],
+   "deger": "Adet",
+   "birim": "kalkış",
+   "suzmez": [
+    "Kalkış"
+   ]
+  },
+  {
+   "id": "sema",
+   "ad": "Döküm panosu tek hat şeması",
+   "alt": "Teknik arşiv, EL-203",
+   "tur": "belge",
+   "aciklama": "Akımlar anma değeridir.",
+   "kanit": [
+    {
+     "id": "kay.sema",
+     "metin": "Şemaya göre ocak, kompresör ve pres aynı 400 amperlik şalterde. Normalde toplam 365 amper, kompresör kalkarken 2,4 kat akım çekiyor. Üstteki ana giriş 450 amper.",
+     "destek": [
+      "cakisma"
+     ],
+     "curutur": []
+    }
+   ],
+   "cizim": "pano",
+   "kolon": [
+    "Eleman",
+    "Akım"
+   ],
+   "satir": [
+    [
+     "Ana giriş şalteri",
+     "450 A"
+    ],
+    [
+     "Döküm şalteri",
+     "400 A"
+    ],
+    [
+     "Ocak ısıtıcısı",
+     "230 A"
+    ],
+    [
+     "Kompresör",
+     "90 A, kalkışta 2,4 kat"
+    ],
+    [
+     "Pres",
+     "45 A"
+    ]
+   ]
+  },
+  {
+   "id": "test",
+   "ad": "Şalter ve yalıtım test raporu",
+   "alt": "Dış servis, 12 Mart",
+   "tur": "belge",
+   "aciklama": "Yalıtım direncinde yüksek değer iyidir.",
+   "kanit": [
+    {
+     "id": "kay.test",
+     "metin": "12 Mart testinde şalter tam 400 amperde açmış, ocağın yalıtımı da sınırın çok üstünde çıkmış.",
+     "destek": [],
+     "curutur": [
+      "bozuk",
+      "kacak"
+     ]
+    }
+   ],
+   "kolon": [
+    "Ölçüm",
+    "Sonuç",
+    "Sınır"
+   ],
+   "satir": [
+    [
+     "Şalter açma akımı",
+     "400 A",
+     "400 A ±%5"
+    ],
+    [
+     "Ocak yalıtımı",
+     "180 MΩ",
+     "en az 1 MΩ"
+    ],
+    [
+     "Bağlantı sıcaklığı",
+     "41 °C",
+     "en çok 70 °C"
+    ]
+   ]
+  },
+  {
+   "id": "gerilim",
+   "ad": "Gerilim kaydı",
+   "alt": "Enerji analizörü, geçen hafta",
+   "tur": "belge",
+   "aciklama": "Kabul aralığı 360 ile 440 volt.",
+   "kanit": [
+    {
+     "id": "kay.gerilim",
+     "metin": "Geçen hafta şebeke gerilimi 397 ile 403 volt arasında kalmış, sınırın içinde.",
+     "destek": [],
+     "curutur": [
+      "sebeke"
+     ]
+    }
+   ],
+   "kolon": [
+    "Gün",
+    "En düşük",
+    "En yüksek"
+   ],
+   "satir": [
+    [
+     "23 Mar Pzt",
+     "398 V",
+     "402 V"
+    ],
+    [
+     "24 Mar Sal",
+     "397 V",
+     "402 V"
+    ],
+    [
+     "25 Mar Çar",
+     "398 V",
+     "403 V"
+    ],
+    [
+     "26 Mar Per",
+     "397 V",
+     "401 V"
+    ],
+    [
+     "27 Mar Cum",
+     "399 V",
+     "403 V"
+    ]
+   ]
+  },
+  {
+   "id": "uretim",
+   "ad": "Saatlik üretim",
+   "alt": "Döküm ve sevk adetleri",
+   "tur": "uretim",
+   "aciklama": "Sevk adedi palete dizilen janttır.",
+   "kanit": [
+    {
+     "id": "kay.uretim.gun",
+     "metin": "Hat günde ortalama {gunOrt} jant sevk ediyor, hedef 138.",
+     "destek": [],
+     "curutur": [],
+     "grup": "Gün",
+     "suz": {}
+    }
+   ],
+   "deger": "Sevk",
+   "birim": "sevk edilen jant"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Teklif ve maliyet listesi",
+   "alt": "Satın alma, Mart 2026",
+   "tur": "maliyet",
+   "aciklama": "Kayıp ya da kazanılan her jantın katkısı 850 TL alınır.",
+   "kanit": [],
+   "kolon": [
+    "İş",
+    "Bin TL",
+    "Ödeme"
+   ]
+  }
+ ],
+ "hesapTur": [
+  "tepe",
+  "kazanc"
+ ],
+ "hesaplar": [
+  {
+   "id": "tepe",
+   "ad": "Kompresör kalkarken toplam kaç amper?",
+   "alan": [
+    [
+     "ocak",
+     "Ocak, amper"
+    ],
+    [
+     "pres",
+     "Pres, amper"
+    ],
+    [
+     "komp",
+     "Kompresör, amper"
+    ],
+    [
+     "kat",
+     "Kalkışta kaç katı?"
+    ]
+   ],
+   "adim": [
+    [
+     "kalkis",
+     "komp * kat"
+    ],
+    [
+     "toplam",
+     "ocak + pres + kalkis"
+    ]
+   ],
+   "metin": "Ocak {ocak}, pres {pres}, kalkıştaki kompresör {kalkis} amper: toplam {toplam} amper.",
+   "denetim": {
+    "ocak": [
+     230,
+     0.04
+    ],
+    "pres": [
+     45,
+     0.12
+    ],
+    "komp": [
+     90,
+     0.05
+    ],
+    "kat": [
+     2.4,
+     0.05
+    ]
+   },
+   "kanit": {
+    "id": "hes.tepe",
+    "destek": [
+     "cakisma"
+    ],
+    "curutur": [
+     "bozuk"
+    ]
+   }
+  }
+ ],
+ "oneriler": [
+  {
+   "id": "buyuk_salter",
+   "istasyon": 0,
+   "neden": [
+    "bozuk"
+   ],
+   "ad": "Döküm şalterini 500 amperlik olanla değiştir",
+   "maliyet": 34,
+   "odeme": "tek",
+   "etki": {
+    "akim": {
+     "sinir": 500
+    }
+   },
+   "denenir": false,
+   "ilgili": "usta",
+   "onay": "Kablo kesiti yetiyor mu diye baktım, sınırda. Rakam koymuşsun, bu gece takıyoruz.",
+   "sonuc": {
+    "yok": "Büyük şalter atmadı, bu kez binanın ana girişi attı. {adet} jant, öncesi {once}. Akım aynı, yalnız atan yer değişti. Eskisini geri takacağım.",
+    "az": "Büyük şalterle {adet} jant, öncesi {once}. Bu kez ana giriş atıyor."
+   }
+  },
+  {
+   "id": "yolverici",
+   "istasyon": 0,
+   "neden": [
+    "cakisma"
+   ],
+   "ad": "Kompresöre yumuşak yol verici tak",
+   "maliyet": 68,
+   "odeme": "tek",
+   "etki": {
+    "akim": {
+     "kalkis": 1.3
+    }
+   },
+   "denenir": false,
+   "ilgili": "bakim",
+   "onay": "Cihaz firmada hazırmış, bu gece bağlıyoruz. Kompresör yavaş kalkacak.",
+   "sonuc": {
+    "tuttu": "Şalter bütün gün atmadı, {adet} jant çıktı. Öncesi {once}. Kompresör artık yumuşak kalkıyor. Toplam 400 ampere yakın geçiyor, yeni yük eklersek yine bakarız.",
+    "az": "Yol vericiyle {adet} jant, öncesi {once}. Atma azaldı."
+   }
+  },
+  {
+   "id": "isitici",
+   "istasyon": 0,
+   "neden": [
+    "kacak"
+   ],
+   "ad": "Ocağın ısıtıcılarını yenile",
+   "maliyet": 110,
+   "odeme": "tek",
+   "etki": {
+    "akim": {
+     "ocak": 226
+    }
+   },
+   "denenir": false,
+   "ilgili": "usta",
+   "onay": "Isıtıcılar depoda, ekip gece çalışıyor.",
+   "sonuc": {
+    "yok": "Isıtıcılar yeni, {adet} jant çıktı. Öncesi {once}. Şalter aynı sıklıkta attı. Eskisinde kaçak yokmuş.",
+    "az": "Yeni ısıtıcıyla {adet} jant, öncesi {once}. Şalter yine atıyor."
+   }
+  },
+  {
+   "id": "kilitleme",
+   "istasyon": 0,
+   "neden": [
+    "cakisma"
+   ],
+   "ad": "Programa kilitleme yaz: ocak ısıtırken kompresör kalkmasın",
+   "maliyet": 12,
+   "odeme": "tek",
+   "etki": {
+    "akim": {
+     "kilit": true
+    }
+   },
+   "denenir": true,
+   "ilgili": "bakim",
+   "onay": "Hava tankı üç dört dakika idare eder, kompresör ocağın dinlenme anını bekleyebilir. Yarın sabah programı yüklüyorum.",
+   "sonuc": {
+    "tuttu": "Şalter bütün gün hiç atmadı, {adet} jant çıktı. Öncesi {once}. Yeni parça almadan, on satır programla. Eline sağlık.",
+    "az": "Kilitlemeyle {adet} jant, öncesi {once}. Atma bitti, hedefe az kaldı."
+   }
+  },
+  {
+   "id": "pres_motor",
+   "istasyon": 0,
+   "neden": [
+    "pres"
+   ],
+   "ad": "Pres motorunu yenile",
+   "maliyet": 85,
+   "odeme": "tek",
+   "etki": {
+    "akim": {
+     "pres": 40
+    }
+   },
+   "denenir": false,
+   "ilgili": "usta",
+   "onay": "Motor yedekte, bu gece değişiyor.",
+   "sonuc": {
+    "yok": "Yeni motorla {adet} jant, öncesi {once}. Presin akımı biraz düştü, şalter yine attı.",
+    "az": "Yeni motorla {adet} jant, öncesi {once}. Şalter yine atıyor."
+   }
+  },
+  {
+   "id": "regulator",
+   "istasyon": 0,
+   "neden": [
+    "sebeke"
+   ],
+   "ad": "Girişe gerilim düzenleyici koy",
+   "maliyet": 240,
+   "odeme": "tek",
+   "etki": {
+    "akim": {
+     "sure": [
+      41,
+      66
+     ]
+    }
+   },
+   "denenir": false,
+   "ilgili": "usta",
+   "onay": "Büyük cihaz, vinçle yerleştiriyorlar. Sabaha hazır.",
+   "sonuc": {
+    "yok": "Gerilim dümdüz, şalter yine attı. {adet} jant, öncesi {once}. 240 bini yanlış yere koyduk.",
+    "az": "Düzenleyiciyle {adet} jant, öncesi {once}. Şalter yine atıyor."
+   }
+  },
+  {
+   "id": "mesai",
+   "istasyon": -1,
+   "neden": [
+    "bozuk",
+    "cakisma",
+    "kacak",
+    "pres",
+    "sebeke"
+   ],
+   "ad": "Her gün 2 saat fazla mesai yap",
+   "maliyet": 46,
+   "odeme": "gun",
+   "etki": {
+    "mesai": 120
+   },
+   "denenir": true,
+   "ilgili": "usta",
+   "onay": "Nihat Bey mesaiyi yazdı. Şalter mesaide de atar, haberin olsun.",
+   "sonuc": {
+    "tuttu": "Mesaiyle {adet} jant, öncesi {once}. Günde 46 bin ödüyoruz, şalter mesaide de attı.",
+    "az": "Mesaiyle {adet} jant, öncesi {once}. Günde 46 bin ödüyoruz, şalter mesaide de attı.",
+    "yok": "Mesaiye rağmen {adet} jant, öncesi {once}."
+   }
+  }
+ ],
+ "kararlar": [
+  {
+   "id": "onay",
+   "ad": "Kalıcı uygulama onayı",
+   "cumle": "Uygun görürseniz yarın sabah uygulanması için onayınızı rica ederim."
+  },
+  {
+   "id": "deneme",
+   "ad": "Bir vardiyalık deneme izni",
+   "cumle": "Yarın bir vardiya denemek için izninizi rica ederim. Sonucu akşam sayıyla paylaşırım."
+  },
+  {
+   "id": "bilgi",
+   "ad": "Yalnız bilgi veriyorum",
+   "cumle": "Bilginize sunarım."
+  }
+ ],
+ "yonetici": "elektrik",
+ "kurallar": {
+  "bilgi": "Aldım, teşekkürler. Bir karar istiyorsan önerini, maliyetini ve getirisini de ekle.",
+  "bilgiKanitli": "Güzel, dosyaya ekledim. Kayıtla sahayı yan yana koymaya devam et.",
+  "kanitYok": "Bunu neye dayanarak söylüyorsun? Elektrikte tahminle iş yapmam. Kayıt, ölçüm ya da şema göster.",
+  "nedenYok": "Ne yapılacağını yazmışsın, neden olduğunu yazmamışsın. Önce arızayı tarif et.",
+  "nedenUymuyor": "Neden \"{neden}\" diyorsun, önerin \"{oneri}\". Bu öneri o nedeni ortadan kaldırmaz. Tekrar düşün.",
+  "kanitUymuyor": "Eklediğin bulgular \"{neden}\" sonucuna götürmüyor. Hangisi bunu gösteriyor?",
+  "kanitCelisiyor": "Eklediğin bir bulgu kendi söylediğinin tersini gösteriyor: \"{kanit}\". Önce bunu açıkla.",
+  "guvenilmez": "\"{kanit}\" yazmışsın. Kendi cihazımla baktım, aynı sonucu görmedim. Ölçümü tekrarla.",
+  "tekKanit": "Tek bulguyla programa da panoya da dokunmam. İkinci bir yerden doğrula ya da bir vardiyalık deneme iste.",
+  "tekKaynak": "Bulguların hepsi aynı kaynaktan. Kayıt, ölçüm, saha, insan: ikisi aynı şeyi söylesin.",
+  "rakamYok": "Ne kadar kazanacağız, kaça mal olacak? Günde kaç jant fark eder, hesabını ekle.",
+  "rakamYanlisTur": "Bu hesap işe yarar ama sorduğum başka. Günde kaç jant kazanıyoruz, kaç lira eder?",
+  "rakamBaz": "Bugünkü üretimi {yazilan} jant almışsın. Kayıtta {gercek} görünüyor. Düzelt.",
+  "rakamUcuk": "Günde {yazilan} jant bu hattın yapabileceğinin çok üstünde. Hangi süreyle hesapladın?",
+  "rakamEksi": "Beklediğin sayı bugünkünden yüksek değil. O zaman neden dokunalım?",
+  "maliyetYok": "Maliyeti yazmamışsın. Teklif listesi Kayıtlar'da duruyor.",
+  "maliyetYanlis": "Maliyete {yazilan} yazmışsın, listede farklı. Tutara ve ödeme biçimine tekrar bak.",
+  "denenmez": "Bunun denemesi olmaz, ya alınır ya alınmaz. Kalıcı onay iste, kanıtını ona göre koy.",
+  "tekrar": "Bunu zaten yaptık. Yeni bir şey varsa onu yaz.",
+  "denemeOnay": "Bir vardiya deneriz. {onay} Akşam sayıya birlikte bakalım.",
+  "denemeKalici": "Deneme sayıyı yükseltti, geri almıyorum. Böyle kalıyor.",
+  "denemeGeri": "Denemeyi geri aldım, eski ayara döndük.",
+  "bilgisiz": "Bir not: bu değişiklik {kisi} tarafını da ilgilendiriyor, haberi sonradan oldu. Bundan sonra bilgiye ekle.",
+  "onayKapanis": "Sonucu yarın akşam sayıdan okuruz."
+ },
+ "yanlisKisi": {
+  "usta": "Evlat panonun kapağını ben açmam, yasak. Kenan Bey'e yaz.",
+  "bakim": "Merhaba, kompresörün mekaniği bende, elektriği Kenan Bey'de. Ona yaz, beni bilgiye ekle.",
+  "mudur": "Pano Kenan Bey'in sorumluluğu. Ona yaz, bütçe gerekirse bana gelir.",
+  "kalite": "Selam, bu konu elektriğin. Kenan Bey'e iletmen gerekiyor.",
+  "ik": "Merhaba, bu konuda yöneticin Kenan Bey. Ona yazmalısın.",
+  "planlama": "Merhaba, buna Kenan Bey karar verir. Sonucu bana da haber verirsen planı güncellerim."
+ },
+ "kisiler": [
+  {
+   "id": "elektrik",
+   "ad": "Kenan Avcı",
+   "unvan": "Elektrik ve otomasyon şefi",
+   "hitap": "Kenan Bey",
+   "guven": 44,
+   "yer": 1,
+   "nokta": "Döküm panosunun yanında",
+   "konum": [
+    -9.35,
+    -1.8,
+    -2.6
+   ],
+   "kamera": 15,
+   "musait": [
+    [
+     30,
+     180
+    ],
+    [
+     330,
+     540
+    ]
+   ],
+   "mesgul": "Kenan Bey trafo odasında. 12.00'ye kadar ya da 14.30'dan sonra panonun yanında olur.",
+   "selam": [
+    "Merhaba, buyur.",
+    "Merhaba, nasıl gidiyor?",
+    "Gel, kayda birlikte bakalım."
+   ],
+   "sorular": [
+    {
+     "id": "durum",
+     "soru": "Bu şalterin hikâyesi nedir?",
+     "cevap": "Mart başından beri atıyor. Yaşlandı bence, sekiz yıllık. Testi temiz çıktı ama ben yine de şüpheleniyorum. Pratik çözüm büyüğünü takmak.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.elektrik.durum",
+      "metin": "Kenan Bey: Şalter mart başından beri atıyor. Sekiz yıllık olduğu için ondan şüpheleniyor.",
+      "destek": [
+       "bozuk"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "sinir",
+     "soru": "Büyük şalter takarsak ne olur?",
+     "cevap": "Üstteki ana giriş 450. Akım gerçekten yüksekse bu sefer o atar, bütün bina durur. O yüzden önce akımı bilmek istiyorum.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.elektrik.ana",
+      "metin": "Kenan Bey: Ana giriş 450 amper. Akım gerçekten yüksekse büyük şalter işe yaramaz, bu kez bina şalteri atar.",
+      "destek": [],
+      "curutur": [
+       "bozuk"
+      ],
+      "ayrinti": true
+     },
+     "kosul": {
+      "soruldu": [
+       "elektrik.durum"
+      ]
+     }
+    },
+    {
+     "id": "kilit",
+     "soru": "Ocak ısıtırken kompresörün kalkmasını erteleyebilir miyiz?",
+     "cevap": "Programa kilitleme yazarız, on satır. Tank kaç dakika idare eder, onu Gülay Hanım bilir. Düşünmemiştim, güzel soru.",
+     "guven": 8,
+     "kanit": {
+      "id": "kon.elektrik.kilit",
+      "metin": "Kenan Bey: Kompresörün kalkışı programda ocağa göre ertelenebilir, yeni cihaz gerekmez.",
+      "destek": [
+       "cakisma"
+      ],
+      "curutur": []
+     },
+     "kosul": {
+      "kanit": [
+       "cih.akim.0",
+       "kay.komp.isit",
+       "kay.komp.bek"
+      ]
+     }
+    },
+    {
+     "id": "mail",
+     "soru": "Öneri yazarsam nelere bakarsınız?",
+     "cevap": "İki ayrı kaynaktan kanıt, kaç jant getirir, kaç lira. Bir de önerin yeni bir sorun çıkarıyor mu, onu düşünmüş ol.",
+     "guven": 5
+    },
+    {
+     "id": "suc",
+     "soru": "Şalteri baştan küçük mü seçtiniz?",
+     "cevap": "Seçildiği gün panoda iki yük vardı, bugün üç. Hesabı görmeden böyle konuşma.",
+     "guven": -13
+    }
+   ]
+  },
+  {
+   "id": "bakim",
+   "ad": "Gülay Ersöz",
+   "unvan": "Bakım şefi",
+   "hitap": "Gülay Hanım",
+   "guven": 44,
+   "yer": 2,
+   "nokta": "Tezgâhın yanında",
+   "musait": [
+    [
+     60,
+     300
+    ],
+    [
+     360,
+     540
+    ]
+   ],
+   "mesgul": "Gülay Hanım yedek parça deposunda. 10.00-14.00 arası ya da 15.00'ten sonra tezgâhın yanında olur.",
+   "selam": [
+    "Merhaba, buyur.",
+    "Merhaba, ne lazım?",
+    "Gel, anlat bakalım."
+   ],
+   "sorular": [
+    {
+     "id": "komp",
+     "soru": "Kompresör ne zamandır dökümün yanında?",
+     "cevap": "Mart başında taşıdık, boyahanede ses yapıyordu. Boş yer orada vardı, en yakın panoya bağlandı. Çalışıyor, bir sorununu duymadım.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.bakim.komp",
+      "metin": "Gülay Hanım: Kompresör mart başında dökümün yanına taşınıp en yakın panoya, döküm panosuna bağlandı.",
+      "destek": [
+       "cakisma"
+      ],
+      "curutur": [
+       "kacak"
+      ]
+     }
+    },
+    {
+     "id": "tank",
+     "soru": "Kompresör birkaç dakika geç kalksa hava yeter mi?",
+     "cevap": "Tank beş dakika rahat idare eder. Basınç altı barın altına inmedikçe kimse fark etmez.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.bakim.tank",
+      "metin": "Gülay Hanım: Hava tankı kompresör kalkmadan beş dakika yeter.",
+      "destek": [],
+      "curutur": []
+     },
+     "kosul": {
+      "soruldu": [
+       "bakim.komp"
+      ]
+     }
+    },
+    {
+     "id": "pres",
+     "soru": "Preste mekanik bir zorlanma var mı?",
+     "cevap": "Yok. Presi geçen ay söktük, yatakları temiz. Motor akımı da kataloğundan yüksek değil.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.bakim.pres",
+      "metin": "Gülay Hanım: Pres geçen ay elden geçti, zorlanma yok, motor akımı normal.",
+      "destek": [],
+      "curutur": [
+       "pres"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "usta",
+   "ad": "Halil Demirtaş",
+   "unvan": "Vardiya ustası",
+   "hitap": "Halil Usta",
+   "guven": 38,
+   "yer": 1,
+   "nokta": "Dökümün yanında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Söyle, işim var.",
+    "Gel mühendis, ne lazım?",
+    "Gel evlat, anlat."
+   ],
+   "sorular": [
+    {
+     "id": "neden",
+     "soru": "Halil Usta, bu şalter sizce neden atıyor?",
+     "cevap": "Şebeke bozuk. Mahallede de ışıklar gidip geliyor. Onlar düzelene kadar bu böyle.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.usta.sebeke",
+      "metin": "Halil Usta: Şalterin şebeke yüzünden attığını düşünüyor.",
+      "destek": [
+       "sebeke"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "an",
+     "soru": "Şalter atmadan hemen önce bir şey duyuyor musunuz?",
+     "cevap": "Duyuyorum ya. Şu mavi makine bir gürler, ardından karanlık. Her gürlediğinde değil ama her karanlıkta gürlemiş oluyor.",
+     "guven": 8,
+     "kanit": {
+      "id": "kon.usta.gurultu",
+      "metin": "Halil Usta: Şalter her attığında hemen öncesinde kompresör kalkmış oluyor. Her kalkışta atmıyor.",
+      "destek": [
+       "cakisma"
+      ],
+      "curutur": [
+       "sebeke",
+       "pres"
+      ]
+     },
+     "kosul": {
+      "soruldu": [
+       "usta.neden"
+      ],
+      "guven": 42
+     }
+    },
+    {
+     "id": "sure",
+     "soru": "Her atışta ne kadar duruyorsunuz?",
+     "cevap": "Şalteri kaldırmak bir dakika. Ocak sıcaklığını bulana kadar on beş, yirmi dakika bekliyoruz.",
+     "guven": 4,
+     "kanit": {
+      "id": "kon.usta.sure",
+      "metin": "Halil Usta: Her atmada ocağın yeniden ısınması yüzünden 15-20 dakika duruluyor.",
+      "destek": [],
+      "curutur": []
+     }
+    }
+   ]
+  }
+ ],
+ "digerKisiler": [
+  {
+   "id": "mudur",
+   "ad": "Nihat Karaca",
+   "unvan": "Üretim müdürü",
+   "hitap": "Nihat Bey"
+  },
+  {
+   "id": "kalite",
+   "ad": "Deniz Yalın",
+   "unvan": "Kalite mühendisi",
+   "hitap": "Deniz Hanım"
+  },
+  {
+   "id": "ik",
+   "ad": "Pelin Sarı",
+   "unvan": "İnsan kaynakları",
+   "hitap": "Pelin Hanım"
+  },
+  {
+   "id": "planlama",
+   "ad": "Okan Tezel",
+   "unvan": "Planlama uzmanı",
+   "hitap": "Okan Bey"
+  },
+  {
+   "id": "danisman",
+   "ad": "Feride Uluğ",
+   "unvan": "Danışman mühendis",
+   "hitap": "Feride Hanım",
+   "yazilmaz": true
+  },
+  {
+   "id": "sistem",
+   "ad": "Bilgi işlem",
+   "unvan": "Otomatik ileti",
+   "hitap": "",
+   "yazilmaz": true
+  }
+ ],
+ "postalar": [
+  {
+   "id": "gorev",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "elektrik",
+   "konu": "Bu haftaki işin: döküm panosu",
+   "metin": "Merhaba {ad},\n\nDöküm panosunun şalteri günde yedi sekiz kez atıyor. Her seferinde ocak soğuyor, pres bekliyor. Hedef günde 138 jant, çok altındayız.\n\nSon çare olarak büyük şalter takarız ama önce neden attığını görmek istiyorum. Akım kaydedici panoya bağlı, şema arşivde.\n\nPanonun kapağını sen açma, kaydı ekrandan okuyacaksın.\n\nCumaya kadar:\n1. Şalter neden atıyor.\n2. Neye dayandığın.\n3. Ne yapalım, kaça mal olur, günde kaç jant getirir.\n\nKenan Avcı\nElektrik ve otomasyon şefi"
+  },
+  {
+   "id": "sinyalIyi",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "operator",
+   "konu": "robot",
+   "kosul": {
+    "birim": [
+     "sinyal",
+     true
+    ]
+   },
+   "metin": "Kolay gelsin, robot artık hiç düşünmüyor, kapı açılır açılmaz kalkıyor. Haberin olsun.\n\nMurat"
+  },
+  {
+   "id": "sinyalKotu",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "operator",
+   "konu": "robot",
+   "kosul": {
+    "birim": [
+     "sinyal",
+     false
+    ]
+   },
+   "metin": "Kolay gelsin. Kenan Bey programda unutulmuş bir bekleme bulmuş, 60 saniyeymiş. Kısalttılar, robot artık hemen kalkıyor.\n\nMurat"
+  },
+  {
+   "id": "mudur1",
+   "gun": 1,
+   "dk": 180,
+   "kimden": "mudur",
+   "konu": "Şalter",
+   "metin": "{ad},\n\nHer atmada yirmi dakika gidiyor. Büyük şalter 34 bin, neden hâlâ takmadık? Takmamamız için bir sebep varsa bana onu göster.\n\nNihat"
+  },
+  {
+   "id": "elektrik2",
+   "gun": 2,
+   "dk": 30,
+   "kimden": "elektrik",
+   "konu": "Dün",
+   "metin": "{ad},\n\nDün {dun} jant. Akşama kısa bir not yaz: kayıtta ne gördün, neyi eledin.\n\nKenan"
+  },
+  {
+   "id": "okan1",
+   "gun": 2,
+   "dk": 120,
+   "kimden": "planlama",
+   "konu": "Kesinti saatleri",
+   "metin": "Merhaba {ad},\n\nŞalter hangi saatte atıyor? O saate önemsiz siparişleri koyayım.\n\nOkan",
+   "yanit": [
+    {
+     "ad": "Belli bir saati yok, güne yayılmış. Nedenini bulunca yazacağım.",
+     "sure": 5,
+     "puan": 2,
+     "cevap": "Anladım, planı bozmuyorum o zaman."
+    },
+    {
+     "ad": "Öğleden sonra atıyor sanırım.",
+     "sure": 0,
+     "puan": -2,
+     "cevap": "Ona göre dizdim, sabah attı. Emin olmadan yazma lütfen."
+    }
+   ]
+  },
+  {
+   "id": "usta1",
+   "gun": 2,
+   "dk": 300,
+   "kimden": "usta",
+   "konu": "gürültü",
+   "metin": "Evlat vaktin olursa gel şu mavi makinenin yanında bir dur. Ben anlatamıyorum, kendin duy.\n\nHalil",
+   "yanit": [
+    {
+     "ad": "Geliyorum usta, yarım saat dinleyelim.",
+     "sure": 30,
+     "puan": 2,
+     "kanit": {
+      "id": "istek.ses",
+      "kaynak": "saha",
+      "metin": "Halil Usta ile bekledim: kompresör ocağın kırmızı lambası yanarken kalktı, aynı anda şalter attı. Lamba sönükken kalktığında bir şey olmadı.",
+      "destek": [
+       "cakisma"
+      ],
+      "curutur": [
+       "sebeke"
+      ]
+     },
+     "cevap": "Demedim mi. Kulak yalan söylemez."
+    },
+    {
+     "ad": "Bugün yetişemiyorum usta, kusura bakmayın.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Olsun, makine yerinde duruyor."
+    }
+   ]
+  },
+  {
+   "id": "yemek",
+   "gun": 3,
+   "dk": 30,
+   "kimden": "sistem",
+   "konu": "Yangın tatbikatı",
+   "metin": "Yangın tatbikatı gelecek ay yapılacaktır. Toplanma noktası ön bahçedir.\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "elektrik3",
+   "gun": 3,
+   "dk": 60,
+   "kimden": "elektrik",
+   "konu": "Öneri",
+   "kosul": {
+    "oneriYok": true
+   },
+   "metin": "{ad},\n\nHenüz bir önerin gelmedi. Bugün yazarsan yarın sabah uygularız, sonucu hafta bitmeden görürsün.\n\nKenan"
+  },
+  {
+   "id": "ik1",
+   "gun": 4,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Staj ara görüşmesi",
+   "metin": "Merhaba {ad},\n\nİkinci birimin bitiyor. Sunumundan önce on dakikalık bir görüşme yapalım, sana hangi saat uyar?\n\nPelin",
+   "yanit": [
+    {
+     "ad": "Cuma 15.00 benim için uygun.",
+     "sure": 5,
+     "puan": 1,
+     "cevap": "Takvime yazdım, görüşürüz."
+    },
+    {
+     "ad": "Haftaya haberleşelim.",
+     "sure": 0,
+     "puan": 0,
+     "cevap": "Peki, pazartesi yazarım."
+    }
+   ]
+  },
+  {
+   "id": "ik2",
+   "gun": 5,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Birim değerlendirmen bugün",
+   "metin": "Merhaba {ad},\n\nEnerji ve pano haftan bugün bitiyor. Akşam Kenan Bey değerlendirmeni yazacak. Defterini tamamlamayı unutma.\n\nPelin"
+  }
+ ],
+ "ipuclari": [
+  {
+   "kosulYok": [
+    "cih.akim.0"
+   ],
+   "metin": "Şalter bir sebeple atar: üstünden geçen akım. Akım kaydında imleci tam attığı ana getir, üç yükü ayrı ayrı oku."
+  },
+  {
+   "kosulYok": [
+    "kay.komp.isit",
+    "kay.komp.bek",
+    "kon.usta.gurultu"
+   ],
+   "metin": "Kompresör her kalktığında şalter atmıyor. Kalkış kaydını ocağın durumuna göre ikiye ayır, aradaki farka bak."
+  },
+  {
+   "kosulYok": [
+    "kay.sema",
+    "hes.tepe"
+   ],
+   "metin": "Tek hat şemasındaki akımları topla. Normalde kaç, kompresör kalkarken kaç amper? Sınırla karşılaştır."
+  },
+  {
+   "kosulYok": [],
+   "metin": "Elinde yeterince şey var. Akımı azaltmadan sınırı büyütmek sorunu bir üst şaltere taşır. Önerini buna göre seç."
+  }
+ ],
+ "yorumlar": [
+  {
+   "yoksa": [
+    "cih.akim.0"
+   ],
+   "metin": "Akım kaydını okumadın. Şalterin neden attığı o anda, üç sayıda duruyordu."
+  },
+  {
+   "yoksa": [
+    "kay.komp.isit",
+    "kay.komp.bek"
+   ],
+   "metin": "Kompresörün kalkışlarını ocağın durumuna göre ayırmadın. Yalnız ikisi çakışınca attığı orada görünüyordu."
+  },
+  {
+   "yoksa": [
+    "kay.sema",
+    "hes.tepe"
+   ],
+   "metin": "Şemadaki akımları toplamadın. 400 amperin neden aşıldığı basit bir toplamaydı."
+  },
+  {
+   "yoksa": [
+    "kon.bakim.komp"
+   ],
+   "metin": "Mart başında neyin değiştiğini sormadın. Kompresörün taşındığını Gülay Hanım biliyordu."
+  }
+ ],
+ "guvenYorumu": {
+  "kisi": "usta",
+  "esik": 48,
+  "metin": "Halil Usta sana kulağıyla fark ettiğini anlattı. Nedenini yanlış biliyordu ama gördüğü doğruydu, ikisini ayırabildin."
+ },
+ "sonYazi": {
+  "iyi": "Büyük şalteri takmak üzereydim. Akımı ölçüp yükleri ayırdın, sorunu yukarı taşımadan çözdün.",
+  "eh": "Sonuca ulaştın. Eksik bıraktıkların aşağıda yazıyor.",
+  "sayi": "Sayı yükseldi ama şalterin neden attığını bana sağlam gösteremedin.",
+  "kotu": "Şalter bu hafta da attı. Neyi kaçırdığını aşağıya yazdım."
+ },
+ "yontem": {
+  "ad": "Yük analizi ve kalkış akımı",
+  "anlat": "Bir şalter, bağlı yüklerin toplam akımı sınırı aşınca açar. Motorlar kalkarken birkaç saniye anma akımının katlarını çeker. Yükler tek tek sınırın altında olsa da aynı ana denk gelince toplam aşılır. Çözüm sınırı büyütmek değil, kalkışı yumuşatmak ya da yükleri kilitlemeyle ayırmaktır. Buna yük yönetimi denir.",
+  "formul": [
+   {
+    "ad": "Sürekli akım",
+    "f": "bağlı yüklerin toplamı",
+    "o": "{ocakA} + {kompA} + {presA} = {surekliA} A, sınır {sinirA} A"
+   },
+   {
+    "ad": "Tepe akımı",
+    "f": "ocak + pres + kompresör × kalkış katı",
+    "o": "{ocakA} + {presA} + {kalkisA} = {tepeA} A"
+   },
+   {
+    "ad": "Üç fazlı güç",
+    "f": "P = √3 × U × I × cos φ",
+    "o": "400 V ve 365 A, cos φ 0,9 ile yaklaşık 228 kW"
+   },
+   {
+    "ad": "Kayıp",
+    "f": "atma sayısı × yeniden ısınma süresi",
+    "o": "günde ortalama {arizaGun} atma, {arizaDk} dakika"
+   }
+  ]
+ },
+ "kapanis": {
+  "soru": "Panoya bir gün yeni bir makine bağlanınca aynı sorun çıkmasın diye ne öneriyorsun?",
+  "secenek": [
+   {
+    "ad": "Yeni makine bağlanmadan önce kalkış akımıyla birlikte yük hesabı yapılsın, şema aynı gün güncellensin.",
+    "puan": 3,
+    "yorum": "Kapanışta kompresörün nasıl fark edilmeden bağlandığını gördün ve o adıma hesap koydun."
+   },
+   {
+    "ad": "Her panoya bir boy büyük şalter takılsın.",
+    "puan": 0,
+    "yorum": "Kapanışta sınırı büyüttün. Koruma, korumadığı bir seviyeye çıkar."
+   },
+   {
+    "ad": "Şalter attıkça olay kaydı tutulsun.",
+    "puan": 1,
+    "yorum": "Kapanışta kayıt istedin. Kayıt zaten vardı, eksik olan bağlamadan önceki hesaptı."
+   }
+  ]
+ }
+}

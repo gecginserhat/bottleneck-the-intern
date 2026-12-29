@@ -1,0 +1,679 @@
+{
+ "surum": 2,
+ "tohum": 6207,
+ "sure": 30,
+ "baslangic": {
+  "kasa": 260,
+  "stok": 0,
+  "saglik": [
+   0.8,
+   0.5,
+   0.8,
+   0.8,
+   1
+  ],
+  "var": [
+   "forklift",
+   "dokumcu"
+  ],
+  "sorun": [
+   "talas",
+   "sira"
+  ],
+  "musteri": [
+   "kuzey",
+   "aras",
+   "bora"
+  ]
+ },
+ "ekonomi": {
+  "malzeme": 1.15,
+  "boya": 0.4,
+  "iscilik": 60,
+  "genel": 40,
+  "ceza": 0.3,
+  "stokEnCok": 200,
+  "geriSatis": 0.5,
+  "krediFaiz": 0.015,
+  "eksiFaiz": 0.03,
+  "dip": -250
+ },
+ "kredi": {
+  "adim": 150,
+  "enCok": 450
+ },
+ "esik": {
+  "terfi": 2800,
+  "devam": 1200
+ },
+ "ayar": {
+  "asinma": [
+   0.001,
+   0.0025,
+   0.0008,
+   0.0008
+  ],
+  "kisa": {
+   "olasilik": 0.1,
+   "sure": [
+    6,
+    12
+   ]
+  },
+  "hiz": [
+   1,
+   1,
+   0.42,
+   0.62
+  ],
+  "boya": {
+   "sira": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "parti": 10,
+   "renkSure": 40
+  }
+ },
+ "bakim": {
+  "maliyet": [
+   14,
+   9,
+   8,
+   8
+  ],
+  "uyari": 0.55
+ },
+ "musteriler": [
+  {
+   "id": "kuzey",
+   "ad": "Kuzey Oto",
+   "adet": 55,
+   "fiyat": 2.8
+  },
+  {
+   "id": "aras",
+   "ad": "Aras Motor",
+   "adet": 45,
+   "fiyat": 2.75
+  },
+  {
+   "id": "bora",
+   "ad": "Bora Jant",
+   "adet": 20,
+   "fiyat": 3.05
+  },
+  {
+   "id": "lodos",
+   "ad": "Lodos Otomotiv",
+   "adet": 35,
+   "fiyat": 2.7
+  },
+  {
+   "id": "ege",
+   "ad": "Ege Yedek Parça",
+   "adet": 35,
+   "fiyat": 2.65
+  },
+  {
+   "id": "yildiz",
+   "ad": "Yıldız Karavan",
+   "adet": 40,
+   "fiyat": 2.6
+  },
+  {
+   "id": "delta",
+   "ad": "Delta Römork",
+   "adet": 50,
+   "fiyat": 1.8
+  }
+ ],
+ "katalog": [
+  {
+   "id": "robot",
+   "i": 1,
+   "ad": "Hızlı robot tutucusu",
+   "ne": "Robot jantı daha çabuk koyup alır",
+   "maliyet": 190,
+   "ayar": [
+    {
+     "yol": "robot.1",
+     "kat": 1.35
+    }
+   ]
+  },
+  {
+   "id": "tezgah2",
+   "i": 1,
+   "ad": "İkinci tezgâh ve robotu",
+   "ne": "Bandın başına ikinci bir işleme hücresi kurulur",
+   "maliyet": 290,
+   "gunluk": 4,
+   "gorsel": "tezgah2",
+   "ayar": [
+    {
+     "yol": "ikinci",
+     "esit": 1
+    }
+   ]
+  },
+  {
+   "id": "kesme",
+   "i": 1,
+   "ad": "Hızlı kesme takımı",
+   "ne": "Kesme kısalır, tezgâh daha çabuk yıpranır",
+   "maliyet": 110,
+   "ayar": [
+    {
+     "yol": "isleme",
+     "kat": 1.35
+    }
+   ]
+  },
+  {
+   "id": "operator2",
+   "i": 1,
+   "ad": "İkinci operatör",
+   "ne": "Duran tezgâha daha çabuk yetişilir",
+   "maliyet": 0,
+   "gunluk": 4,
+   "kisi": true,
+   "gorsel": "operator2",
+   "ayar": [
+    {
+     "yol": "kisa.sure.0",
+     "kat": 0.5
+    },
+    {
+     "yol": "kisa.sure.1",
+     "kat": 0.5
+    }
+   ]
+  },
+  {
+   "id": "kabin",
+   "i": 2,
+   "ad": "İkinci tabanca seti",
+   "ne": "Boya bandı daha hızlı akar",
+   "maliyet": 160,
+   "gorsel": "kabin",
+   "ayar": [
+    {
+     "yol": "hiz.2",
+     "ekle": 0.16
+    }
+   ]
+  },
+  {
+   "id": "hortum",
+   "i": 2,
+   "ad": "Her renge ayrı hortum",
+   "ne": "Renk değişiminde kabin daha az durur",
+   "maliyet": 45,
+   "ayar": [
+    {
+     "yol": "boya.renkSure",
+     "kat": 0.45
+    }
+   ]
+  },
+  {
+   "id": "sogutma",
+   "i": 0,
+   "ad": "Güçlü kalıp soğutması",
+   "ne": "Döküm çevrimi dörtte bir kısalır",
+   "maliyet": 170,
+   "gorsel": "sogutma",
+   "ayar": [
+    {
+     "yol": "hiz.0",
+     "kat": 1.3
+    }
+   ]
+  },
+  {
+   "id": "dokumcu",
+   "i": 0,
+   "ad": "Ek döküm elemanı",
+   "ne": "Kalıbın başında bekler, gerekirse yardım eder",
+   "maliyet": 0,
+   "gunluk": 5,
+   "kisi": true,
+   "gorsel": "dokumcu",
+   "ayar": [
+    {
+     "yol": "hiz.0",
+     "kat": 1.05
+    }
+   ]
+  },
+  {
+   "id": "paletci",
+   "i": 3,
+   "ad": "Hızlı paletleme robotu",
+   "ne": "Palet daha çabuk dizilir ve taşınır",
+   "maliyet": 190,
+   "gorsel": "paletci",
+   "ayar": [
+    {
+     "yol": "hiz.3",
+     "ekle": 0.36
+    }
+   ]
+  },
+  {
+   "id": "forklift",
+   "i": 3,
+   "ad": "Kiralık ikinci forklift",
+   "ne": "Dolu paleti araca taşır",
+   "maliyet": 0,
+   "gunluk": 6,
+   "gorsel": "forklift",
+   "ayar": [
+    {
+     "yol": "hiz.3",
+     "ekle": 0.01
+    }
+   ]
+  },
+  {
+   "id": "bakimci",
+   "i": -1,
+   "ad": "Gece bakım ekibi",
+   "ne": "Bütün makineler her sabah bakımlı başlar",
+   "maliyet": 0,
+   "gunluk": 7,
+   "kisi": true,
+   "gorsel": "bakimci",
+   "ayar": []
+  },
+  {
+   "id": "mesai",
+   "i": -1,
+   "ad": "Günde 2 saat mesai",
+   "ne": "Bütün hat 10 saat çalışır",
+   "maliyet": 0,
+   "gunluk": 42,
+   "kisi": true,
+   "ayar": [
+    {
+     "yol": "mesai",
+     "esit": 120
+    }
+   ]
+  }
+ ],
+ "sorunlar": [
+  {
+   "id": "talas",
+   "i": 1,
+   "gun": 1,
+   "ad": "Talaş sensörü kapatıyor",
+   "ne": "Tezgâh jantı görmüyor, günde defalarca kısa kısa duruyor.",
+   "duzelt": "Siper tak",
+   "maliyet": 12,
+   "tekrar": true,
+   "ayar": [
+    {
+     "yol": "kisa.olasilik",
+     "ekle": 0.12
+    }
+   ]
+  },
+  {
+   "id": "sira",
+   "i": 2,
+   "gun": 1,
+   "ad": "Renkler karışık sırada boyanıyor",
+   "ne": "Her partide renk değişiyor, kabin her seferinde yıkanıyor.",
+   "duzelt": "Sırayı topla",
+   "maliyet": 0,
+   "ayar": [
+    {
+     "yol": "boya.sira",
+     "esit": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nozul",
+   "i": 2,
+   "gun": 4,
+   "ad": "Boya memesi aşındı",
+   "ne": "Boya pütürlü atıyor, kontrol kapısı jant reddediyor.",
+   "duzelt": "Memeyi değiştir",
+   "maliyet": 9,
+   "tekrar": true,
+   "ayar": [
+    {
+     "yol": "boya.bidon",
+     "esit": 40
+    },
+    {
+     "yol": "boya.degisim",
+     "esit": 1
+    },
+    {
+     "yol": "boya.ret",
+     "esit": 0.1
+    }
+   ]
+  },
+  {
+   "id": "ig",
+   "i": 1,
+   "gun": 8,
+   "ad": "Tezgâh iğinden ses geliyor",
+   "ne": "Şimdilik çalışıyor. Rulman dağılırsa tezgâh yarım gün durur, acil tamiri 85 bin TL tutar.",
+   "duzelt": "Rulmanı değiştir",
+   "maliyet": 34,
+   "risk": true,
+   "patlar": {
+    "sonra": 3,
+    "maliyet": 85,
+    "buyuk": {
+     "saat": 2,
+     "i": 1,
+     "dk": 260
+    },
+    "metin": "Tezgâhın iği dağıldı. Yarım gün durduk, acil tamir 85 bin TL tuttu."
+   },
+   "ayar": []
+  },
+  {
+   "id": "tutucu",
+   "i": 3,
+   "gun": 12,
+   "ad": "Paletleme robotu yavaşladı",
+   "ne": "Tutucunun lastikleri bitmiş, robot jantı düşürmemek için yavaş gidiyor.",
+   "duzelt": "Lastikleri değiştir",
+   "maliyet": 11,
+   "tekrar": true,
+   "ayar": [
+    {
+     "yol": "hiz.3",
+     "ekle": -0.2
+    }
+   ]
+  },
+  {
+   "id": "kirec",
+   "i": 0,
+   "gun": 16,
+   "ad": "Kalıp soğutması kireçlendi",
+   "ne": "Kalıp geç soğuyor, her döküm uzuyor.",
+   "duzelt": "Kanalları temizle",
+   "maliyet": 16,
+   "tekrar": true,
+   "ayar": [
+    {
+     "yol": "hiz.0",
+     "kat": 0.55
+    }
+   ]
+  },
+  {
+   "id": "zam",
+   "i": 0,
+   "gun": 20,
+   "ad": "Külçeye zam geldi",
+   "ne": "Tedarikçi jant başına 140 TL fazla istiyor.",
+   "duzelt": "İkinci tedarikçiyle anlaş",
+   "maliyet": 45,
+   "malzeme": 0.14,
+   "ayar": []
+  },
+  {
+   "id": "kacak",
+   "i": 3,
+   "gun": 23,
+   "ad": "Basınçlı havada kaçak var",
+   "ne": "Kompresör gece gündüz boşuna çalışıyor, elektrik günde 6 bin TL fazla geliyor.",
+   "duzelt": "Kaçağı kapat",
+   "maliyet": 10,
+   "tekrar": true,
+   "gunluk": 6,
+   "ayar": []
+  }
+ ],
+ "sozler": [
+  {
+   "i": 0,
+   "kisi": "usta",
+   "kosul": {
+    "sorun": "zam"
+   },
+   "metin": "Külçeyi tek yerden alınca fiyatı onlar söylüyor."
+  },
+  {
+   "i": 0,
+   "kisi": "usta",
+   "kosul": {
+    "sorun": "kirec"
+   },
+   "metin": "Kalıp soğumuyor, eskisi kadar jant dökemiyorum."
+  },
+  {
+   "i": 0,
+   "kisi": "usta",
+   "kosul": {
+    "var": "sogutma",
+    "dolu": 0
+   },
+   "metin": "Pres hızlandı ama bant gene dolu. Dökülen jantı koyacak yer yok."
+  },
+  {
+   "i": 0,
+   "kisi": "usta",
+   "kosul": {
+    "var": "dokumcu",
+    "dolu": 0
+   },
+   "metin": "Yanımdaki arkadaş boş duruyor desem yeri. Bant dolu, ben de bekliyorum."
+  },
+  {
+   "i": 0,
+   "kisi": "usta",
+   "kosul": {
+    "dolu": 0
+   },
+   "metin": "Bizim preste jant hazır, bant boşalmıyor."
+  },
+  {
+   "i": 0,
+   "kisi": "usta",
+   "metin": "Döktüğüm jant hemen gidiyor. Artık arkadakiler beni bekliyor."
+  },
+  {
+   "i": 1,
+   "kisi": "operator",
+   "kosul": {
+    "sorun": "ig"
+   },
+   "metin": "Tezgâhın sesi değişti. Gülay Hanım rulman diyor."
+  },
+  {
+   "i": 1,
+   "kisi": "operator",
+   "kosul": {
+    "sorun": "talas"
+   },
+   "metin": "Talaş sensörün önüne doluyor. Siliyorum, yeniden başlıyor. Günde kaç kere yapıyorum bunu."
+  },
+  {
+   "i": 1,
+   "kisi": "operator",
+   "kosul": {
+    "var": "kesme",
+    "dar": 1
+   },
+   "metin": "Takım hızlı kesiyor ama ben gene robotu bekliyorum."
+  },
+  {
+   "i": 1,
+   "kisi": "operator",
+   "kosul": {
+    "dar": 1
+   },
+   "metin": "Önümde sıra var. Robot koyup alana kadar vakit geçiyor."
+  },
+  {
+   "i": 1,
+   "kisi": "operator",
+   "kosul": {
+    "dolu": 1
+   },
+   "metin": "Ben bitiriyorum ama ilerisi dolu, robot jantı bırakamıyor."
+  },
+  {
+   "i": 1,
+   "kisi": "operator",
+   "metin": "Tezgâh rahat. Jant gelirse işliyorum."
+  },
+  {
+   "i": 2,
+   "kisi": "boyaci",
+   "kosul": {
+    "sorun": "nozul"
+   },
+   "metin": "Meme aşınmış, elimle de hissediyorum. Yenisi gelene kadar pütürlü atar."
+  },
+  {
+   "i": 2,
+   "kisi": "boyaci",
+   "kosul": {
+    "sorun": "sira"
+   },
+   "metin": "Bir siyah bir gümüş veriyorlar. Günün yarısı kabin yıkamakla geçiyor."
+  },
+  {
+   "i": 2,
+   "kisi": "boyaci",
+   "kosul": {
+    "dar": 2
+   },
+   "metin": "Kabinin önünde jant birikti. Bandı bundan hızlı süremem."
+  },
+  {
+   "i": 2,
+   "kisi": "boyaci",
+   "metin": "Çoğu zaman jant bekliyorum. Beni hızlandırsanız da bekleyeceğim."
+  },
+  {
+   "i": 3,
+   "kisi": "depo",
+   "kosul": {
+    "sorun": "tutucu"
+   },
+   "metin": "Robot jantı düşürmesin diye yarım hızda gidiyor."
+  },
+  {
+   "i": 3,
+   "kisi": "depo",
+   "kosul": {
+    "dar": 3
+   },
+   "metin": "Boyalı jant kapıda bekliyor, paleti yetiştiremiyoruz."
+  },
+  {
+   "i": 3,
+   "kisi": "depo",
+   "kosul": {
+    "var": "forklift"
+   },
+   "metin": "İkinci forklift bütün gün park yerinde. Kirası işliyor."
+  },
+  {
+   "i": 3,
+   "kisi": "depo",
+   "metin": "Palet hazır, araç hazır. Jant geldikçe yüklüyoruz."
+  }
+ ],
+ "kisiler": {
+  "usta": "Halil Usta",
+  "operator": "Murat",
+  "boyaci": "Cemal Usta",
+  "depo": "Sevim Hanım",
+  "genel": "Tülin Arıkan"
+ },
+ "gorev": "Müşterilere günde 120 jant söz verilmiş, hat 100 civarında çıkarıyor. Eksik her jant ceza, boş duran her makine masraf. 30 iş günü sende.\n\nHedef: dönem sonunda fabrikanın değeri {hedef} bin TL. Yani kasa artı makinelerin ikinci el değeri, eksi borç.",
+ "son": {
+  "terfi": {
+   "baslik": "Hat müdürlüğü teklifi",
+   "metin": "{ad},\n\n30 günün sonunda fabrikanın değeri {varlik} bin TL. Hattı aldığından çok daha iyi bıraktın.\n\nHattın müdürlüğünü sana teklif ediyorum.\n\nTülin Arıkan\nGenel müdür"
+  },
+  "devam": {
+   "baslik": "Göreve devam",
+   "metin": "{ad},\n\n30 günün sonunda fabrikanın değeri {varlik} bin TL. Hat kâra geçti ama beklediğim {hedef} bin TL'nin altında kaldı.\n\nAynı görevle devam ediyorsun. Aşağıdaki notlara bak.\n\nTülin Arıkan\nGenel müdür"
+  },
+  "geri": {
+   "baslik": "Dönem hedefin altında",
+   "metin": "{ad},\n\n30 günün sonunda fabrikanın değeri {varlik} bin TL. Bu sonuçla hattı aynı biçimde sürdüremeyiz.\n\nNeyin kaçtığını aşağıya yazdım. Dönemi yeniden denemeni isterim.\n\nTülin Arıkan\nGenel müdür"
+  },
+  "iflas": {
+   "baslik": "Kasada para kalmadı",
+   "metin": "{ad},\n\nKasa eksi {eksi} bin TL'ye düştü, banka krediyi kesti. Hattı durdurmak zorundayız.\n\nNeyin kaçtığını aşağıya yazdım. Dönemi yeniden denemeni isterim.\n\nTülin Arıkan\nGenel müdür"
+  }
+ },
+ "yontem": [
+  {
+   "ad": "Kısıtlar teorisi",
+   "f": "Hattın çıkışı = en yavaş istasyonun çıkışı"
+  },
+  {
+   "ad": "Katkı payı",
+   "f": "Katkı = satış fiyatı - malzeme ve boya"
+  },
+  {
+   "ad": "Geri ödeme süresi",
+   "f": "Gün = yatırım / günlük ek kâr"
+  }
+ ]
+}

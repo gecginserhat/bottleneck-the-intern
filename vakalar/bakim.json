@@ -1,0 +1,1404 @@
+{
+ "id": "bakim",
+ "birim": "Bakım",
+ "surum": 1,
+ "tohum": 6149,
+ "firma": "Yeldere Jant",
+ "hedef": 130,
+ "netDakika": 480,
+ "katki": 850,
+ "gunler": [
+  "13 Nisan Pazartesi",
+  "14 Nisan Salı",
+  "15 Nisan Çarşamba",
+  "16 Nisan Perşembe",
+  "17 Nisan Cuma"
+ ],
+ "ilkDakika": 30,
+ "karsilama": "Bu hafta bakımdasın, yöneticin Gülay Ersöz. Hat yine 130'un altında. Geçen haftaki büyük iğ arızası herkesin dilinde.",
+ "sureler": {
+  "gozlem": 30,
+  "olcum": 60,
+  "konusma": 20,
+  "kayit": 30,
+  "hesap": 10,
+  "mail": 15,
+  "danisman": 10
+ },
+ "takvim": [
+  {
+   "gun": 1,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Bakım ekibiyle tanışma"
+  },
+  {
+   "gun": 1,
+   "dk": 420,
+   "sure": 45,
+   "ad": "Kilitleme ve etiketleme eğitimi"
+  },
+  {
+   "gun": 2,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah bakım toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah bakım toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 240,
+   "sure": 60,
+   "ad": "Yedek parça sayımı"
+  },
+  {
+   "gun": 4,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah bakım toplantısı"
+  },
+  {
+   "gun": 5,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah bakım toplantısı"
+  }
+ ],
+ "ayar": {
+  "robot": [
+   1,
+   1.3,
+   1,
+   1
+  ],
+  "kisa": {
+   "olasilik": 0.32,
+   "sure": [
+    6,
+    12
+   ]
+  },
+  "arizaSans": 0.12
+ },
+ "gecmis": [
+  {
+   "gun": "6 Nis Pzt"
+  },
+  {
+   "gun": "7 Nis Sal"
+  },
+  {
+   "gun": "8 Nis Çar",
+   "ayar": {
+    "buyuk": {
+     "saat": 1,
+     "i": 1,
+     "dk": 95
+    }
+   },
+   "haric": true,
+   "not": "8 Nisan 10.00: Tezgâh iğ rulmanı değişti, 95 dakika. (Bakım)"
+  },
+  {
+   "gun": "9 Nis Per"
+  },
+  {
+   "gun": "10 Nis Cum"
+  }
+ ],
+ "sorun": [
+  {
+   "id": "hedef",
+   "metin": "Tezgâh gün içinde duruyor, hat günde 130 jantı bulamıyor."
+  },
+  {
+   "id": "kalite",
+   "metin": "Tezgâhtan çıkan jantların ölçüsü bozuk."
+  },
+  {
+   "id": "parca",
+   "metin": "Depoda tezgâh için yedek parça bulunmuyor."
+  }
+ ],
+ "dogruSorun": "hedef",
+ "nedenler": [
+  {
+   "id": "ig",
+   "ad": "İğ arızası üretimi düşürüyor"
+  },
+  {
+   "id": "operator",
+   "ad": "Operatör makinenin başında durmuyor"
+  },
+  {
+   "id": "yas",
+   "ad": "Tezgâh eskidi, kesmesi yavaşladı"
+  },
+  {
+   "id": "kisa",
+   "ad": "Fikstür sensörü yüzünden gün boyu kısa kısa duruyor"
+  },
+  {
+   "id": "dokum",
+   "ad": "Döküm tezgâhı jantsız bırakıyor"
+  }
+ ],
+ "kok": "kisa",
+ "gozlem": [
+  {
+   "soru": "Pres açıldıktan sonra robot kolu ne yapıyor?",
+   "say": null,
+   "ad": "Döküm gözlemi",
+   "secenek": [
+    {
+     "id": "ariza",
+     "metin": "Döküm arızalı, duruyor",
+     "dogru": [
+      "ariza",
+      0.5
+     ],
+     "not": "Döküme baktığımda arızalıydı, ekip başındaydı.",
+     "destek": [
+      "dokum"
+     ]
+    },
+    {
+     "id": "dolu",
+     "metin": "Jantı elinde tutup bandın boşalmasını bekliyor",
+     "dogru": [
+      "dolu",
+      0.12
+     ],
+     "not": "Dökümün robotu jantı bırakacak yer bulamıyor, elinde tutup bekliyor.",
+     "destek": [],
+     "curutur": [
+      "dokum"
+     ]
+    },
+    {
+     "id": "calisiyor",
+     "metin": "Hiç beklemeden banda bırakıyor",
+     "dogru": [
+      "calisiyor",
+      0
+     ],
+     "not": "Döküm hiç beklemeden çalışıyor.",
+     "destek": [
+      "dokum"
+     ]
+    }
+   ]
+  },
+  {
+   "soru": "Tezgâhta ne görüyorsun?",
+   "say": null,
+   "ad": "Tezgâh gözlemi",
+   "hazirla": "kisa",
+   "kamera": 12,
+   "secenek": [
+    {
+     "id": "ariza",
+     "metin": "Bakım ekibi başında, makine arızalı",
+     "dogru": [
+      "ariza",
+      0.4
+     ],
+     "not": "Tezgâha baktığımda arızalıydı, bakım ekibi başındaydı.",
+     "destek": [
+      "ig"
+     ]
+    },
+    {
+     "id": "kisa",
+     "metin": "Sarı ışıkla duruyor, operatör eğilip temizliyor, birkaç dakikada yeniden başlıyor",
+     "dogru": [
+      "kisa",
+      0.06
+     ],
+     "not": "Tezgâh sarı ışıkla durdu, operatör fikstürü temizledi, birkaç dakikada yeniden başladı. Kimse kayıt tutmadı.",
+     "destek": [
+      "kisa"
+     ],
+     "curutur": [
+      "operator"
+     ]
+    },
+    {
+     "id": "bekle",
+     "metin": "Boş duruyor, önünde jant yok",
+     "dogru": [
+      "bekle",
+      0.4
+     ],
+     "not": "Tezgâh boş duruyor, önünde jant yok.",
+     "destek": [
+      "dokum"
+     ]
+    },
+    {
+     "id": "calisiyor",
+     "metin": "Hiç durmadan çalışıyor",
+     "dogru": [
+      "calisiyor",
+      0
+     ],
+     "not": "Tezgâh izlediğim sürede hiç durmadı.",
+     "destek": [
+      "yas"
+     ],
+     "curutur": [
+      "kisa"
+     ]
+    }
+   ]
+  },
+  null,
+  null
+ ],
+ "olcum": {
+  "durus": {
+   "ad": "Duruş etüdü",
+   "istasyon": [
+    1
+   ],
+   "acik": "Tezgâh sarı ışıkla durunca dokun, yeniden başlayınca dokun.",
+   "kamera": 12,
+   "nokta": [
+    null,
+    [
+     "Tezgâh durdu",
+     "Tezgâh yeniden başladı"
+    ],
+    null,
+    null
+   ],
+   "not": [
+    "",
+    "Duruş etüdü: {gecen} dakikada {n} kısa duruş, ortalaması {dk} dakika. Bu tempoda günde {gunluk} dakika kadar eder.{uyari}",
+    "",
+    ""
+   ],
+   "destek": [
+    [],
+    [
+     "kisa"
+    ],
+    [],
+    []
+   ],
+   "curutur": [
+    [],
+    [
+     "ig"
+    ],
+    [],
+    []
+   ],
+   "ayrinti": true
+  },
+  "is": {
+   "ad": "Bir jantın çalışma süresi",
+   "istasyon": [
+    0,
+    1
+   ],
+   "acik": "Başlangıçta ve bitişte dokun. Arada makine durursa o turu sil.",
+   "nokta": [
+    [
+     "Üst kalıp indi",
+     "Robot jantı bandın üstüne getirdi"
+    ],
+    [
+     "Robot jantı almaya uzandı",
+     "Robot jantı banda bıraktı"
+    ],
+    null,
+    null
+   ],
+   "not": [
+    "Döküm bir jantı {ort} saniyede hazır ediyor. ({n} tur, en az {enaz}, en çok {encok})",
+    "Tezgâh durmadığında bir jantı {ort} saniyede bitiriyor. ({n} tur, en az {enaz}, en çok {encok})",
+    "",
+    ""
+   ],
+   "destek": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "curutur": [
+    [
+     "dokum"
+    ],
+    [
+     "yas"
+    ],
+    [],
+    []
+   ]
+  }
+ },
+ "tablolar": [
+  {
+   "id": "durus",
+   "ad": "Tezgâh duruş kayıtları",
+   "alt": "Bakım sistemi",
+   "tur": "durus",
+   "istasyon": [
+    1
+   ],
+   "deger": "Dakika",
+   "birim": "dakika",
+   "kod": {
+    "ariza": "Arıza",
+    "bakim": "Bakım"
+   },
+   "aciklama": "Sisteme yalnız 5 dakikadan uzun duruşlar girilir.",
+   "kanit": [
+    {
+     "id": "kay.durus.gun",
+     "grup": "Gün",
+     "suz": {},
+     "metin": "Kayıtlı {toplam} dakika duruşun {enV} dakikası tek günde: {enAd}.",
+     "destek": [
+      "ig"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "kay.durus.gun",
+     "grup": "Gün",
+     "suz": {
+      "Neden": "Arıza"
+     },
+     "metin": "Kayıtlı {toplam} dakika arızanın {enV} dakikası tek günde: {enAd}.",
+     "destek": [
+      "ig"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "kay.durus.neden",
+     "grup": "Neden",
+     "suz": {},
+     "metin": "Geçen haftadan bu yana sistemde {toplam} dakika tezgâh duruşu kayıtlı.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "uretim",
+   "ad": "Saatlik üretim",
+   "alt": "Döküm ve sevk adetleri",
+   "tur": "uretim",
+   "deger": "Sevk",
+   "birim": "sevk edilen jant",
+   "aciklama": "Sevk adedi palete dizilen janttır.",
+   "kanit": [
+    {
+     "id": "kay.uretim.gun",
+     "grup": "Gün",
+     "suz": {},
+     "hedefGun": "8 Nis Çar",
+     "metin": "İğ arızasının olduğu 8 Nisan'da {8 Nis Çar} jant çıkmış. Arıza olmayan günlerin ortalaması da {digerOrt}, hedefin altında.",
+     "destek": [
+      "kisa"
+     ],
+     "curutur": [
+      "ig"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alarm",
+   "ad": "Tezgâh alarm sayacı",
+   "alt": "Makinenin kendi ekranından",
+   "tur": "alarm",
+   "deger": "Adet",
+   "birim": "alarm",
+   "alarm": {
+    "kisa": "E214 Parça algılanmadı",
+    "buyuk": "E031 İğ sıcaklığı",
+    "ariza": "E118 Yağ basıncı",
+    "kapak": "E120 Kapak açık"
+   },
+   "aciklama": "Sayaç her alarmı yazar, süresini yazmaz. Bakım sistemine aktarılmaz.",
+   "kanit": [
+    {
+     "id": "kay.alarm",
+     "grup": "Alarm",
+     "suz": {},
+     "metin": "Makinenin en sık alarmı {sira1}: {deger1} kez. İğ alarmı {E031 İğ sıcaklığı} kez.",
+     "destek": [
+      "kisa"
+     ],
+     "curutur": [
+      "ig"
+     ]
+    },
+    {
+     "id": "kay.alarm.gun",
+     "grup": "Gün",
+     "suz": {
+      "Alarm": "E214 Parça algılanmadı"
+     },
+     "metin": "E214 Parça algılanmadı alarmı günde ortalama {gunOrt} kez geliyor.",
+     "destek": [
+      "kisa"
+     ],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "kart",
+   "ad": "Tezgâh bakım kartı",
+   "alt": "Son güncelleme: Ocak 2026",
+   "tur": "belge",
+   "kolon": [
+    "İş",
+    "Sıklık"
+   ],
+   "satir": [
+    [
+     "Yağ seviyesi kontrolü",
+     "Her vardiya"
+    ],
+    [
+     "Talaş arabasını boşaltma",
+     "Her gün"
+    ],
+    [
+     "Fikstür sensörü temizliği",
+     "Ayda bir"
+    ],
+    [
+     "Kızak ölçümü",
+     "3 ayda bir"
+    ],
+    [
+     "İğ titreşim ölçümü",
+     "6 ayda bir"
+    ]
+   ],
+   "aciklama": "Standart süre: bir jant 180 saniye.",
+   "kanit": [
+    {
+     "id": "kay.kart",
+     "metin": "Bakım kartında fikstür sensörünün temizliği ayda bir yazıyor.",
+     "destek": [
+      "kisa"
+     ],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "fiyat",
+   "ad": "Teklif ve maliyet listesi",
+   "alt": "Satın alma, Nisan 2026",
+   "tur": "maliyet",
+   "kolon": [
+    "İş",
+    "Bin TL",
+    "Ödeme"
+   ],
+   "aciklama": "Kayıp ya da kazanılan her jantın katkısı 850 TL alınır.",
+   "kanit": []
+  }
+ ],
+ "hesapTur": [
+  "kayip",
+  "parca",
+  "adet",
+  "kazanc"
+ ],
+ "hesaplar": [
+  {
+   "id": "kayip",
+   "ad": "Gün nereye gidiyor?",
+   "alan": [
+    [
+     "planli",
+     "Günlük net çalışma, dakika"
+    ],
+    [
+     "kayitli",
+     "Günde kayıtlı duruş, dakika"
+    ],
+    [
+     "adet",
+     "Günde çıkan jant"
+    ],
+    [
+     "saniye",
+     "Bir jantın süresi, saniye"
+    ]
+   ],
+   "adim": [
+    [
+     "uretim",
+     "adet * saniye / 60"
+    ],
+    [
+     "acik",
+     "planli - uretim - kayitli"
+    ]
+   ],
+   "metin": "{planli} dakikanın {uretim} dakikası üretime gitmiş, {kayitli} dakikası kayıtlı duruş. Kalan {acik} dakikanın kaydı yok.",
+   "denetim": {
+    "planli": [
+     480,
+     0.01
+    ],
+    "adet": [
+     "baz",
+     0.08
+    ],
+    "saniye": [
+     "is.1",
+     0.15
+    ]
+   },
+   "kanit": {
+    "id": "hes.kayip",
+    "destek": [
+     "kisa"
+    ],
+    "curutur": [
+     "ig"
+    ]
+   }
+  }
+ ],
+ "oneriler": [
+  {
+   "id": "ig_revizyon",
+   "istasyon": 1,
+   "neden": [
+    "ig"
+   ],
+   "ad": "Tezgâhın iğini komple revizyona sok",
+   "maliyet": 420,
+   "odeme": "tek",
+   "etki": {
+    "asinma": [
+     null,
+     0.004,
+     null,
+     null
+    ]
+   },
+   "denenir": false,
+   "ilgili": "usta",
+   "onay": "Pahalı ama iğ gerçekten yorgun. Servis bu gece giriyor, sabaha yetiştirecekler.",
+   "sonuc": {
+    "yok": "İğ yenilendi, tezgâh hiç arıza vermedi ama gün yine {adet} jant. Öncesi {once}. Büyük arıza ayda bir oluyormuş, her günkü açığı o yapmıyormuş.",
+    "az": "İğ yenilendi, gün {adet} jantla kapandı. Öncesi {once}. 420 bin için küçük bir artış. Her günkü açığın sebebi bu değil."
+   }
+  },
+  {
+   "id": "operator2",
+   "istasyon": 1,
+   "neden": [
+    "operator"
+   ],
+   "ad": "Tezgâha ikinci operatör ver",
+   "maliyet": 3.5,
+   "odeme": "gun",
+   "etki": {
+    "kisa": {
+     "sure": [
+      5,
+      9
+     ]
+    }
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Nihat Bey'den bir kişi istedim, yarın sabah tezgâhta iki kişi olacak.",
+   "sonuc": {
+    "az": "İki kişiyle {adet} jant çıktı, öncesi {once}. Duruşa daha çabuk yetişiyorlar, duruş sayısı ise aynı. Makine neden bu kadar sık duruyor, soru hâlâ açık.",
+    "yok": "İki kişiyle {adet} jant çıktı, öncesi {once}. Makine yine aynı sıklıkta durdu."
+   }
+  },
+  {
+   "id": "kizak",
+   "istasyon": 1,
+   "neden": [
+    "yas"
+   ],
+   "ad": "Tezgâhın kızak ve tahrikini yenile",
+   "maliyet": 310,
+   "odeme": "tek",
+   "etki": {
+    "isleme": 1.15
+   },
+   "denenir": false,
+   "ilgili": "usta",
+   "onay": "Kızak ölçüsü sınırın içindeydi ama rakam koymuşsun. Ekip gece çalışacak, sabaha hazır.",
+   "sonuc": {
+    "yok": "Kızakları yeniledik, {adet} jant çıktı. Öncesi {once}. Kesme zaten standardındaydı. 310 bini yanlış yere harcadık.",
+    "az": "Kızakları yeniledik, {adet} jant çıktı. Öncesi {once}. Makine çalışırken hızlı, sorun çalışmadığı zamanlarda."
+   }
+  },
+  {
+   "id": "hava",
+   "istasyon": 1,
+   "neden": [
+    "kisa"
+   ],
+   "ad": "Fikstür sensörüne hava üfleme ve siper tak, temizliğini vardiya başı kartına yaz",
+   "maliyet": 42,
+   "odeme": "tek",
+   "etki": {
+    "kisa": {
+     "olasilik": 0.03
+    }
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Bunu ben bulmalıydım. Hava hattı makineye iki metre uzakta, siperi atölyede yaparız. Yarın sabah vardiyadan önce takılıyor, kartı da değiştiriyorum.",
+   "sonuc": {
+    "tuttu": "Gün {adet} jantla kapandı, öncesi {once}. Murat bütün gün bir iki kere kapak açtı. Sayacı kendim okudum. Eline sağlık.",
+    "az": "Gün {adet} jantla kapandı, öncesi {once}. Duruşlar çok azaldı, hedefe az kaldı."
+   }
+  },
+  {
+   "id": "ogle_temizlik",
+   "istasyon": 1,
+   "neden": [
+    "kisa"
+   ],
+   "ad": "Sensörü her öğle molasında temizle",
+   "maliyet": 1,
+   "odeme": "gun",
+   "etki": {
+    "kisa": {
+     "olasilik": 0.22
+    }
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Ucuz ve hızlı. Yarından itibaren molada bir bakımcı sensörü temizleyecek.",
+   "sonuc": {
+    "az": "Temizlikten sonra {adet} jant çıktı, öncesi {once}. Mola sonrası iyi gidiyor, iki saat sonra yine talaş doluyor. Kalıcı bir çözüm lazım.",
+    "yok": "Öğlen temizledik, {adet} jant çıktı. Öncesi {once}. İki saatte yeniden talaş doldu."
+   }
+  },
+  {
+   "id": "dokum_hiz",
+   "istasyon": 0,
+   "neden": [
+    "dokum"
+   ],
+   "ad": "Döküm çevrimini kısalt, kalıp soğutmasını güçlendir",
+   "maliyet": 90,
+   "odeme": "tek",
+   "etki": {
+    "hiz": [
+     1.3,
+     null,
+     null,
+     null
+    ]
+   },
+   "denenir": true,
+   "ilgili": "usta",
+   "onay": "Halil Usta zaten istiyordu. Soğutma hattını bu gece bağlıyoruz.",
+   "sonuc": {
+    "yok": "Döküm hızlandı, akşam {adet} jant. Öncesi {once}. Tezgâhın önündeki sıra uzadı, o kadar. Jant beklemiyormuş demek ki."
+   }
+  },
+  {
+   "id": "mesai",
+   "istasyon": -1,
+   "neden": [
+    "ig",
+    "operator",
+    "yas",
+    "kisa",
+    "dokum"
+   ],
+   "ad": "Her gün 2 saat fazla mesai yap",
+   "maliyet": 46,
+   "odeme": "gun",
+   "etki": {
+    "mesai": 120
+   },
+   "denenir": true,
+   "ilgili": "usta",
+   "onay": "Nihat Bey istemeye istemeye tamam dedi, yarın mesai var. Bu bir çözüm değil, onu ikimiz de biliyoruz.",
+   "sonuc": {
+    "tuttu": "Mesaiyle {adet} jant çıktı, öncesi {once}. Günde 46 bin mesai ödüyoruz, getirdiğinden fazla. Makine hâlâ aynı sıklıkta duruyor.",
+    "az": "Mesaiyle {adet} jant çıktı, öncesi {once}. Günde 46 bin mesai ödüyoruz, getirdiğinden fazla.",
+    "yok": "Mesaiye rağmen {adet} jant. Öncesi {once}."
+   }
+  }
+ ],
+ "kararlar": [
+  {
+   "id": "onay",
+   "ad": "Kalıcı uygulama onayı",
+   "cumle": "Uygun görürseniz yarın sabah uygulanması için onayınızı rica ederim."
+  },
+  {
+   "id": "deneme",
+   "ad": "Bir vardiyalık deneme izni",
+   "cumle": "Yarın bir vardiya denemek için izninizi rica ederim. Sonucu akşam sayıyla paylaşırım."
+  },
+  {
+   "id": "bilgi",
+   "ad": "Yalnız bilgi veriyorum",
+   "cumle": "Bilginize sunarım."
+  }
+ ],
+ "yonetici": "bakim",
+ "kurallar": {
+  "bilgi": "Notunu aldım. Bir bulgu eklersen iş emrine bağlarım, böyle bir şey yapamam.",
+  "bilgiKanitli": "Aldım, dosyaya koydum. Makinenin başında gördüğünle kayıtta yazanı hep yan yana koy.",
+  "kanitYok": "Bunu neye dayanarak söylüyorsun? Benim ekibimin işi hakkında yazıyorsun, elinde ölçüm ya da kayıt olsun.",
+  "nedenYok": "Ne yapalım demişsin, neden durduğunu yazmamışsın. Teşhis koymadan parça değiştirmem.",
+  "nedenUymuyor": "Teşhisin \"{neden}\", tedavin \"{oneri}\". Bu ikisi aynı arızaya ait değil. Yeniden düşün.",
+  "kanitUymuyor": "Eklediğin bulgular \"{neden}\" demiyor. Hangisine bakıp bu sonuca vardın?",
+  "kanitCelisiyor": "Kendi eklediğin bulgu seni yalanlıyor: \"{kanit}\". Önce bunu çöz.",
+  "guvenilmez": "\"{kanit}\" yazmışsın. Makinenin başına gidip baktım, tutmuyor. Yeniden ölç.",
+  "tekKanit": "Tek bulguyla makineye dokundurmam. Kayıtta gördüysen sahada izle, birinden duyduysan ölç. Ya da bir vardiya deneyelim.",
+  "tekKaynak": "Hepsi aynı kaynaktan. Kayıt eksik olabilir, insan unutabilir, göz yanılabilir. İkisini birbirine doğrulat.",
+  "rakamYok": "Ne kadar kazanacağız, kaça mal olacak? Nihat Bey bana ilk bunu soracak.",
+  "rakamYanlisTur": "Hesabın işe yarar ama sorduğum bu değil. Günde kaç jant kazanıyoruz, kaç lira eder?",
+  "rakamBaz": "Bugünkü üretimi günde {yazilan} jant almışsın. Sistemde {gercek}. Düzelt, öyle bakalım.",
+  "rakamUcuk": "Günde {yazilan} jant bu tezgâhtan çıkmaz. Hangi süreyle hesapladın?",
+  "rakamEksi": "Beklediğin sayı bugünkünden yüksek değil. Makineyi boşuna durdurmam.",
+  "maliyetYok": "Maliyeti boş bırakmışsın. Satın almanın listesi sende de açık.",
+  "maliyetYanlis": "Maliyete {yazilan} yazmışsın, listede başka duruyor. Tutarı ve ödeme biçimini kontrol et.",
+  "denenmez": "Bunun denemesi olmaz, makine sökülür. İstiyorsan kalıcı onay iste, kanıtını ona göre koy.",
+  "tekrar": "Bunu zaten yaptık. Yeni bir şey bulduysan onu yaz.",
+  "denemeOnay": "Bir vardiya deneyelim. {onay} Akşam sayaca birlikte bakarız.",
+  "denemeKalici": "Deneme işe yaradı, öyle bırakıyorum.",
+  "denemeGeri": "Denemeyi geri aldık, eski düzene döndük.",
+  "bilgisiz": "Bir şey daha: {kisi} bu işten makinenin başında haberdar oldu. Bilgiye eklemen gerekirdi, bir dahakine unutma.",
+  "onayKapanis": "Sonucu yarın akşam sayıdan görürüz."
+ },
+ "yanlisKisi": {
+  "operator": "Ben makineyi çalıştırırım, buna karar veremem. Gülay Hanım'a yaz. Maile de paydosta bakabildim.",
+  "usta": "Evlat tezgâhın bakımı Gülay Hanım'da. Ona yaz, vakit kaybetme.",
+  "mudur": "Bu hafta bakımdasın. Önce Gülay Hanım'a yaz, para gerekiyorsa o bana gelir.",
+  "kalite": "Selam, bu konu bakımın. Gülay Hanım'a iletmen gerekiyor.",
+  "ik": "Merhaba, bu konuda yöneticin Gülay Hanım. Ona yazmalısın.",
+  "planlama": "Merhaba, tezgâh konusunda karar Gülay Hanım'ın. Sonucu bana da haber verirsen planı güncellerim."
+ },
+ "kisiler": [
+  {
+   "id": "bakim",
+   "ad": "Gülay Ersöz",
+   "unvan": "Bakım şefi",
+   "hitap": "Gülay Hanım",
+   "guven": 42,
+   "yer": 2,
+   "nokta": "Tezgâhın yanında",
+   "musait": [
+    [
+     30,
+     180
+    ],
+    [
+     330,
+     540
+    ]
+   ],
+   "mesgul": "Gülay Hanım dış sahada. 12.00'ye kadar ya da 14.30'dan sonra tezgâhın yanında olur.",
+   "selam": [
+    "Merhaba. Kayıtlarımız açık, ne soracaksan.",
+    "Merhaba, buyur.",
+    "Gel, seninle konuşmak iyi geliyor. Ne buldun?"
+   ],
+   "sorular": [
+    {
+     "id": "kayit",
+     "soru": "Geçen haftayı sizden dinleyebilir miyim?",
+     "cevap": "Çarşamba iğ rulmanı gitti, 95 dakikada değiştirdik. Benim ekibim iyi iş çıkardı. Kayıtta onun dışında büyük bir şey yok. Hattın açığını bana sorarsan oradan derim.",
+     "guven": 4,
+     "kanit": {
+      "id": "kon.bakim.ig",
+      "metin": "Gülay Hanım: 8 Nisan'da iğ rulmanı 95 dakikada değişti. Kayıtta başka büyük arıza yok.",
+      "destek": [
+       "ig"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "yas",
+     "soru": "Tezgâh eskidiği için yavaşlamış olabilir mi?",
+     "cevap": "Kızak ölçümünü martta yaptık, sınırın içinde. Kesme süresi ilk günkü gibi. Kronometreni al, kendin ölç.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.bakim.yas",
+      "metin": "Gülay Hanım: Kızak ölçümü martta yapıldı, sınırın içinde. Kesme süresi değişmedi.",
+      "destek": [],
+      "curutur": [
+       "yas"
+      ]
+     }
+    },
+    {
+     "id": "esik",
+     "soru": "Beş dakikadan kısa duruşlar neden kayda girmiyor?",
+     "cevap": "Sistem kurulurken öyle ayarlandı, yoksa ekibin işi gücü kayıt girmek olurdu. Kısa duruş önemsizdir diye düşündük.",
+     "guven": 4,
+     "kanit": {
+      "id": "kon.bakim.esik",
+      "metin": "Gülay Hanım: 5 dakikadan kısa duruşlar sisteme bilerek girilmiyor.",
+      "destek": [
+       "kisa"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "sensor",
+     "soru": "Makinede en sık E214 alarmı var. Bu ne anlama geliyor?",
+     "kosul": {
+      "kanit": [
+       "kay.alarm",
+       "kay.alarm.gun",
+       "kon.operator.kac"
+      ]
+     },
+     "cevap": "Parça yerinde algılanmadı demek. Fikstürdeki sensörün önüne talaş dolunca verir. Kartta temizliği ayda bir yazıyor. Bu kadar sık geldiğini bana bildiren olmadı, sayacı da aktarmıyoruz. Haklısın, buna bakmalıydım.",
+     "guven": 8,
+     "kanit": {
+      "id": "kon.bakim.sensor",
+      "metin": "Gülay Hanım: E214, fikstür sensörünün önü talaşla dolunca gelir. Temizliği ayda bir yapılıyor.",
+      "destek": [
+       "kisa"
+      ],
+      "curutur": [
+       "yas"
+      ],
+      "ayrinti": true
+     }
+    },
+    {
+     "id": "mail",
+     "soru": "Size bir öneri yazarsam nelere bakarsınız?",
+     "cevap": "Makine neden duruyor, bunu iki ayrı yerden göster. Sonra kaça mal olur, günde kaç jant getirir. Ekibimi suçlayan cümle görürsem geri yollarım.",
+     "guven": 5
+    },
+    {
+     "id": "suc",
+     "soru": "Bakım işini eksik yaptığı için mi duruyor bu makine?",
+     "cevap": "Bakım planım imzalı, tarihleri belli. Bir şey iddia ediyorsan ölçümünle gel.",
+     "guven": -14
+    }
+   ]
+  },
+  {
+   "id": "operator",
+   "ad": "Murat Şen",
+   "unvan": "Tezgâh operatörü",
+   "hitap": "Murat",
+   "guven": 32,
+   "yer": 2,
+   "nokta": "Tezgâhın kumandasında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Buyur, elim işte ama söyle.",
+    "Gel, ne lazım?",
+    "Geldin mi, bak sana ne anlatacağım."
+   ],
+   "sorular": [
+    {
+     "id": "tanis",
+     "soru": "Kolay gelsin. Yanında biraz durup makineyi nasıl çalıştırdığını öğrenebilir miyim?",
+     "cevap": "Dur tabii. Altı yıldır bu tezgâhtayım. Sesinden anlarım nasıl kestiğini. Genelde gelirler, sayıya bakıp giderler.",
+     "guven": 14
+    },
+    {
+     "id": "haller",
+     "soru": "Makine gün içinde hangi hallerde duruyor?",
+     "cevap": "Geçen çarşamba iğ gitti, herkes onu konuşuyor. Onun dışında ufak tefek takılır, kapağı açar üflerim, gider. Onu saymıyorum bile.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.operator.haller",
+      "metin": "Murat: İğ arızası dışında makine ufak tefek takılıyor, kapağı açıp üfleyince çalışıyor.",
+      "destek": [
+       "kisa"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "kac",
+     "soru": "O ufak takılmalar ne sıklıkta oluyor, her biri ne kadar sürüyor?",
+     "kosul": {
+      "soruldu": [
+       "operator.haller"
+      ],
+      "guven": 40
+     },
+     "cevap": "Hiç saymadım. On jantta üç kere vardır. Kapak, talaş, reset derken iki üç dakika, bazen dört. Şimdi sen sorunca çokmuş gibi geldi.",
+     "guven": 7,
+     "kanit": {
+      "id": "kon.operator.kac",
+      "metin": "Murat: On jantta yaklaşık üç kere takılıyor, her seferi iki ile dört dakika.",
+      "destek": [
+       "kisa"
+      ],
+      "curutur": [
+       "yas"
+      ]
+     }
+    },
+    {
+     "id": "yazma",
+     "soru": "Bunları birine bildirdin mi?",
+     "kosul": {
+      "soruldu": [
+       "operator.kac"
+      ],
+      "guven": 45
+     },
+     "cevap": "Kışın söyledim, talaş çoğaldı dedim. Kâğıda yaz dediler, sistem beş dakikanın altını almadı. Ben de bıraktım.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.operator.yazma",
+      "metin": "Murat: Takılmaları kışın bildirdim. Sistem 5 dakikadan kısa duruşu kabul etmediği için kayda girmedi.",
+      "destek": [
+       "kisa"
+      ],
+      "curutur": [
+       "operator"
+      ],
+      "ayrinti": true
+     }
+    },
+    {
+     "id": "suc",
+     "soru": "Makinenin başında durmadığın zamanlar oluyor mu?",
+     "cevap": "Gel kamerayı izleyelim istersen. Tuvalete bile koşarak gidiyorum ben.",
+     "guven": -15
+    }
+   ]
+  },
+  {
+   "id": "usta",
+   "ad": "Halil Demirtaş",
+   "unvan": "Vardiya ustası",
+   "hitap": "Halil Usta",
+   "guven": 38,
+   "yer": 1,
+   "nokta": "Dökümün yanında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Söyle, işim var.",
+    "Gel mühendis, ne lazım?",
+    "Gel evlat, çay içer misin? Anlat."
+   ],
+   "sorular": [
+    {
+     "id": "ig",
+     "soru": "Halil Usta, hat sizce neden yine geride?",
+     "cevap": "Geçen çarşamba tezgâhın iği gitti, iki saate yakın yattık. O gün bugündür toparlayamadık. O iğ değişmeli komple.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.usta.ig",
+      "metin": "Halil Usta: İğ arızasından beri toparlanamadık, iğ komple değişmeli.",
+      "destek": [
+       "ig"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "onceki",
+     "soru": "İğ arızasından önceki günler nasıldı?",
+     "kosul": {
+      "soruldu": [
+       "usta.ig"
+      ]
+     },
+     "cevap": "Önceki günler... Pazartesi salı da 130 yoktu galiba. Doğru ya, iğ o zaman sağlamdı.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.usta.onceki",
+      "metin": "Halil Usta: İğ sağlamken de, arızadan önceki günlerde hat 130'u bulmuyordu.",
+      "destek": [],
+      "curutur": [
+       "ig"
+      ]
+     }
+    },
+    {
+     "id": "murat",
+     "soru": "Tezgâhın operatörü işinin başında oluyor mu?",
+     "cevap": "Murat mı? Bütün gün o makineyle boğuşuyor. Kapağı aç kapa, aç kapa. Ondan çalışkanı yok burada.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.usta.murat",
+      "metin": "Halil Usta: Murat hep makinenin başında, gün boyu kapağı açıp kapatıyor.",
+      "destek": [
+       "kisa"
+      ],
+      "curutur": [
+       "operator"
+      ]
+     }
+    },
+    {
+     "id": "jant",
+     "soru": "Tezgâhın jantsız kaldığı oluyor mu?",
+     "cevap": "Yok. Dökümden gelen jant önünde sıra bekler. Ben bazen presi yavaşlatıyorum, yer kalmıyor.",
+     "guven": 4,
+     "kanit": {
+      "id": "kon.usta.jant",
+      "metin": "Halil Usta: Tezgâhın önünde hep jant bekler, jantsız kaldığı olmaz.",
+      "destek": [],
+      "curutur": [
+       "dokum"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "digerKisiler": [
+  {
+   "id": "mudur",
+   "ad": "Nihat Karaca",
+   "unvan": "Üretim müdürü",
+   "hitap": "Nihat Bey"
+  },
+  {
+   "id": "kalite",
+   "ad": "Deniz Yalın",
+   "unvan": "Kalite mühendisi",
+   "hitap": "Deniz Hanım"
+  },
+  {
+   "id": "ik",
+   "ad": "Pelin Sarı",
+   "unvan": "İnsan kaynakları",
+   "hitap": "Pelin Hanım"
+  },
+  {
+   "id": "planlama",
+   "ad": "Okan Tezel",
+   "unvan": "Planlama uzmanı",
+   "hitap": "Okan Bey"
+  },
+  {
+   "id": "danisman",
+   "ad": "Feride Uluğ",
+   "unvan": "Danışman mühendis",
+   "hitap": "Feride Hanım",
+   "yazilmaz": true
+  },
+  {
+   "id": "sistem",
+   "ad": "Bilgi işlem",
+   "unvan": "Otomatik ileti",
+   "hitap": "",
+   "yazilmaz": true
+  }
+ ],
+ "postalar": [
+  {
+   "id": "gorev",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "bakim",
+   "konu": "Bu haftaki işin: tezgâh duruşları",
+   "metin": "Merhaba {ad},\n\nBu hafta bizimlesin. Hat yine 130 jantın altında, Nihat Bey tezgâhı gösteriyor.\n\nGeçen çarşamba iğ rulmanı gitti, 95 dakikada değiştirdik. Kayıtlarda ondan başka büyük duruş yok. Ben nedenin bu olduğunu düşünüyorum ama ölçülmüş bir şey görmek isterim.\n\nCumaya kadar:\n1. Tezgâh neden duruyor, günde kaç dakika kaybediyoruz.\n2. Neye dayandığın.\n3. Ne yapalım, kaça mal olur, günde kaç jant getirir.\n\nOnayladığım iş ertesi sabah vardiyadan önce yapılır.\n\nGülay Ersöz\nBakım şefi"
+  },
+  {
+   "id": "kaliteIyi",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "kalite",
+   "konu": "Bidon dolabı",
+   "kosul": {
+    "birim": [
+     "kalite",
+     true
+    ]
+   },
+   "metin": "Merhaba {ad},\n\nIsıtmalı dolap iki haftadır çalışıyor, ret günde 3-4 civarında. Cemal Usta selam söyledi. Bakımda kolay gelsin.\n\nDeniz"
+  },
+  {
+   "id": "kaliteKotu",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "kalite",
+   "konu": "Boya retleri",
+   "kosul": {
+    "birim": [
+     "kalite",
+     false
+    ]
+   },
+   "metin": "Merhaba {ad},\n\nSenden sonra bidon değişimlerinin başında durduk. Yeni bidon soğuk takılıyormuş, ısıtmalı dolabı geri getirdik, ret düştü. Dosyan açıktı, kapattım. Bakımda kolay gelsin.\n\nDeniz"
+  },
+  {
+   "id": "mudur1",
+   "gun": 1,
+   "dk": 180,
+   "kimden": "mudur",
+   "konu": "Tezgâh",
+   "metin": "{ad},\n\nGülay Hanım'ın kayıtlarına göre makine geçen hafta bir kere durmuş. Benim gördüğüm sayı ise her gün eksik. İkisi aynı anda nasıl doğru oluyor, bunu merak ediyorum.\n\nNihat"
+  },
+  {
+   "id": "yemek",
+   "gun": 1,
+   "dk": 180,
+   "kimden": "sistem",
+   "konu": "Yemekhane haftalık menü",
+   "metin": "Pazartesi: mercimek, orman kebabı, pilav\nSalı: yayla çorbası, karnıyarık, bulgur\nÇarşamba: tarhana, tavuk haşlama, makarna\nPerşembe: ezogelin, kuru fasulye, pilav\nCuma: domates çorbası, köfte, salata\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "bakim2",
+   "gun": 2,
+   "dk": 30,
+   "kimden": "bakim",
+   "konu": "Dün",
+   "metin": "{ad},\n\nDün {dun} jant çıkmış, sistemde kayıtlı büyük duruş yok. Akşama kısa bir not yaz: makinenin başında ne gördün, neyi eledin.\n\nGülay"
+  },
+  {
+   "id": "okan1",
+   "gun": 2,
+   "dk": 120,
+   "kimden": "planlama",
+   "konu": "İğ arızası telafisi",
+   "metin": "Merhaba {ad},\n\nPlana yalnız geçen haftaki iğ arızasını yazdım, 95 dakika kayıp. Bu hafta normale dönüyoruz diye müşteriye bilgi vereyim mi?\n\nOkan",
+   "yanit": [
+    {
+     "ad": "Beklemenizi öneririm. Arıza olmayan günlerde de 130 çıkmamış, nedenini arıyoruz.",
+     "sure": 5,
+     "puan": 2,
+     "cevap": "İyi ki sordum. Tarih vermiyorum, senden haber bekliyorum."
+    },
+    {
+     "ad": "Olur, iğ değişti, normale döneriz.",
+     "sure": 5,
+     "puan": -2,
+     "cevap": "Yazdım. Dün akşam sayıya baktım, yine eksik. Müşteriye ne diyeceğim şimdi?"
+    }
+   ]
+  },
+  {
+   "id": "murat1",
+   "gun": 2,
+   "dk": 300,
+   "kimden": "operator",
+   "konu": "talaş",
+   "metin": "Kolay gelsin, dün gelince diyecektim unuttum. Alüminyum talaşı bu ara çok uzun çıkıyor, her yere doluyor. İşine yarar mı bilmem.\n\nMurat",
+   "yanit": [
+    {
+     "ad": "Yarar, sağ ol. Yarım saat yanında durup talaşın nereye dolduğuna bakayım.",
+     "sure": 30,
+     "puan": 2,
+     "kanit": {
+      "id": "istek.talas",
+      "kaynak": "saha",
+      "metin": "Murat'ın yanında baktım: uzun talaş fikstürdeki sensörün önüne doluyor, makine parçayı göremeyip duruyor.",
+      "destek": [
+       "kisa"
+      ],
+      "curutur": [
+       "yas",
+       "operator"
+      ]
+     },
+     "cevap": "Gördün mü, işte hep orası. İlk defa biri dönüp baktı."
+    },
+    {
+     "ad": "Teşekkürler, not aldım.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Tamamdır."
+    }
+   ]
+  },
+  {
+   "id": "sifre",
+   "gun": 3,
+   "dk": 30,
+   "kimden": "sistem",
+   "konu": "Forklift yolu boyanacak",
+   "metin": "Cumartesi günü forklift yolları yeniden boyanacaktır. Lütfen yol üzerinde palet bırakmayınız.\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "bakim3",
+   "gun": 3,
+   "dk": 30,
+   "kimden": "bakim",
+   "konu": "İş emri",
+   "kosul": {
+    "oneriYok": true
+   },
+   "metin": "{ad},\n\nHenüz senden iş emrine dönecek bir şey gelmedi. Yapılacak iş varsa bir gece lazım, sonucu ertesi akşam görürüz. Sona bırakma.\n\nGülay"
+  },
+  {
+   "id": "ik1",
+   "gun": 4,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Staj ara görüşmesi",
+   "metin": "Merhaba {ad},\n\nÜçüncü birimin bitiyor. Haftaya on dakikalık bir ara görüşme yapalım, sana hangi saat uyar?\n\nPelin",
+   "yanit": [
+    {
+     "ad": "Pazartesi 15.00 benim için uygun.",
+     "sure": 5,
+     "puan": 1,
+     "cevap": "Takvime yazdım, görüşürüz."
+    },
+    {
+     "ad": "Haftaya haberleşelim.",
+     "sure": 0,
+     "puan": 0,
+     "cevap": "Peki, pazartesi yazarım."
+    }
+   ]
+  },
+  {
+   "id": "ik2",
+   "gun": 5,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Birim değerlendirmen bugün",
+   "metin": "Merhaba {ad},\n\nBakımdaki haftan bugün bitiyor. Akşam Gülay Hanım değerlendirmeni yazacak. Defterini tamamlamayı unutma.\n\nPelin"
+  }
+ ],
+ "ipuclari": [
+  {
+   "kosulYok": [
+    "kay.uretim.gun",
+    "kon.usta.onceki"
+   ],
+   "metin": "Herkes tek bir günü anlatıyor. O günü bir kenara koy, diğer günlerin sayısına bak. Onlar hedefi tutuyor mu?"
+  },
+  {
+   "kosulYok": [
+    "hes.kayip",
+    "goz.1",
+    "olc.durus.1"
+   ],
+   "metin": "480 dakikayı topla: üretime giden süre, kayıtlı duruş. Arada boşluk kalıyorsa makinenin başına git, kayıtta olmayanı gözünle ara."
+  },
+  {
+   "kosulYok": [
+    "kay.alarm",
+    "kon.operator.kac",
+    "kon.bakim.sensor",
+    "istek.talas"
+   ],
+   "metin": "Bakım sistemine girmeyen şeyi kim ya da ne biliyor? Makinenin kendi sayacına bak, sonra başındaki kişiyi dinle."
+  },
+  {
+   "kosulYok": [],
+   "metin": "Elinde yeterince şey var. İki ayrı kaynaktan bulgu ve beklediğin kazançla Gülay Hanım'a yaz. Kimseyi suçlama, makineyi anlat."
+  }
+ ],
+ "yorumlar": [
+  {
+   "yoksa": [
+    "kay.uretim.gun",
+    "kon.usta.onceki"
+   ],
+   "metin": "İğ arızasının olmadığı günlere bakmadın. O günlerde de hedef tutmuyordu."
+  },
+  {
+   "yoksa": [
+    "olc.durus.1"
+   ],
+   "metin": "Kısa duruşları kronometreyle ölçmedin. Kaç dakika kaybettiğimizi gösteren en güçlü bulgu oydu."
+  },
+  {
+   "yoksa": [
+    "kay.alarm",
+    "kay.alarm.gun"
+   ],
+   "metin": "Makinenin kendi alarm sayacına bakmadın. Bakım sisteminde olmayan bilgi oradaydı."
+  },
+  {
+   "yoksa": [
+    "hes.kayip"
+   ],
+   "metin": "Günün 480 dakikasını toplamadın. Kayıtlarla üretim arasındaki boşluk hesapla görünüyordu."
+  }
+ ],
+ "guvenYorumu": {
+  "kisi": "operator",
+  "esik": 48,
+  "metin": "Murat sana kimseye söylemediği şeyi anlattı. Makinenin başındaki insanı dinlemek bu işin yarısı."
+ },
+ "sonYazi": {
+  "iyi": "Açık konuşayım, haftaya iğ diye başladım. Kayda girmeyeni bulup bana gösterdin. Kartı değiştirdim, sayacı da sisteme bağlatıyorum.",
+  "eh": "Sonuca ulaştın. Bana gösterirken eksik bıraktıkların oldu, aşağıda yazıyor.",
+  "sayi": "Sayı yükseldi ama makinenin neden durduğunu bana sağlam gösteremedin. Aynı arıza geri gelirse yine baştan arayacağız.",
+  "kotu": "Tezgâh bu hafta da aynı durdu, hat hedefi bulamadı. Neyi kaçırdığını aşağıya yazdım."
+ },
+ "yontem": {
+  "ad": "Toplam Ekipman Etkinliği (OEE) ve kısa duruş analizi",
+  "anlat": "Bir makinenin kaybı yalnız büyük arıza değildir. Kayda girmeyen kısa duruşlar toplanınca büyük arızayı geçer. Bunu görmek için plan süresinden üretime giden süre çıkarılır, kalan boşluk sahada aranır. Operatörün günlük küçük temizliği üstlenmesine otonom bakım denir.",
+  "formul": [
+   {
+    "ad": "Etkinlik",
+    "f": "çıkan jant × bir jantın süresi ÷ planlı süre × 100",
+    "o": "{baz} × {is} sn ÷ 480 dk = yüzde {etkinlik}"
+   },
+   {
+    "ad": "Kayıt dışı kayıp",
+    "f": "planlı süre − üretim süresi − kayıtlı duruş",
+    "o": "kısa duruşlar günde yaklaşık {kisaGun} dk, büyük arıza ayda bir 95 dk"
+   },
+   {
+    "ad": "Kural",
+    "f": "duruş sayısı × ortalama süre",
+    "o": "günde {kisaSayi} duruş × {kisaOrt} dk"
+   }
+  ]
+ },
+ "kapanis": {
+  "soru": "Kısa duruşlar yeniden gözden kaçmasın diye ne öneriyorsun?",
+  "secenek": [
+   {
+    "ad": "Beş dakikadan uzun duruşlar için kayıt sürsün.",
+    "puan": 1,
+    "yorum": "Kapanışta eski kayıt kuralını korudun. Kısa duruşlar yine listeye girmez."
+   },
+   {
+    "ad": "Operatör duruşları aklında tutsun, çok olursa haber versin.",
+    "puan": 0,
+    "yorum": "Kapanışta sayımı operatörün hafızasına bıraktın. Kayıp zaten böyle görünmez kalmıştı."
+   },
+   {
+    "ad": "Tezgâh, süresi ne olursa olsun her duruşu saysın. Sayı her sabah toplantısında okunsun.",
+    "puan": 3,
+    "yorum": "Kapanışta kısa duruşu kayda aldın ve kimin bakacağını yazdın. Görünmeyen kayıp görünür oldu."
+   }
+  ]
+ },
+ "ilkIstasyon": 1
+}

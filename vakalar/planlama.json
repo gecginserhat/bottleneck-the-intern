@@ -1,0 +1,1454 @@
+{
+ "id": "planlama",
+ "birim": "Planlama",
+ "surum": 1,
+ "tohum": 7301,
+ "firma": "Yeldere Jant",
+ "hedef": 1,
+ "netDakika": 480,
+ "katki": 9000,
+ "olcut": {
+  "alan": "gec",
+  "ad": "geciken sipariş",
+  "yon": -1,
+  "enUcuk": 0,
+  "pay": 1,
+  "esik": [
+   2,
+   1,
+   0
+  ],
+  "konu": "Dünkü sonuç: {adet} geciken sipariş",
+  "gunSonu": "Dün {adet} sipariş araca yetişmedi."
+ },
+ "gunler": [
+  "4 Mayıs Pazartesi",
+  "5 Mayıs Salı",
+  "6 Mayıs Çarşamba",
+  "7 Mayıs Perşembe",
+  "8 Mayıs Cuma"
+ ],
+ "ilkDakika": 30,
+ "karsilama": "Bu hafta planlamadasın, yöneticin Okan Tezel. Hat çalışıyor ama siparişler araca yetişmiyor.",
+ "sureler": {
+  "gozlem": 30,
+  "olcum": 60,
+  "konusma": 20,
+  "kayit": 30,
+  "hesap": 10,
+  "mail": 15,
+  "danisman": 10
+ },
+ "takvim": [
+  {
+   "gun": 1,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Planlama ekibiyle tanışma"
+  },
+  {
+   "gun": 1,
+   "dk": 420,
+   "sure": 45,
+   "ad": "Sevkiyat sahası güvenlik eğitimi"
+  },
+  {
+   "gun": 2,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah plan toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah plan toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 390,
+   "sure": 45,
+   "ad": "Müşteri plan görüşmesi"
+  },
+  {
+   "gun": 4,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah plan toplantısı"
+  },
+  {
+   "gun": 5,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah plan toplantısı"
+  }
+ ],
+ "ayar": {
+  "robot": [
+   1,
+   1.3,
+   1,
+   1
+  ],
+  "boya": {
+   "renkSure": 90,
+   "parti": 10
+  }
+ },
+ "araclar": {
+  "oglen": {
+   "ad": "Öğle aracı, 12.00",
+   "kisa": "Öğle",
+   "dk": 180
+  },
+  "aksam": {
+   "ad": "Akşam aracı, 18.00",
+   "kisa": "Akşam",
+   "dk": 480
+  }
+ },
+ "siparis": [
+  {
+   "no": "S01",
+   "musteri": "Kuzey Oto",
+   "renk": "Siyah",
+   "arac": "oglen"
+  },
+  {
+   "no": "S02",
+   "musteri": "Aras Motor",
+   "renk": "Bronz",
+   "arac": "aksam"
+  },
+  {
+   "no": "S03",
+   "musteri": "Delta Römork",
+   "renk": "Siyah",
+   "arac": "aksam"
+  },
+  {
+   "no": "S04",
+   "musteri": "Kuzey Oto",
+   "renk": "Gümüş",
+   "arac": "oglen"
+  },
+  {
+   "no": "S05",
+   "musteri": "Aras Motor",
+   "renk": "Bronz",
+   "arac": "aksam"
+  },
+  {
+   "no": "S06",
+   "musteri": "Delta Römork",
+   "renk": "Siyah",
+   "arac": "oglen"
+  },
+  {
+   "no": "S07",
+   "musteri": "Kuzey Oto",
+   "renk": "Gümüş",
+   "arac": "aksam"
+  },
+  {
+   "no": "S08",
+   "musteri": "Aras Motor",
+   "renk": "Siyah",
+   "arac": "aksam"
+  },
+  {
+   "no": "S09",
+   "musteri": "Delta Römork",
+   "renk": "Bronz",
+   "arac": "aksam"
+  },
+  {
+   "no": "S10",
+   "musteri": "Kuzey Oto",
+   "renk": "Siyah",
+   "arac": "oglen"
+  },
+  {
+   "no": "S11",
+   "musteri": "Aras Motor",
+   "renk": "Gümüş",
+   "arac": "aksam"
+  },
+  {
+   "no": "S12",
+   "musteri": "Delta Römork",
+   "renk": "Siyah",
+   "arac": "aksam"
+  }
+ ],
+ "gecmis": [
+  {
+   "gun": "24 Nis Cum"
+  },
+  {
+   "gun": "27 Nis Pzt"
+  },
+  {
+   "gun": "28 Nis Sal"
+  },
+  {
+   "gun": "29 Nis Çar"
+  },
+  {
+   "gun": "30 Nis Per"
+  }
+ ],
+ "sorun": [
+  {
+   "id": "gec",
+   "metin": "Günlük 12 siparişin 4 tanesi araca yetişmiyor."
+  },
+  {
+   "id": "ret",
+   "metin": "Boyadan dönen jant sayısı yüksek."
+  },
+  {
+   "id": "eksik",
+   "metin": "Müşteri yeterli sipariş vermiyor."
+  }
+ ],
+ "dogruSorun": "gec",
+ "nedenler": [
+  {
+   "id": "kapasite",
+   "ad": "Tezgâhın kapasitesi siparişe yetmiyor"
+  },
+  {
+   "id": "boyaci",
+   "ad": "Boyacı renk değişimini ağırdan alıyor"
+  },
+  {
+   "id": "renk",
+   "ad": "Sipariş sırası gereksiz renk değişimi yaratıyor"
+  },
+  {
+   "id": "satis",
+   "ad": "Satış, hattın yapamayacağı kadar iş alıyor"
+  },
+  {
+   "id": "arac",
+   "ad": "Nakliye araçları erken kalkıyor"
+  }
+ ],
+ "kok": "renk",
+ "gozlem": [
+  null,
+  {
+   "soru": "Boya kabini yıkanırken tezgâh ne yapıyor?",
+   "say": null,
+   "ad": "Tezgâh gözlemi",
+   "hazirla": "renk",
+   "sonra": 62,
+   "kamera": 6,
+   "secenek": [
+    {
+     "id": "ariza",
+     "metin": "Arızalı, bakım ekibi başında",
+     "dogru": [
+      "ariza",
+      0.4
+     ],
+     "not": "Tezgâha baktığımda arızalıydı.",
+     "destek": [
+      "kapasite"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "dolu",
+     "metin": "İşini bitirmiş, jantı bırakacak yer bulamıyor",
+     "dogru": [
+      "dolu",
+      0.12
+     ],
+     "not": "Kabin yıkanırken bant doluyor. Tezgâh işini bitirmiş, jantı bırakacak yer bekliyor.",
+     "destek": [
+      "renk"
+     ],
+     "curutur": [
+      "kapasite"
+     ]
+    },
+    {
+     "id": "bekle",
+     "metin": "Boş duruyor, dökümden jant bekliyor",
+     "dogru": [
+      "bekle",
+      0.5
+     ],
+     "not": "Tezgâh boş, dökümden jant bekliyor.",
+     "destek": [
+      "kapasite"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "calisiyor",
+     "metin": "Hiç durmadan işliyor",
+     "dogru": [
+      "calisiyor",
+      0
+     ],
+     "not": "Tezgâh hiç durmadan işliyor.",
+     "destek": [
+      "kapasite"
+     ],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "soru": "Kabin neden jant almıyor?",
+   "say": null,
+   "ad": "Boya gözlemi",
+   "hazirla": "renk",
+   "sonra": 35,
+   "kamera": 9,
+   "secenek": [
+    {
+     "id": "ariza",
+     "metin": "Kabin arızalı",
+     "dogru": [
+      "ariza",
+      0.4
+     ],
+     "not": "Boya kabini arızalıydı, girişte jantlar bekliyordu.",
+     "destek": [],
+     "curutur": []
+    },
+    {
+     "id": "renk",
+     "metin": "Renk değişiyor, tabanca ve hortum yıkanıyor",
+     "dogru": [
+      "renk",
+      0.3
+     ],
+     "not": "Renk değiştiği için kabin yıkanıyor, bu sırada girişte jantlar birikiyor.",
+     "destek": [
+      "renk"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "bekle",
+     "metin": "Boyanacak jant gelmiyor",
+     "dogru": [
+      "bekle",
+      0.5
+     ],
+     "not": "Kabin boş, boyanacak jant gelmiyor.",
+     "destek": [
+      "kapasite"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "calisiyor",
+     "metin": "Kabin jant alıyor, durmuyor",
+     "dogru": [
+      "calisiyor",
+      0
+     ],
+     "not": "Kabin durmadan boyuyor.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  null
+ ],
+ "olcum": {
+  "renk": {
+   "ad": "Renk değişim süresi",
+   "istasyon": [
+    2
+   ],
+   "acik": "Kabin yıkamaya başlayınca dokun, yeni renkle ilk jant girince yine dokun.",
+   "kamera": 13,
+   "nokta": [
+    null,
+    null,
+    [
+     "Yıkama başladı",
+     "Yeni renk başladı"
+    ],
+    null
+   ],
+   "not": [
+    "",
+    "",
+    "Bir renk değişimi {dk} dakika sürüyor. ({n} değişim ölçtüm.) Kişiye göre değişmiyor.",
+    ""
+   ],
+   "destek": [
+    [],
+    [],
+    [
+     "renk"
+    ],
+    []
+   ],
+   "curutur": [
+    [],
+    [],
+    [
+     "boyaci"
+    ],
+    []
+   ],
+   "ayrinti": true,
+   "atla": "Sıradaki yıkamaya geç",
+   "enHizli": 8
+  },
+  "is": {
+   "ad": "Bir jantın çalışma süresi",
+   "istasyon": [
+    1
+   ],
+   "acik": "Başlangıçta ve bitişte dokun. Bant doluysa o turu sil.",
+   "nokta": [
+    null,
+    [
+     "Robot jantı almaya uzandı",
+     "Robot jantı banda bıraktı"
+    ],
+    null,
+    null
+   ],
+   "not": [
+    "",
+    "Tezgâh önü açıkken bir jantı {ort} saniyede bitiriyor. ({n} tur, en az {enaz}, en çok {encok})",
+    "",
+    ""
+   ],
+   "destek": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "curutur": [
+    [],
+    [
+     "kapasite"
+    ],
+    [],
+    []
+   ]
+  }
+ },
+ "tablolar": [
+  {
+   "id": "siparis",
+   "ad": "Sipariş takip listesi",
+   "alt": "Planlama, araca yetişen ve geciken",
+   "tur": "siparis",
+   "deger": "Parti",
+   "birim": "sipariş",
+   "aciklama": "Her sipariş 10 janttır. Müşterilerle çerçeve anlaşma var, her gün aynı 12 sipariş aynı sırayla açılır.",
+   "kanit": [
+    {
+     "id": "kay.siparis.renk",
+     "grup": "Renk",
+     "suz": {
+      "Durum": "Geciken"
+     },
+     "metin": "Gecikme tek renge ait değil: {sira1} {deger1}, {sira2} {deger2}, {sira3} {deger3} parti.",
+     "destek": [],
+     "curutur": []
+    },
+    {
+     "id": "kay.siparis.arac",
+     "grup": "Araç",
+     "suz": {
+      "Durum": "Geciken"
+     },
+     "metin": "Geciken siparişler araca göre: {sira1} {deger1}, {sira2} {deger2}.",
+     "destek": [],
+     "curutur": []
+    },
+    {
+     "id": "kay.siparis.gun",
+     "grup": "Gün",
+     "suz": {
+      "Durum": "Geciken"
+     },
+     "metin": "Her gün ortalama {gunOrt} sipariş gecikiyor. Tek bir kötü gün yok.",
+     "destek": [],
+     "curutur": []
+    },
+    {
+     "id": "kay.siparis.durum",
+     "grup": "Durum",
+     "suz": {},
+     "oran": "Geciken",
+     "metin": "Siparişlerin yüzde {oran} kadarı gecikmiş.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "renk",
+   "ad": "Renk değişim defteri",
+   "alt": "Boyahane, elle tutuluyor",
+   "tur": "renk",
+   "deger": "Dakika",
+   "birim": "dakika",
+   "suzmez": [
+    "Başlangıç"
+   ],
+   "aciklama": "Renk değişince tabanca, hortum ve kabin yıkanır. Nisanda su bazlı boyaya geçildi, yıkama o zamandan beri zorunlu. Süre duruş sayılmıyor, \"hazırlık\" diye yazılıyor.",
+   "kanit": [
+    {
+     "id": "kay.renk.gun",
+     "grup": "Gün",
+     "suz": {},
+     "metin": "Boya her gün ortalama {gunOrt} dakika renk değişimi için duruyor.",
+     "destek": [
+      "renk"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "kay.renk.saat",
+     "grup": "Saat",
+     "suz": {},
+     "metin": "Renk değişimi günün bütün saatlerine yayılmış, iki boyacının vardiyasında da aynı.",
+     "destek": [
+      "renk"
+     ],
+     "curutur": [
+      "boyaci"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "durus",
+   "ad": "İstasyon bekleme kayıtları",
+   "alt": "Hat bilgisayarı",
+   "tur": "durus",
+   "istasyon": [
+    1,
+    2
+   ],
+   "kod": {
+    "dolu": "Çıkış dolu",
+    "ariza": "Arıza",
+    "bekle": "Jant bekliyor",
+    "renk": "Renk değişimi"
+   },
+   "deger": "Dakika",
+   "birim": "dakika",
+   "aciklama": "\"Çıkış dolu\", istasyonun işini bitirip jantı bırakacak yer bulamadığını gösterir.",
+   "kanit": [
+    {
+     "id": "kay.durus.tezgah",
+     "grup": "Neden",
+     "suz": {
+      "İstasyon": "Tezgâh"
+     },
+     "metin": "Tezgâh beş günde {Çıkış dolu} dakika çıkışı dolu diye beklemiş, arızadan {Arıza} dakika durmuş.",
+     "destek": [
+      "renk"
+     ],
+     "curutur": [
+      "kapasite"
+     ]
+    },
+    {
+     "id": "kay.durus.boya",
+     "grup": "Neden",
+     "suz": {
+      "İstasyon": "Boya"
+     },
+     "metin": "Boyanın en uzun beklemesi {sira1}: beş günde {deger1} dakika.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "arac",
+   "ad": "Araç çıkış defteri",
+   "alt": "Güvenlik kulübesi",
+   "tur": "belge",
+   "kolon": [
+    "Gün",
+    "Öğle",
+    "Akşam"
+   ],
+   "satir": [
+    [
+     "24 Nis Cum",
+     "12.05",
+     "18.10"
+    ],
+    [
+     "27 Nis Pzt",
+     "12.00",
+     "18.05"
+    ],
+    [
+     "28 Nis Sal",
+     "12.10",
+     "18.00"
+    ],
+    [
+     "29 Nis Çar",
+     "12.05",
+     "18.15"
+    ],
+    [
+     "30 Nis Per",
+     "12.00",
+     "18.05"
+    ]
+   ],
+   "aciklama": "Sözleşmedeki kalkış saatleri 12.00 ve 18.00.",
+   "kanit": [
+    {
+     "id": "kay.arac",
+     "metin": "Araçlar beş gün boyunca saatinde ya da 5-15 dakika geç kalkmış, hiç erken kalkmamış.",
+     "destek": [],
+     "curutur": [
+      "arac"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiyat",
+   "ad": "Teklif ve maliyet listesi",
+   "alt": "Satın alma, Nisan 2026",
+   "tur": "maliyet",
+   "kolon": [
+    "İş",
+    "Bin TL",
+    "Ödeme"
+   ],
+   "aciklama": "Geciken bir sipariş özel araç ve ceza ile 9.000 TL alınır.",
+   "kanit": []
+  }
+ ],
+ "hesapTur": [
+  "temizlik",
+  "adet",
+  "kazanc"
+ ],
+ "hesapEtiket": {
+  "simdi": "Şu an günde geciken sipariş",
+  "sonra": "Beklediğin geciken sipariş",
+  "katki": "Bir gecikmenin maliyeti, TL"
+ },
+ "hesaplar": [
+  {
+   "id": "temizlik",
+   "ad": "Renk değişimi günde ne kadar yiyor?",
+   "alan": [
+    [
+     "sayi",
+     "Günde kaç renk değişimi"
+    ],
+    [
+     "sure",
+     "Bir değişim, dakika"
+    ]
+   ],
+   "adim": [
+    [
+     "oran",
+     "sayi * sure / 480 * 100"
+    ],
+    [
+     "toplam",
+     "sayi * sure"
+    ]
+   ],
+   "metin": "Günde {sayi} renk değişimi, her biri {sure} dakika: kabin 480 dakikanın {toplam} dakikasında yıkanıyor.",
+   "denetim": {
+    "sayi": [
+     9.5,
+     0.2
+    ],
+    "sure": [
+     30,
+     0.12
+    ]
+   },
+   "kanit": {
+    "id": "hes.temizlik",
+    "metin": "",
+    "destek": [
+     "renk"
+    ],
+    "curutur": []
+   }
+  }
+ ],
+ "oneriler": [
+  {
+   "id": "sira",
+   "istasyon": 2,
+   "neden": [
+    "renk"
+   ],
+   "ad": "Günlük sipariş sırasını renk değişimini azaltacak biçimde yeniden kur",
+   "girdi": "sira",
+   "maliyet": 12,
+   "odeme": "tek",
+   "etki": {},
+   "denenir": true,
+   "ilgili": "boyaci",
+   "onay": "Sıranı plan ekranına giriyorum, renk alanı için yazılım firmasına da küçük bir iş açtım. Yarın sabah hat bu sırayla başlıyor.",
+   "sonuc": {
+    "tuttu": "Gün {adet} geciken siparişle kapandı, öncesi {once}. Aynı hat, aynı insanlar, yalnız sıra değişti. Bunu yıllardır göremedim.",
+    "az": "Senin sıranla {adet} sipariş gecikti, öncesi {once}. Düzelme var ama bitmemiş. Hangi sipariş hangi araca kaldı, ona bak.",
+    "yok": "Senin sıranla {adet} sipariş gecikti, öncesi {once}. Sıra değişti, sonuç değişmedi. Kaç renk değişimi var, öğle aracına neler kalıyor, yeniden say."
+   }
+  },
+  {
+   "id": "takim",
+   "istasyon": 2,
+   "neden": [
+    "renk",
+    "boyaci"
+   ],
+   "ad": "Her renge ayrı tabanca ve hortum takımı al",
+   "maliyet": 95,
+   "odeme": "tek",
+   "etki": {
+    "boya": {
+     "renkSure": 66
+    }
+   },
+   "denenir": false,
+   "ilgili": "boyaci",
+   "onay": "Tedarikçide hazır takım varmış, bu akşam geliyor. Cemal Usta yarın sabah bağlayacak.",
+   "sonuc": {
+    "az": "Takımlarla değişim kısaldı, {adet} sipariş gecikti. Öncesi {once}. Yine günde on kez renk değiştiriyoruz. Asıl soru neden bu kadar çok değiştirdiğimiz.",
+    "yok": "Takımlarla {adet} sipariş gecikti, öncesi {once}. Değişim kısaldı ama sayısı aynı kaldı.",
+    "tuttu": "Takımlarla {adet} sipariş gecikti, öncesi {once}."
+   }
+  },
+  {
+   "id": "prim",
+   "istasyon": 2,
+   "neden": [
+    "boyaci"
+   ],
+   "ad": "Boyacılara hızlı renk değişimi primi ver",
+   "maliyet": 2,
+   "odeme": "gun",
+   "etki": {
+    "boya": {
+     "renkSure": 87
+    }
+   },
+   "denenir": true,
+   "ilgili": "boyaci",
+   "onay": "İnsan kaynaklarıyla konuştum, yarın başlıyor. Cemal Usta biraz alındı, bilgin olsun.",
+   "sonuc": {
+    "yok": "Primle {adet} sipariş gecikti, öncesi {once}. Yıkama süresi neredeyse aynı kaldı, talimatta zaten yazan süreymiş.",
+    "az": "Primle {adet} sipariş gecikti, öncesi {once}. Küçük bir fark, gerisi yıkama talimatının kendisi."
+   }
+  },
+  {
+   "id": "tezgah2",
+   "istasyon": 1,
+   "neden": [
+    "kapasite"
+   ],
+   "ad": "Tezgâhı hızlandırmak için yeni takım ve program al",
+   "maliyet": 180,
+   "odeme": "tek",
+   "etki": {
+    "hiz": [
+     null,
+     1.25,
+     null,
+     null
+    ]
+   },
+   "denenir": false,
+   "ilgili": "operator",
+   "onay": "Büyük para ama gerekçesini yazmışsın. Programcı bu gece çalışacak.",
+   "sonuc": {
+    "yok": "Tezgâh hızlandı, yine {adet} sipariş gecikti. Öncesi {once}. Tezgâhın çıkışı eskisinden de dolu. Orası beklemiyormuş, bekletiliyormuş.",
+    "az": "Tezgâh hızlandı, {adet} sipariş gecikti. Öncesi {once}. 180 bin için çok az."
+   }
+  },
+  {
+   "id": "azalt",
+   "istasyon": -1,
+   "neden": [
+    "satis"
+   ],
+   "ad": "Satıştan günlük sipariş kabulünü düşürmesini iste",
+   "maliyet": 17,
+   "odeme": "gun",
+   "etki": {
+    "plan": null
+   },
+   "denenir": true,
+   "ilgili": "mudur",
+   "onay": "Satış müdürüne ilettim. Yarından itibaren yeni sipariş almayacaklar, eldekiler duruyor.",
+   "sonuc": {
+    "yok": "Yeni sipariş almadık ama anlaşmadaki 12 sipariş duruyordu, {adet} tanesi yine gecikti. Öncesi {once}. Üstüne günde 17 bin liralık iş geri çevirdik."
+   }
+  },
+  {
+   "id": "arac",
+   "istasyon": 3,
+   "neden": [
+    "arac"
+   ],
+   "ad": "Nakliyeciden araçları yarım saat bekletmesini iste",
+   "maliyet": 5,
+   "odeme": "gun",
+   "etki": {
+    "plan": null
+   },
+   "denenir": true,
+   "ilgili": "mudur",
+   "onay": "Nakliyeci beklerim dedi ama müşteri deposu kapanış saatini uzatmıyor. Yarın görelim.",
+   "sonuc": {
+    "yok": "Araçlar bekledi, müşterinin deposu saatinde kapandı. {adet} sipariş yine gecikmiş sayıldı, öncesi {once}. Araç zaten saatinde kalkıyormuş."
+   }
+  },
+  {
+   "id": "mesai",
+   "istasyon": -1,
+   "neden": [
+    "kapasite",
+    "boyaci",
+    "renk",
+    "satis",
+    "arac"
+   ],
+   "ad": "Her gün 2 saat fazla mesai yap",
+   "maliyet": 46,
+   "odeme": "gun",
+   "etki": {
+    "mesai": 120
+   },
+   "denenir": true,
+   "ilgili": "mudur",
+   "onay": "Nihat Bey kabul etti, yarın mesai var. Akşam aracı 18.00'de kalkıyor, mesaide çıkan jant ona yetişmez, bunu da söyleyeyim.",
+   "sonuc": {
+    "yok": "Mesai yaptık, jant sayısı arttı ama araç 18.00'de gitmişti. {adet} sipariş yine gecikti, öncesi {once}.",
+    "az": "Mesaiyle {adet} sipariş gecikti, öncesi {once}. Günde 46 bin lira ödüyoruz."
+   }
+  }
+ ],
+ "kararlar": [
+  {
+   "id": "onay",
+   "ad": "Kalıcı uygulama onayı",
+   "cumle": "Uygun görürseniz yarın sabah uygulanması için onayınızı rica ederim."
+  },
+  {
+   "id": "deneme",
+   "ad": "Bir vardiyalık deneme izni",
+   "cumle": "Yarın bir vardiya denemek için izninizi rica ederim. Sonucu akşam sayıyla paylaşırım."
+  },
+  {
+   "id": "bilgi",
+   "ad": "Yalnız bilgi veriyorum",
+   "cumle": "Bilginize sunarım."
+  }
+ ],
+ "yonetici": "planlama",
+ "kurallar": {
+  "bilgi": "Okudum, sağ ol. İçinde sayı göremedim. Bir bulgu eklersen plana işlerim.",
+  "bilgiKanitli": "Eline sağlık, dosyaya attım. Böyle kısa ve sayılı yazman işimi kolaylaştırıyor.",
+  "kanitYok": "Bunu neye dayanarak söylüyorsun? Plan toplantısında bana sayı soruyorlar, tahmin götüremem.",
+  "nedenYok": "Öneriyi gördüm, siparişlerin neden geciktiğini yazmamışsın. Önce nedeni bağla.",
+  "nedenUymuyor": "Neden olarak \"{neden}\" yazmışsın, önerin \"{oneri}\". Bu öneri o nedene dokunmuyor.",
+  "kanitUymuyor": "Eklediklerine baktım, \"{neden}\" sonucuna götürmüyor. Başka bir şey mi demek istedin?",
+  "kanitCelisiyor": "Kendi eklediğin bulgu seni yalanlıyor: \"{kanit}\". Bunu açıklamadan ilerleyemem.",
+  "guvenilmez": "\"{kanit}\" yazmışsın, hat bilgisayarındaki süreyle tutmuyor. Bir daha ölçer misin?",
+  "tekKanit": "Tek bulguyla planı değiştiremem. Bir tane daha getir ya da bir günlük deneme iste.",
+  "tekKaynak": "Hepsi aynı yerden çıkmış. Defterde gördüğünü bir de sahada gör.",
+  "rakamYok": "Ne kadar kazanacağız, kaça mal olacak? Geciken sipariş kaçtan kaça iner, onu yaz.",
+  "rakamYanlisTur": "Hesabın işe yarar ama bana kazanç lazım. Gecikme kaçtan kaça iner, kaç lira eder?",
+  "rakamBaz": "Bugünkü gecikmeyi {yazilan} almışsın, takip listesinin ortalaması {gercek}. Bir bak.",
+  "rakamUcuk": "Günde {yazilan} yazmışsın, eksi gecikme olmaz.",
+  "rakamEksi": "Beklediğin gecikme bugünkünden az değil. O zaman neden yapalım?",
+  "maliyetYok": "Maliyet boş. Selin Hanım'ın listesinde hepsinin fiyatı var.",
+  "maliyetYanlis": "Maliyete {yazilan} yazmışsın, satın almanın listesi başka söylüyor. Düzelt, yeniden yolla.",
+  "denenmez": "Bunun denemesi olmaz, alırsak alırız. Kanıtını ve hesabını tamamla.",
+  "tekrar": "Bu zaten uygulamada. Yeni bir şey varsa onu yaz.",
+  "girdiYok": "Sırayı değiştirelim diyorsun ama hangi sıra? Masandaki Sıra ekranında kur, maile ekle.",
+  "girdiAyni": "Eklediğin sıra bugünkü sıranın aynısı. Değişen bir şey yok.",
+  "denemeOnay": "Bir günlük deneme tamam. {onay} Akşam listeye beraber bakarız.",
+  "denemeKalici": "Deneme işe yaradı, kalıcı yaptım.",
+  "denemeGeri": "Denemeyi bitirdim, eski düzene dönüyoruz.",
+  "bilgisiz": "Bir de şu: bu iş {kisi} tarafını etkiliyor, bilgiye eklememişsin. Sabah sahada öğrenmesin.",
+  "onayKapanis": "Yarın akşam takip listesinden bakarız."
+ },
+ "yanlisKisi": {
+  "boyaci": "Ben boyarım, sırayı Okan Bey verir. Ona yaz sen.",
+  "operator": "Mühendisim ben tezgâhtayım, plana karışmam. Okan Bey'e yazsan daha iyi.",
+  "mudur": "Bu hafta planlamadasın. Okan Bey'e yaz, o uygun görürse bana getirir.",
+  "usta": "Evlat planı ben yapmıyorum, bana gelen kâğıdı döküyorum. Okan'a yaz.",
+  "bakim": "Merhaba, plan konusu Okan Bey'de. Makineyle ilgili bir şey çıkarsa ben buradayım.",
+  "kalite": "Merhaba, bunu Okan Bey değerlendirmeli. Ret tarafında bir etkisi olursa bana da yaz.",
+  "depo": "Merhaba, ben çıkanı yüklerim. Sırayı Okan Bey yapıyor.",
+  "ik": "Merhaba, doğru kişi Okan Bey. Kolay gelsin."
+ },
+ "kisiler": [
+  {
+   "id": "planlama",
+   "ad": "Okan Tezel",
+   "unvan": "Planlama uzmanı",
+   "hitap": "Okan Bey",
+   "guven": 42,
+   "yer": 3,
+   "nokta": "Kalite masasının yanında",
+   "musait": [
+    [
+     30,
+     150
+    ],
+    [
+     240,
+     540
+    ]
+   ],
+   "mesgul": "Okan Bey müşteriyle telefonda. 11.30'a kadar ya da 13.00'ten sonra sahada olur.",
+   "selam": [
+    "Selam, iki dakikam var.",
+    "Selam, gel.",
+    "Hah, iyi ki geldin. Ne var elinde?"
+   ],
+   "sorular": [
+    {
+     "id": "tanim",
+     "soru": "Gecikmeyi nasıl sayıyorsunuz, hedef ne?",
+     "cevap": "Günde 12 sipariş, her biri 10 jant. Dördü öğle aracına, sekizi akşam aracına. Araca yetişmeyen özel araçla gidiyor, cezasıyla 9.000 lira. Günde en fazla bir taneyi sineye çekerim, dört tane geçiyoruz.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.planlama.tanim",
+      "metin": "Okan Bey: Günde 12 sipariş var, 4 tanesi gecikiyor. Hedef en çok 1. Bir gecikme 9.000 TL.",
+      "destek": [],
+      "curutur": []
+     }
+    },
+    {
+     "id": "sira",
+     "soru": "Siparişleri hangi sıraya göre açıyorsunuz?",
+     "cevap": "Geliş sırasına göre. Kim önce yazdıysa o önce. Kimse bana kayırdın demesin diye böyle yapıyorum. Renge bakmıyorum, ekranda renk alanı da yok zaten.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.planlama.sira",
+      "metin": "Okan Bey: Siparişler geliş sırasıyla açılıyor, renge bakılmıyor.",
+      "destek": [
+       "renk"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "satis",
+     "soru": "Satış fazla iş alıyor olabilir mi?",
+     "cevap": "Günde 120 jant istiyorlar. Hat martta 135 çıkarmıştı. Yani kâğıt üstünde sığıyor, ben de onu anlamıyorum.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.planlama.satis",
+      "metin": "Okan Bey: Günlük sipariş 120 jant. Hat martta günde 135 çıkarmış.",
+      "destek": [],
+      "curutur": [
+       "satis",
+       "kapasite"
+      ]
+     }
+    },
+    {
+     "id": "mail",
+     "soru": "Size öneri getirirsem ne görmek istersiniz?",
+     "cevap": "Neden geciktiğini, iki ayrı yerden bulgusunu, kaçtan kaça ineceğini. Sıra değişecekse sıranın kendisini de ekle, laf olarak kalmasın.",
+     "guven": 4
+    },
+    {
+     "id": "suc",
+     "soru": "Planı kötü yaptığınız için gecikiyor olabilir mi?",
+     "cevap": "Bu planı üç yıldır tek başıma yapıyorum. Söyleyeceğin somut bir şey varsa göster, yoksa işim var.",
+     "guven": -12
+    }
+   ]
+  },
+  {
+   "id": "boyaci",
+   "ad": "Cemal Aydın",
+   "unvan": "Boyacı",
+   "hitap": "Cemal Usta",
+   "guven": 38,
+   "yer": 3,
+   "nokta": "Boya bidonlarının başında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Söyle mühendis, elim boyalı.",
+    "Buyur mühendis.",
+    "Gel gel, sen yabancı değilsin."
+   ],
+   "sorular": [
+    {
+     "id": "kac",
+     "soru": "Kolay gelsin usta. Günün nasıl geçiyor, en çok ne vaktinizi alıyor?",
+     "cevap": "Boyamak değil, yıkamak. Tabancayı sök, hortumu boşalt, kabini sil, yeni rengi bas. Bitiyor, on jant boyuyorsun, haydi yeniden. Günde dokuz on kere.",
+     "guven": 10,
+     "kanit": {
+      "id": "kon.boyaci.kac",
+      "metin": "Cemal Usta: Günde 9-10 kez renk değiştirip kabini yıkıyor, her seferinde yalnız 10 jant boyuyor.",
+      "destek": [
+       "renk"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "sure",
+     "soru": "Yıkama daha kısa sürede olur mu?",
+     "cevap": "Yarım saat. Talimatta da yarım saat yazar. Kısa kesersen eski renk yeniye karışır, Deniz Hanım hepsini geri gönderir. Fatih de ben de aynı sürede yaparız.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.boyaci.sure",
+      "metin": "Cemal Usta: Yıkama talimata göre yarım saat, iki boyacı da aynı sürede yapıyor.",
+      "destek": [],
+      "curutur": [
+       "boyaci"
+      ]
+     }
+    },
+    {
+     "id": "ayni",
+     "soru": "Aynı renk peş peşe gelirse yıkama gerekir mi?",
+     "kosul": {
+      "kanit": [
+       "kon.boyaci.kac",
+       "goz.2",
+       "kay.renk.gun",
+       "olc.renk.2"
+      ]
+     },
+     "cevap": "Gerekmez tabii, bidon değişir geçer. Keşke üst üste gelse. Bir siyah, bir bronz, bir siyah, bir gümüş veriyorlar. Niye böyle, bana soran olmadı.",
+     "guven": 8,
+     "kanit": {
+      "id": "kon.boyaci.ayni",
+      "metin": "Cemal Usta: Aynı renk peş peşe gelirse yıkama gerekmiyor. Liste ise renkleri karışık veriyor.",
+      "destek": [
+       "renk"
+      ],
+      "curutur": [
+       "boyaci"
+      ],
+      "ayrinti": true
+     }
+    },
+    {
+     "id": "acele",
+     "soru": "Biraz hızlansanız siparişler yetişir belki?",
+     "cevap": "Hızlanınca renk karışıyor, ret oluyor. Retin hesabını da bana soruyorlar. İki ucu da bende yani.",
+     "guven": -10
+    }
+   ]
+  },
+  {
+   "id": "operator",
+   "ad": "Murat Şen",
+   "unvan": "Tezgâh operatörü",
+   "hitap": "Murat",
+   "guven": 42,
+   "yer": 2,
+   "nokta": "Tezgâhın kumandasında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Buyurun.",
+    "Merhaba, hoş geldiniz.",
+    "Hoş geldiniz, ben de sizi soracaktım."
+   ],
+   "sorular": [
+    {
+     "id": "yetis",
+     "soru": "Tezgâh siparişe yetişiyor mu?",
+     "cevap": "Yetişir. Ama jant bitiyor, bant dolu, koyamıyorum. Bekliyorum öyle, elim boş. Boya tarafı açılınca devam ediyorum.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.operator.dolu",
+      "metin": "Murat: Tezgâh jantı bitiriyor ama bant dolu olduğu için bekliyor. Boya açılınca devam ediyor.",
+      "destek": [
+       "renk"
+      ],
+      "curutur": [
+       "kapasite"
+      ]
+     }
+    },
+    {
+     "id": "kisa",
+     "soru": "Geçen ayki kısa duruşlar sürüyor mu?",
+     "cevap": "Yok, o iş bitti sayılır. Günde bir iki kere.",
+     "guven": 3
+    },
+    {
+     "id": "nezaman",
+     "soru": "Bant en çok ne zaman doluyor?",
+     "kosul": {
+      "soruldu": [
+       "operator.yetis"
+      ]
+     },
+     "cevap": "Boyada su sesi başlayınca anlıyorum. Yirmi dakikaya kalmadan burası dolar.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.operator.nezaman",
+      "metin": "Murat: Boyada yıkama başlayınca yirmi dakika içinde tezgâhın çıkışı doluyor.",
+      "destek": [
+       "renk"
+      ],
+      "curutur": []
+     }
+    }
+   ]
+  }
+ ],
+ "digerKisiler": [
+  {
+   "id": "mudur",
+   "ad": "Nihat Karaca",
+   "unvan": "Üretim müdürü",
+   "hitap": "Nihat Bey"
+  },
+  {
+   "id": "usta",
+   "ad": "Halil Demirtaş",
+   "unvan": "Vardiya ustası",
+   "hitap": "Halil Usta"
+  },
+  {
+   "id": "bakim",
+   "ad": "Gülay Ersöz",
+   "unvan": "Bakım şefi",
+   "hitap": "Gülay Hanım"
+  },
+  {
+   "id": "kalite",
+   "ad": "Deniz Yalın",
+   "unvan": "Kalite mühendisi",
+   "hitap": "Deniz Hanım"
+  },
+  {
+   "id": "depo",
+   "ad": "Sevim Kaya",
+   "unvan": "Depo sorumlusu",
+   "hitap": "Sevim Hanım"
+  },
+  {
+   "id": "ik",
+   "ad": "Pelin Sarı",
+   "unvan": "İnsan kaynakları",
+   "hitap": "Pelin Hanım"
+  },
+  {
+   "id": "danisman",
+   "ad": "Feride Uluğ",
+   "unvan": "Danışman mühendis",
+   "hitap": "Feride Hanım",
+   "yazilmaz": true
+  },
+  {
+   "id": "sistem",
+   "ad": "Bilgi işlem",
+   "unvan": "Otomatik ileti",
+   "hitap": "",
+   "yazilmaz": true
+  }
+ ],
+ "postalar": [
+  {
+   "id": "gorev",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "planlama",
+   "konu": "Bu haftaki işin: araca yetişmeyen siparişler",
+   "metin": "Selam {ad},\n\nHoş geldin. Günde 12 sipariş açıyorum, 4 tanesi araca yetişmiyor. Nihat Bey hattı, üretim beni, satış hepimizi suçluyor. Benim oturup bakacak vaktim yok, senin var.\n\nCumaya kadar şunu istiyorum:\n1. Siparişler neden gecikiyor?\n2. En az iki ayrı kaynaktan bulgu.\n3. Önerin, maliyeti ve gecikme kaçtan kaça iner.\n\nHedefimiz günde en çok 1 gecikme. Sipariş listesi, boyahane defteri ve araç defteri sana açıldı. Bugünkü sıra da masandaki Sıra ekranında.\n\nOkan Tezel\nPlanlama uzmanı"
+  },
+  {
+   "id": "mudurMail",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "mudur",
+   "konu": "Kapasite",
+   "metin": "{ad},\n\nOkan yetişmiyor diyor, bence tezgâh artık yetmiyor. Yeni takım için teklif aldırdım, listede. Sen de bir bak, doğruysa imzalarım.\n\nNihat"
+  },
+  {
+   "id": "bakimIyi",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "bakim",
+   "konu": "Tezgâhın sayacı",
+   "kosul": {
+    "birim": [
+     "bakim",
+     true
+    ]
+   },
+   "metin": "Merhaba {ad},\n\nSiperi taktığımızdan beri E214 günde bir iki kere geliyor. Kartı da sen yazdığın gibi kullanıyoruz. Planlamada kolay gelsin.\n\nGülay"
+  },
+  {
+   "id": "bakimKotu",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "bakim",
+   "konu": "Tezgâhın sayacı",
+   "kosul": {
+    "birim": [
+     "bakim",
+     false
+    ]
+   },
+   "metin": "Merhaba {ad},\n\nSen gittikten sonra alarm sayacına baktık, günde otuz kez kısa duruş varmış. Sensöre siper taktık, düzeldi. Aklında olsun diye yazıyorum. Planlamada kolay gelsin.\n\nGülay"
+  },
+  {
+   "id": "yemek",
+   "gun": 1,
+   "dk": 180,
+   "kimden": "sistem",
+   "konu": "Yemekhane haftalık menü",
+   "metin": "Pazartesi: yayla çorbası, kuru fasulye, pilav\nSalı: mercimek, karnıyarık, bulgur\nÇarşamba: ezogelin, köfte, makarna\nPerşembe: tarhana, tavuk sote, pilav\nCuma: sebze çorbası, balık, salata\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "satis1",
+   "gun": 1,
+   "dk": 270,
+   "kimden": "mudur",
+   "konu": "Satış soruyor",
+   "metin": "{ad},\n\nSatış \"hat günde 120 jant yapamıyor mu\" diye soruyor. Ne diyeyim?\n\nNihat",
+   "yanit": [
+    {
+     "ad": "Hattın çıkardığı jantı ve bekleme kayıtlarını karşılaştırıp yarın sayıyla dönerim.",
+     "sure": 5,
+     "puan": 2,
+     "cevap": "Tamam, bekliyorum. Sayı olmadan ben de bir şey demem."
+    },
+    {
+     "ad": "Yapamıyor, kapasite yetersiz.",
+     "sure": 5,
+     "puan": -3,
+     "cevap": "Söyledim, geçen ayın 135 jantlık gününü gösterdiler. Bana emin olmadığın şeyi söyletme."
+    }
+   ]
+  },
+  {
+   "id": "plan2",
+   "gun": 2,
+   "dk": 30,
+   "kimden": "planlama",
+   "konu": "Dün",
+   "metin": "Selam {ad},\n\nDün {dun} sipariş kaldı. Akşam bana iki satır yaz, neye baktın, neyi eledin. Toplantıda söylerim.\n\nOkan"
+  },
+  {
+   "id": "kalite1",
+   "gun": 2,
+   "dk": 90,
+   "kimden": "kalite",
+   "konu": "Renk karışması raporu",
+   "metin": "Merhaba {ad},\n\nGeçen ay renk değişiminden sonraki ilk jantlarda ton farkı çıkmıştı. Yıkama süresini kısaltmayı düşünen olursa haberim olsun lütfen.\n\nDeniz",
+   "yanit": [
+    {
+     "ad": "Süreyi kısaltmayı düşünmüyorum, sayısına bakıyorum. Günde kaç ton farkı reti çıkıyor?",
+     "sure": 10,
+     "puan": 2,
+     "kanit": {
+      "id": "istek.ton",
+      "metin": "Deniz Hanım: Ton farkı reti yalnız renk değişiminden sonra çıkıyor. Değişim sayısı azalırsa o da azalır.",
+      "destek": [
+       "renk"
+      ],
+      "curutur": [],
+      "kaynak": "insan"
+     },
+     "cevap": "Günde bir iki tane, hepsi değişimden hemen sonra. Değişim sayısı azalırsa benim işime de gelir."
+    },
+    {
+     "ad": "Tamam, not aldım.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Teşekkürler."
+    }
+   ]
+  },
+  {
+   "id": "sistem2",
+   "gun": 2,
+   "dk": 240,
+   "kimden": "sistem",
+   "konu": "Parola yenileme hatırlatması",
+   "metin": "Parolanızın süresi 14 gün sonra dolacaktır.\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "plan3",
+   "gun": 3,
+   "dk": 30,
+   "kimden": "planlama",
+   "konu": "Hafta ortası",
+   "kosul": {
+    "oneriYok": true
+   },
+   "metin": "Selam {ad},\n\nHenüz senden bir öneri görmedim. Onaylarsam ertesi sabah başlar, akşam sonucu görürüz. Perşembeye bırakırsan düzeltecek günümüz kalmaz.\n\nOkan"
+  },
+  {
+   "id": "ik1",
+   "gun": 4,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Staj defteri ara kontrol",
+   "metin": "Merhaba {ad},\n\nOkulun staj defterinin ara kontrolünü istiyor. Son iki birimin sayfaları tamam mı?\n\nPelin",
+   "yanit": [
+    {
+     "ad": "Tamam, öğlen imzaya bırakıyorum.",
+     "sure": 5,
+     "puan": 1,
+     "cevap": "Teşekkürler, bekliyorum."
+    },
+    {
+     "ad": "Eksiklerim var, cuma tamamlayıp getireceğim.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Olur, cuma gününü geçirme lütfen."
+    }
+   ]
+  }
+ ],
+ "ipuclari": [
+  {
+   "kosulYok": [
+    "kay.durus.tezgah",
+    "goz.1",
+    "kon.operator.dolu"
+   ],
+   "metin": "Tezgâhın yavaş olduğunu söyleyen var. Peki tezgâh çalıştığı için mi geç kalıyor, bekletildiği için mi? Bekleme kaydına ve bandın önüne bak."
+  },
+  {
+   "kosulYok": [
+    "kay.renk.gun",
+    "goz.2",
+    "olc.renk.2",
+    "kon.boyaci.kac"
+   ],
+   "metin": "Bant doluyorsa ileride bir yer durmuş demektir. Boyahane gün boyu ne yapıyor? Kendi tuttukları deftere bak, bir değişimi baştan sona ölç."
+  },
+  {
+   "kosulYok": [
+    "kon.planlama.sira",
+    "kon.boyaci.ayni"
+   ],
+   "metin": "Bir hazırlık işi uzunsa iki yol var: kısaltmak ya da daha az yapmak. Kaç kez yapılacağına kim, neye bakarak karar veriyor?"
+  },
+  {
+   "kosulYok": [],
+   "metin": "Sıra ekranında dene. Aynı renkleri yan yana getirirken öğle aracının siparişlerini unutma. Sonra kazancını hesapla, Okan Bey'e yaz."
+  }
+ ],
+ "yorumlar": [
+  {
+   "yoksa": [
+    "kay.durus.tezgah",
+    "goz.1",
+    "kon.operator.dolu"
+   ],
+   "metin": "Tezgâhın çıkışı dolu diye beklediğini görmedin. Kapasite iddiasını en hızlı eleyen bulgu oydu."
+  },
+  {
+   "yoksa": [
+    "olc.renk.2"
+   ],
+   "metin": "Renk değişimini ölçmedin. Günde kaç dakika gittiğini kendi ölçümünle söylemek daha güçlü olurdu."
+  },
+  {
+   "yoksa": [
+    "kon.planlama.sira"
+   ],
+   "metin": "Sıranın neye göre yapıldığını sormadın. Sorunun başladığı karar oydu."
+  },
+  {
+   "yoksa": [
+    "kay.arac"
+   ],
+   "metin": "Araç defterine bakmadın, araçlar zaten saatinde kalkıyordu."
+  }
+ ],
+ "guvenYorumu": {
+  "kisi": "boyaci",
+  "esik": 50,
+  "metin": "Cemal Usta gününü sana olduğu gibi anlattı. Yıkama sayısı hiçbir raporda tek satırda yazmıyordu."
+ },
+ "kapanis": {
+  "soru": "Yeni sıranın kalıcı olması için ne öneriyorsun?",
+  "secenek": [
+   {
+    "ad": "Okan Bey sırayı aklında tutsun, gerekirse bana sorar.",
+    "puan": 0,
+    "yorum": "Kapanışta işi bir kişinin hafızasına bıraktın. O kişi izne çıkınca eski sıra geri gelir."
+   },
+   {
+    "ad": "Plan ekranına renk alanı eklensin, renk değişim sayısı her gün plan toplantısında izlensin.",
+    "puan": 3,
+    "yorum": "Kapanışta sıranın kuralını ekrana, takibini toplantıya bağladın. İş kişiye değil düzene kaldı."
+   },
+   {
+    "ad": "Bir ay sonra yeniden bakarız.",
+    "puan": 1,
+    "yorum": "Kapanışta kimin neyi izleyeceğini yazmadın."
+   }
+  ]
+ },
+ "sonYazi": {
+  "iyi": "Üç yıldır aynı sırayla açıyordum. Sorunu yerinde gördün, sırayı kendin kurdun, araçlar dolu gitti. Teşekkür ederim.",
+  "eh": "Sonuca vardın. Bazı yerleri eksik bıraktın, aşağıda yazdım.",
+  "sayi": "Gecikme azaldı ama nedenini bana gösteremedin. Yarın sipariş karışımı değişirse ne yapacağımızı bilmiyoruz.",
+  "kotu": "Siparişler bu hafta da gecikti. Neyi kaçırdığını aşağıya yazdım.",
+  "baslik": "Geciken siparişler",
+  "birim": "sipariş"
+ },
+ "yontem": {
+  "ad": "Hazırlık süresi analizi ve sıralama",
+  "anlat": "Bir makineyi yeni işe hazırlamak üretim yapmadan geçen zamandır. Bu süre iki yolla küçülür: hazırlık kısaltılır ya da daha az hazırlık gerektiren sıra kurulur. Sıra kurarken teslim saatleri de sınır olarak konur.",
+  "formul": [
+   {
+    "ad": "Hazırlık kaybı",
+    "f": "değişim sayısı × bir değişimin süresi",
+    "o": "{renkSayi} değişim × {renkSure} dk = günde {renkDk} dk"
+   },
+   {
+    "ad": "En az değişim",
+    "f": "renk sayısı − 1, teslim saati izin verirse",
+    "o": "3 renk, öğle aracı yüzünden 3 değişim"
+   },
+   {
+    "ad": "Kural",
+    "f": "önce teslim saati, sonra renk",
+    "o": "öğle aracının siparişleri başta, aynı renkler yan yana"
+   }
+  ]
+ }
+}

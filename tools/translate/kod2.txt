@@ -1,0 +1,397 @@
+Posta ⇒ Mail
+Kayıtlar ⇒ Records
+Hesap ⇒ Math
+Sıra ⇒ Sequence
+Geri ⇒ Back
+Kime: ⇒ To:
+Henüz mail yok. ⇒ No mail yet.
+Takıldıysan danışman mühendis Feride Uluğ'a sorabilirsin. Her ipucu teşhis puanından 6 düşürür. ⇒ If you're stuck, you can ask mentor engineer Feride Uluğ. Each hint costs 6 points of your diagnosis score.
+Danışmana sor, {1} dk ⇒ Ask the mentor, {1} min
+Gelen ⇒ Inbox
+Giden ⇒ Sent
+Yarım kalan önerine dön ⇒ Back to your unfinished proposal
+Yöneticine öneri yaz ⇒ Write a proposal to your manager
+Bilgi: {1} ⇒ Copy: {1}
+Kısa yanıt ⇒ Quick reply
+Yanıtladın ⇒ You replied
+Bu hafta neyi çözüyorsun? ⇒ What are you solving this week?
+Birini seç, sahaya in. Sonra defterden değiştirebilirsin. ⇒ Pick one and go to the floor. You can change it later in the notebook.
+Önerini düzelt ⇒ Fix your proposal
+Giden kutusu ⇒ Sent
+Açık ⇒ Open
+Bir kaydı ilk kez incelemek süre alır. Sonra istediğin kadar açabilirsin. ⇒ Reading a record for the first time takes time. After that you can open it as often as you like.
+Neye göre ⇒ Group by
+Liste ⇒ List
+Süzüldü: ⇒ Filtered:
+Süz ⇒ Filter
+Hepsi ⇒ All
+{1} bazında toplam {2} ⇒ Total {2} by {1}
+sevk edilen jant ⇒ wheels shipped
+Bu süzgece uyan kayıt yok. ⇒ No records match this filter.
+Bu süzgece uyan kayıt yok ⇒ No records match this filter
+Kalan {1} satırı göster ⇒ Show the other {1} rows
+Bunu deftere not al ⇒ Note this in the notebook
+Not almak için bir başlık seç ⇒ Pick a heading to take a note
+Bir janta kaç saniye düşer? ⇒ How many seconds does each wheel get?
+Günde istenen jant ⇒ Wheels wanted per day
+Bu süreyle günde kaç jant çıkar? ⇒ How many wheels a day at this time?
+Neyi hesaplıyorsun?{1} ⇒ What are you working out?{1}
+Defterden süre al{1} ⇒ Take a time from the notebook{1}
+{1}: {2} sn ⇒ {1}: {2} s
+Ölçüm seç ⇒ Pick a measurement
+Hesabı kaydet, {1} dk ⇒ Save the math, {1} min
+Kayıtlı hesaplar ⇒ Saved math
+Hesap yapmak zorunda değilsin. Kazanç hesabı öneriyi yazarken kendiliğinden çıkar. ⇒ You don't have to do any math here. The gain is worked out for you when you write the proposal.
+Alanları doldur, sonuç burada çıkar. ⇒ Fill in the fields and the result appears here.
+Hesap kaydedildi. ⇒ Math saved.
+Taşımak istediğin siparişe dokun, sonra gideceği yere dokun. ⇒ Tap the order you want to move, then tap where it should go.
+{1} nereye gelsin? Vazgeçmek için aynı siparişe dokun. ⇒ Where should {1} go? Tap the same order to cancel.
+Kabin yıkanır ⇒ Booth is washed
+{1}, 10 jant ⇒ {1}, 10 wheels
+{1} aracı ⇒ {1} truck
+Öğle aracı 12.00'de, akşam aracı 18.00'de kalkar. Hat siparişleri bu sırayla boyar. Hangi siparişin yetişeceğini burada görmezsin, sahada belli olur. ⇒ The noon truck leaves at 12:00, the evening truck at 18:00. The line paints the orders in this sequence. You won't see here which orders make it, the floor decides that.
+Günde ⇒ Color changes per day:
+renk değişimi. Bugünkü sırada {1}. ⇒ =. In today's sequence: {1}.
+Kayıtlı, mailde önerine eklenir ⇒ Saved, it is attached to your proposal
+Sırayı kaydet, {1} dk ⇒ Save the sequence, {1} min
+Sipariş sırası denemesi ⇒ Order sequence trial
+Bu hafta çözdüğün sorun{1} ⇒ The problem you are solving this week{1}
+Seç ⇒ Choose
+Defterin boş ⇒ Your notebook is empty
+Sahada izlediğin, ölçtüğün, konuştuğun ve kayıtlarda bulduğun her şey buraya kendiliğinden yazılır. ⇒ Everything you watch, measure, hear on the floor and find in the records is written here by itself.
+Sebebi buldum, öneri hazırla ⇒ I found the cause, prepare a proposal
+Sebep ne? ⇒ What is the cause?
+Bunu ne gösteriyor? ⇒ What shows it?
+Ne değişsin? ⇒ What should change?
+Ne kazanırız? ⇒ What do we gain?
+Kime gitsin? ⇒ Who gets it?
+Şu an günde çıkan jant ⇒ Wheels per day now
+Beklediğin günlük jant ⇒ Wheels per day you expect
+Bir jantın katkısı, TL ⇒ Contribution of one wheel, TL
+haftası: bulgularım ve önerim ⇒ week: my findings and proposal
+Topladıklarına göre asıl sebebi seç. ⇒ Choose the real cause, based on what you collected.
+Bu sebebi gösteren bulgulara dokun. {1} ⇒ Tap the findings that show this cause. {1}
+Yöneticin en az iki bulgu ister, iki ayrı kaynaktan. ⇒ Your manager wants at least two findings from two different sources.
+{1} bulgu, {2} ayrı kaynak. ⇒ {1} findings, {2} different sources.
+Defterin boş. Önce sahada izle, ölç, konuş ya da kayıtlara bak. ⇒ Your notebook is empty. First watch, measure and talk on the floor, or look at the records.
+Öteki sebepler neden değil? {1} ⇒ Why isn't it the other causes? {1}
+{1} tanesini eledin ⇒ You ruled out {1}
+İstersen göster, puan getirir ⇒ Optional, it earns points
+Elemedim ⇒ Not ruled out
+Bütün hat ⇒ Whole line
+Kurduğun sıra eklendi. ⇒ The sequence you built is attached.
+Önce siparişleri kendin sırala. ⇒ First arrange the orders yourself.
+Sırayı değiştir ⇒ Change the sequence
+Siparişleri sırala ⇒ Arrange the orders
+Yeni sipariş noktası, palet ⇒ New reorder point, pallets
+{1} TL ⇒ {1} TL
+Maliyet ⇒ Cost
+Kime{1} ⇒ To{1}
+Bilgisi olsun ⇒ Copy to
+Kimin bilgisi olsun? ⇒ Who gets a copy?
+Ne istiyorsun ⇒ What do you ask for
+Ne istiyorsun? ⇒ What do you ask for?
+Kalıcı olsun ⇒ Make it permanent
+Bir vardiya deneyelim ⇒ Try it for one shift
+Konu ⇒ Subject
+Metin ⇒ Text
+Yöneticin seçtiklerine göre karar verir. Metindeki düzeltmen mailde görünür ama puanlanmaz. ⇒ Your manager decides by what you chose. Your edits to the text show in the mail but aren't scored.
+Baştan yazılsın ⇒ Write it again
+Metni düzenle ⇒ Edit the text
+Beklediğin sayıyı yaz, kazanç burada çıkar. ⇒ Enter the number you expect and the gain appears here.
+Bugün için vaktin kalmadı. Önerin yarına kalır. ⇒ You have no time left today. Your proposal waits until tomorrow.
+Konu satırı boş. ⇒ The subject line is empty.
+Gönderildi. ⇒ Sent.
+Cevap gelen kutuna düşecek. ⇒ The reply will come to your inbox.
+Gönderildi ⇒ Sent
+{1} genelde yarım saat içinde yazar. Beklersen saat {2} olur. ⇒ {1} usually replies within half an hour. If you wait, it will be {2}.
+Cevabı bekle ⇒ Wait for the reply
+Gönder, {1} dk ⇒ Send, {1} min
+Hesabı ekle, {1} dk ⇒ Add the math, {1} min
+Saha gözlemi ⇒ Floor observation
+Ölçüm ⇒ Measurement
+Kayıt ⇒ Record
+Görüşme ⇒ Conversation
+Bu hafta senden istediğimi yaptın. Nedenini buldun, gösterdin, sonucu da sahada gördük. ⇒ You did what I asked this week. You found the cause, you showed it, and we saw the result on the floor.
+Sonuca ulaştın. Yolda eksiklerin oldu, aşağıya yazdım. ⇒ You got the result. Some things were missing along the way, I wrote them below.
+Sayı yükseldi ama nedenini bana sağlam gösteremedin. Bir dahaki sefere aynı sonucu alacağından emin değilim. ⇒ The number went up, but you couldn't firmly show me why. I'm not sure you'd get the same result next time.
+Hat bu hafta hedefi tutturamadı. Aşağıya neyi kaçırdığını yazdım, bir daha denemeni isterim. ⇒ The line missed the target this week. I wrote down below what you missed, and I would like you to try again.
+Hattın yeni hali ⇒ How the line looks now
+{1}, {2} birimi, genel puan {3} ⇒ {1}, {2} unit, overall score {3}
+Teşhis doğruluğu ⇒ Diagnosis
+Kanıt kalitesi ⇒ Evidence quality
+İletişim ⇒ Communication
+Fabrikaya kazanç ⇒ Gain for the factory
+Simülasyon gelecek haftanın 5 gününü iki kez koşturdu: değişiklik olmadan ve senin değişikliklerinle. ⇒ The simulation ran the 5 days of next week twice: without changes and with yours.
+Harcanan: {1}. {2} ⇒ Spent: {1}. {2}
+ve ⇒ and
+Günlük net kazanç {1} bin TL{2}. ⇒ Net gain per day {1}k TL{2}.
+, harcama {1} iş gününde geri dönüyor ⇒ , the spending pays back in {1} working days
+Günlük net sonuç {1} bin TL, fabrika bu işten kazanmıyor. ⇒ Net result per day {1}k TL, the factory doesn't gain from this.
+Hatta bir değişiklik uygulanmadı. ⇒ No change was made on the line.
+Neyi iyi yaptın ⇒ What you did well
+Neyi kaçırdın ⇒ What you missed
+Kayda değer bir eksik görmedim. ⇒ I saw nothing missing worth noting.
+Kullandığın yöntemin adı ⇒ The method you used
+Puan nasıl hesaplandı ⇒ How the score was worked out
+Teşhis: defterdeki neden, ona bağladığın sağlam kanıt ve kanıtla elediğin diğer nedenler. Kanıt: nedeni gösteren doğru bulguların sayısı ve kaç ayrı kaynaktan geldiği. İletişim: onaylanan ve geri dönen mailler, güven, cevapladığın istekler, ara raporlar. Kazanç: simülasyondaki artış ve harcamanın geri dönüşü. Maillerdeki serbest metin okunmadı, yalnız seçtiğin alanlar değerlendirildi. Vaka çözülmeden genel puan 49'u geçmez. ⇒ Diagnosis: the cause in your notebook, the solid evidence you tied to it, and the other causes you ruled out with evidence. Evidence: the number of correct findings that show the cause and how many different sources they come from. Communication: mails approved and sent back, trust, requests you answered, end-of-day notes. Gain: the increase in the simulation and the payback of the spending. Free text in mails was not read, only the fields you chose were scored. The overall score can't go above 49 until the case is solved.
+Oyundaki bütün sayılar kurgudur, gerçek bir fabrikanın verisi değildir. ⇒ All numbers in the game are fictional, not data from a real factory.
+Final sunumuna geç ⇒ Go to the final presentation
+Sıradaki birim: ⇒ Next unit:
+{1} haftasını baştan oyna ⇒ Replay the {1} week
+Hazırlanan birimler: {1}. ⇒ Units in preparation: {1}.
+BT ⇒ IT
+Portre ⇒ Portrait
+Final sunumu ⇒ Final presentation
+{1} birimin kanıtı elinde. ⇒ You have evidence from {1} units.
+Sunumu hazırla ⇒ Prepare the presentation
+Birimlere dön ⇒ Back to the units
+Sunumun ⇒ Your presentation
+Üç dakikayı aştın. Sığmayan slaytlar dinlenmez. ⇒ You are over three minutes. Slides that don't fit won't be heard.
+Slaytlar bu sırayla anlatılır. ⇒ The slides are presented in this order.
+{1} sn ⇒ {1} s
+{1} slaytını yukarı al ⇒ Move the slide {1} up
+{1} slaytını çıkar ⇒ Remove the slide {1}
+Henüz slayt seçmedin. Aşağıdan ekle. ⇒ You haven't picked a slide yet. Add from below.
+Defterinden eklenebilecekler ⇒ What you can add from your notebook
+Sunuma başla ⇒ Start presenting
+Araya giriyor ⇒ Interrupting you
+Üç dakika doldu, burada durduralım. Sorularım var. ⇒ Three minutes are up, let's stop here. I have questions.
+{1}. slayt ⇒ Slide {1}
+Sunumu bitir ⇒ Finish the presentation
+{1}. soru, toplam {2} ⇒ Question {1} of {2}
+Sen: {1} ⇒ You: {1}
+Sıradaki soru ⇒ Next question
+{1}, staj sonu puanı {2} ⇒ {1}, final internship score {2}
+Karne ⇒ Report card
+Birim ⇒ Unit
+Değerlendirme ⇒ Review
+Puan ⇒ Score
+Çalışılmadı ⇒ Not done
+Kurgu {1}, cevaplar {2} ⇒ Structure {1}, answers {2}
+Birimlerin ortalaması yüzde 80, sunum yüzde 20. Çalışılmayan birim sıfır sayılır. İş teklifi için en az {1} puan ve {2} çözülmüş birim, referans için {3} puan ve {4} birim gerekir. ⇒ The unit average counts 80 percent, the presentation 20. Units not done count as zero. A job offer needs at least {1} points and {2} solved units, a reference needs {3} points and {4} units.
+Sunumundan notlar ⇒ Notes on your presentation
+Görevine dön ⇒ Back to your job
+Teklifi kabul et, göreve başla ⇒ Accept the offer and start
+Sunumu yeniden yap ⇒ Present again
+Mektup ve karne oyunun parçasıdır, gerçek bir belge değildir. ⇒ The letter and the report card are part of the game, not real documents.
+Staj defteri ⇒ Internship logbook
+{1} mühendisliği ⇒ {1} engineering
+Yeldere Jant ⇒ Yeldere Wheels
+ile ⇒ to
+arası ⇒ =
+Yapılan işler ⇒ Work done
+Bulgular ⇒ Findings
+Doğrulanmış bulgu yok. ⇒ No verified findings.
+Kök neden: {1}. Uygulanan: {2}. Günde {3} {4} iken {5} {6} oldu. ⇒ Root cause: {1}. What was done: {2}. It went from {3} {4} a day to {5} {6}.
+Bu hafta sorun çözülemedi. {1}Asıl neden: {2}. ⇒ The problem wasn't solved this week. {1}The real cause: {2}.
+Neden olarak "{1}" düşünüldü. ⇒ The cause was thought to be "{1}".
+Öğrenilen yöntem ⇒ Method learned
+Değerlendirme: {1} ⇒ Review: {1}
+Bu defter oyundaki çalışmandan oluştu. Sayılar kurgudur, gerçek staj belgesi olarak kullanılamaz. ⇒ This logbook was made from your work in the game. The numbers are fictional and it can't be used as a real internship document.
+Jant var ⇒ Wheel present
+Tezgâh hazır ⇒ CNC ready
+Robot çalışıyor ⇒ Robot moving
+İş mili dönüyor ⇒ Spindle turning
+Kaplin ⇒ Coupling
+İğ ⇒ Spindle
+En az 3 yatak gerekiyor ({1}/3) ⇒ At least 3 housings needed ({1}/3)
+En az 10 jant ölç ({1}/10) ⇒ Measure at least 10 wheels ({1}/10)
+Paletteki jantlar tezgâhtan çıkış sırasıyla dizili. Ölçmek istediğine dokun. ⇒ The wheels on the pallet are in the order they left the CNC. Tap the one you want to measure.
+Ölçülen jantlarda delik sapması, mikron ⇒ Bore deviation of the measured wheels, microns
+yeni uç ⇒ new insert
+sapma, mikron. Kesikli çizgi resimdeki sınır ⇒ deviation, microns. The dashed line is the drawing's limit
+{1}. jant{2} ⇒ wheel {1}{2}
+mikron ⇒ microns
+derece ⇒ degrees
+tepeler, mm/s ⇒ peaks, mm/s
+İşaretleri yerleştir ⇒ Place the marks
+Beş dakikalık kayıt. Üstteki çizgi: sinyal var. A'yı beklemenin başladığı, B'yi bittiği ana koy. ⇒ A five-minute log. Line up: signal on. Put A where the wait starts and B where it ends.
+Dört sinyalin beş dakikalık kaydı ⇒ Five-minute log of four signals
+İmleci oku istediğin ana getir ⇒ Move the cursor to the moment you want to read
+Son {1} dakika, döküm panosu. {2}İmleci sürükle, o andaki akımı oku. ⇒ Last {1} minutes, casting panel. {2}Drag the cursor and read the current at that moment.
+Kaydın sonunda şalter attı. ⇒ The breaker tripped at the end of the log.
+Kayıt boyunca şalter atmadı. ⇒ The breaker didn't trip during the log.
+Üç yükün akımı, amper ⇒ Current of the three loads, amps
+şalter sınırı {1} A ⇒ breaker limit {1} A
+Toplam ⇒ Total
+Sondan ⇒ =
+dk önce ⇒ min before the end
+Kaydın sonu ⇒ End of the log
+Biraz geri ⇒ A bit back
+Biraz ileri ⇒ A bit forward
+Bir yatağa dokun ⇒ Tap a housing
+{1}/4 ölçüldü ⇒ {1}/4 measured
+Titreşim tepeleri ⇒ Vibration peaks
+1× milin dönüş hızı, 2× iki katı. Kesikli çizgi uyarı sınırı. ⇒ 1× is the shaft speed, 2× is twice that. The dashed line is the warning limit.
+Ölçüme dön ⇒ Back to measuring
+Ne gördüğünü yaz ⇒ Write what you saw
+Sayfa 1/1 ⇒ Page 1/1
+Not 1: Motor sökülüp takıldığında eksen ⇒ Note 1: After the motor is removed and refitted,
+hizası komparatör ya da lazerle ölçülür. ⇒ measure shaft alignment with a dial gauge or laser.
+İğ tahriki, montaj ⇒ Spindle drive, asm.
+Kesit A-A ⇒ Section A-A
+Not: Göbek deliği aksa sıkı geçer. ⇒ Note: The center bore is a tight fit on the axle.
+Sınır dışı parça sevk edilmez. ⇒ Parts out of tolerance are not shipped.
+Jant göbeği, parça ⇒ Wheel hub, part
+Ana giriş şalteri ⇒ Main breaker
+Döküm şalteri ⇒ Casting breaker
+Kompresör kalkışta 90 A'in 2,4 katını çeker. ⇒ The compressor draws 2.4 times 90 A when it starts.
+Döküm panosu ⇒ Casting panel
+3 faz, 400 V ⇒ 3-phase, 400 V
+T12 gecikme ⇒ T12 on-delay
+süre: 60 sn ⇒ preset: 60 s
+geçen: 0 sn ⇒ elapsed: 0 s
+jant var ⇒ wheel
+tezgâh hazır ⇒ CNC ready
+robot yerinde ⇒ robot home
+robot başla ⇒ robot start
+bekleme lambası ⇒ wait lamp
+Ağ 14: tezgâha jant yükleme ⇒ Network 14: loading a wheel into the CNC
+Robot, ağ 14 ⇒ Robot, network 14
+Etkisi hesaplanıyor ⇒ Working out the effect
+Çıktı henüz düşmedi, kırılma riski var ⇒ Output hasn't dropped yet, but it may break
+Günde yaklaşık {1} kaybettiriyor{2} ⇒ Costs about {1} a day{2}
+, {1} jant ⇒ , {1} wheels
+Günde {1} jant eksiltiyor, şu an o jantı alacak müşteri yok ⇒ Takes {1} wheels a day, but no customer would buy them right now
+Şu an çıktıyı düşürmüyor ⇒ Isn't lowering output right now
+Günde {1} kazandırıyor ⇒ Earns {1} a day
+Çıkarırsan günde +{1} ⇒ +{1} a day if you remove it
+Şu an kâra etkisi yok ⇒ No effect on profit right now
+Günde {1} bin TL ⇒ {1}k TL a day
+Kârı değiştirmez ⇒ Doesn't change profit
+Çıkarırsan makineler her gün yıpranır, arıza başlar ⇒ If you remove it, machines wear every day and breakdowns start
+{1}Yıpranmayı durdurur, makineler her sabah hazır olur ⇒ {1}Stops the wear, machines are ready every morning
++{1} jant. ⇒ +{1} wheels.
+Çıkarırsan günde +{1}, {2} ⇒ +{1} a day if you remove it, {2}
+{1} jant azalır ⇒ {1} fewer wheels
+çıktı düşmez ⇒ output doesn't drop
+Çıkarırsan {1} jant azalır ⇒ {1} fewer wheels if you remove it
++{1} jant çıkar ama alacak müşteri yok. Önce müşteri ekle ⇒ +{1} wheels, but no customer to buy them. Add a customer first
+Çıktıyı artırmaz{1}{2} ⇒ Doesn't raise output{1}{2}
+, hattı {1} yavaşlatıyor ⇒ , the line is held back by {1}
+. Günde {1} gider ⇒ . Costs {1} a day
+{1}günde {2} bin TL{3}{4} ⇒ {1}{2}k TL a day{3}{4}
++{1} jant, ⇒ +{1} wheels,
+. {1} günde kendini öder ⇒ . Pays for itself in {1} days
+. Müşteri eklersen artar ⇒ . More if you add a customer
+Kasada {1} eksik ⇒ {1} short
+Ücretsiz ⇒ Free
+günde {1} bin ⇒ {1}k a day
+. Günlük gideri {1} ⇒ . Costs {1} a day
+Ekle ⇒ Add
+Günde {1} gider ⇒ Costs {1} a day
+. İlk gün {1} jant ⇒ . First day {1} wheels
+Çıkar ⇒ Remove
+{1} geri ⇒ {1} back
+Ekleyebileceklerin ⇒ What you can add
+Şu an var olanlar ⇒ What you have now
+Düzeltildi ⇒ Fixed
+{1} eklendi ⇒ Added: {1}
+{1} çıkarıldı ⇒ Removed: {1}
+Kredi kasaya geçti ⇒ The loan is in the cash
+Kredi ödendi ⇒ Loan repaid
+Kasa {1} bin TL ⇒ Cash {1}k TL
+{1}. gün çalışıyor ⇒ Running day {1}
+{1} günde {2} bin TL ⇒ {2}k TL in {1} days
+Büyük arıza ⇒ Major breakdown
+Yeni sorun. ⇒ New problem.
+{1}-{2}. günler bitti. ⇒ Days {1}-{2} are done.
+Toplam kâr {1} bin TL ⇒ Total profit {1}k TL
+Kasa. Hesabı aç ⇒ Cash. Open the accounts
+Kasa ⇒ Cash
+Gün. Hesabı aç ⇒ Day. Open the accounts
+{1}. gün{2} ⇒ Day {1}{2}
+Dün {1} bin TL ⇒ Yesterday {1}k TL
+Henüz çalışmadı ⇒ Hasn't run yet
+Fabrika ⇒ Factory
+Müşteri ⇒ Customers
+Para ⇒ Money
+{1} sorun ⇒ {1} problems
+Önceki güne göre {1}, {2} ⇒ Compared to the day before: {1}, {2}
+{1} jant ⇒ {1} wheels
+jant aynı ⇒ wheels the same
+{1} bin TL ⇒ {1}k TL
+kâr aynı ⇒ profit the same
+kâr ⇒ profit
+Hattı ⇒ The line is held back by
+yavaşlatıyor ⇒ =
+jant çıktı ⇒ wheels made
+satıldı ⇒ sold
+bin TL kâr ⇒ k TL profit
+Sorunlar ({1}) ⇒ Problems ({1})
+Açık sorun yok. Çıktıyı artırmak için hattı yavaşlatan istasyona dokun. ⇒ No open problems. To raise output, tap the station that holds the line back.
+Bütün hat için ⇒ For the whole line
+İlerisi dolu olduğu için dün boş geçen süre yüzde {1}. ⇒ Idle {1} percent of yesterday because it was full ahead.
+Jant gelmediği için dün boş geçen süre yüzde {1}. ⇒ Idle {1} percent of yesterday because no wheels came.
+Dün neredeyse hiç beklemedi. ⇒ It hardly waited at all yesterday.
+Hattı burası yavaşlatıyor. ⇒ This station holds the line back.
+Makine durumu ⇒ Machine condition
+Gece bakım ekibi her sabah hazırlıyor ⇒ The night crew prepares it every morning
+Çalıştıkça düşer, yüzde 40 altında arıza başlar ⇒ Drops as it runs, breakdowns start below 40 percent
+Günü çalıştır ⇒ Run the day
+5 gün çalıştır ⇒ Run 5 days
+Günde {1} jant, jantı {2}. Malzemeden sonra jant başına {3} kalır. ⇒ {1} wheels a day at {2} each. After material, {3} remain per wheel.
+Müşteriler ⇒ Customers
+Söz verdiğin, günde ⇒ Promised per day
+Dün çıkan sağlam jant ⇒ Good wheels yesterday
+Depoda bekleyen ⇒ Waiting in stock
+Hat sözünü tutturamıyor. Eksik kalan her jant için 300 TL ceza ödersin. ⇒ The line can't keep your promise. You pay a 300 TL penalty for every missing wheel.
+Hat günde {1} jant fazla çıkarıyor. Yeni müşteri alabilirsin. ⇒ The line makes {1} extra wheels a day. You can take a new customer.
+Söz ile çıktı dengede. ⇒ Promise and output are in balance.
+Sattıkların ⇒ Your customers
+Sipariş vermek isteyenler ⇒ Want to order
+Külçe ⇒ Ingots
+Boya ve enerji ⇒ Paint and energy
+Hat ekibinin ücreti ⇒ Line crew wages
+Eklediğin eleman ve kiralar ⇒ Added staff and rentals
+Bina, elektrik, diğer ⇒ Building, electricity, other
+Eksik teslim cezası ⇒ Penalty for missing wheels
+Faiz ⇒ Interest
+Kasa {1} ile başladı, şimdi {2} ⇒ Cash started at {1}, now {2}
+Başlangıç ⇒ Start
+{1}. gün ⇒ Day {1}
+Çizgiye dokun, o günün kasasını gör. ⇒ Tap the line to see the cash on that day.
+Fabrikanın değeri {1} ⇒ Factory value {1}
+Hedef {1} ⇒ Target {1}
+Kasa, artı makinelerin ikinci el değeri ({1}), eksi borç ({2}). ⇒ Cash, plus the resale value of the machines ({1}), minus debt ({2}).
+{1}. günün hesabı, bin TL ⇒ Accounts for day {1}, k TL
+Sen gelmeden önceki günün hesabı, bin TL ⇒ Accounts for the day before you came, k TL
+Satış, {1} jant ⇒ Sales, {1} wheels
+Günün kârı ⇒ Profit of the day
+O gün ayrıca düzeltme ve yatırıma {1} harcadın. ⇒ That day you also spent {1} on fixes and investments.
+Bir jantın sana maliyeti ⇒ What one wheel costs you
+Ortalama satış fiyatı ⇒ Average selling price
+Ücret ve bina gideri sabittir. Çok jant çıkarsa jant başına düşen pay küçülür. ⇒ Wages and building costs are fixed. The more wheels you make, the smaller the share per wheel.
+Kasa, bin TL ⇒ Cash, k TL
+Banka kredisi ⇒ Bank loan
+Borcun {1} ⇒ You owe {1}
+En çok {1} alabilirsin. Faizi günde yüzde 1,5: her {2} bin TL için {3} bin TL. ⇒ You can borrow up to {1}. Interest is 1.5 percent a day: {3}k TL for every {2}k TL.
+Al ⇒ Borrow
+Öde ⇒ Repay
+Yaptıkların ⇒ What you did
+İş ⇒ Item
+Bin TL ⇒ k TL
+İlk gün +{1} jant ⇒ First day +{1} wheels
+İlk gün çıktı artmadı ⇒ No extra output on the first day
+Gün gün tablo ⇒ Day by day table
+Satış ⇒ Sales
+Bütün tutarlar kurgudur, gerçek bir fabrikadan alınmadı. ⇒ All amounts are fictional and not taken from a real factory.
+{1}. gün sonunda kasa {2}, günün kârı {3} bin TL. ⇒ At the end of day {1}: cash {2}, profit of the day {3}k TL.
+Başlangıçta kasa {1}. ⇒ Cash at the start: {1}.
+{1}, {2} gün ⇒ {1}, {2} days
+Fabrikanın değeri, hedef {1} ⇒ Factory value, target {1}
+Günlük çıktı, önce {1} ⇒ Daily output, was {1}
+Günlük kâr, önce {1} ⇒ Daily profit, was {1}
+Kullandığın yöntemlerin adı ⇒ The methods you used
+Jant sayıları simülasyondan çıkar. Bütün tutarlar kurgudur, gerçek bir fabrikanın verisi değildir. ⇒ Wheel counts come from the simulation. All amounts are fictional, not data from a real factory.
+Fabrikayı işletmeye devam et ⇒ Keep running the factory
+Baştan oyna ⇒ Play again
+Fabrika sende, {1} ⇒ The factory is yours, {1}
+Gör. ⇒ See.
+Kırmızı sayılı istasyona dokun, sorunu ve günde kaç para kaybettirdiğini oku. ⇒ Tap a station with a red number and read the problem and what it costs per day.
+Karar ver. ⇒ Decide.
+Düzelt, ekle ya da çıkar. Maliyeti ve kazancı yanında yazar. ⇒ Fix, add or remove. The cost and the gain are written next to it.
+Çalıştır. ⇒ Run.
+Günü çalıştır, kasanın nasıl değiştiğine bak. ⇒ Run the day and watch how the cash changes.
+Jant sayıları simülasyondan çıkar. Tutarlar kurgudur. ⇒ Wheel counts come from the simulation. Amounts are fictional.

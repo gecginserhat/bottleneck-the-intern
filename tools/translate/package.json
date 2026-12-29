@@ -1,0 +1,7 @@
+{
+  "name": "translate",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "sh uret.sh" },
+  "dependencies": { "acorn": "^8.19.2", "acorn-walk": "^8.3.5" }
+}

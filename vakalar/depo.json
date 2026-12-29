@@ -1,0 +1,1331 @@
+{
+ "id": "depo",
+ "birim": "Depo ve satın alma",
+ "surum": 1,
+ "tohum": 8204,
+ "firma": "Yeldere Jant",
+ "hedef": 130,
+ "netDakika": 480,
+ "katki": 850,
+ "olcut": {
+  "esik": [
+   8,
+   4,
+   1
+  ]
+ },
+ "gunler": [
+  "11 Mayıs Pazartesi",
+  "12 Mayıs Salı",
+  "13 Mayıs Çarşamba",
+  "14 Mayıs Perşembe",
+  "15 Mayıs Cuma"
+ ],
+ "ilkDakika": 30,
+ "karsilama": "Bu hafta depo ve satın almadasın, yöneticin Selin Akın. Sistemde külçe var görünüyor, döküm ise külçe bekliyor.",
+ "sureler": {
+  "gozlem": 30,
+  "olcum": 60,
+  "konusma": 20,
+  "kayit": 30,
+  "hesap": 10,
+  "mail": 15,
+  "danisman": 10
+ },
+ "takvim": [
+  {
+   "gun": 1,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Satın alma ekibiyle tanışma"
+  },
+  {
+   "gun": 1,
+   "dk": 420,
+   "sure": 45,
+   "ad": "Forklift sahası güvenlik eğitimi"
+  },
+  {
+   "gun": 2,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah satın alma toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah satın alma toplantısı"
+  },
+  {
+   "gun": 4,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah satın alma toplantısı"
+  },
+  {
+   "gun": 5,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah satın alma toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 390,
+   "sure": 45,
+   "ad": "Tedarikçi ziyareti"
+  }
+ ],
+ "ayar": {
+  "robot": [
+   1,
+   1.3,
+   1,
+   1
+  ],
+  "stok": {
+   "nokta": 10,
+   "cift": true
+  }
+ },
+ "stok": {
+  "palet": 20,
+  "gunluk": 6,
+  "parti": 24,
+  "sure": 4,
+  "acil": 4,
+  "saat": 60,
+  "raf": 60,
+  "ilk": {
+   "fiili": 3,
+   "sistem": 30,
+   "irsaliye": 2210
+  }
+ },
+ "gecmis": [
+  {
+   "gun": "4 May Pzt"
+  },
+  {
+   "gun": "5 May Sal"
+  },
+  {
+   "gun": "6 May Çar"
+  },
+  {
+   "gun": "7 May Per"
+  },
+  {
+   "gun": "8 May Cum"
+  }
+ ],
+ "sorun": [
+  {
+   "id": "kulce",
+   "metin": "Döküm gün içinde külçesiz kalıyor, hat 130 jantı bulamıyor."
+  },
+  {
+   "id": "pahali",
+   "metin": "Külçeyi pahalıya alıyoruz."
+  },
+  {
+   "id": "yer",
+   "metin": "Depoda külçe koyacak yer yok."
+  }
+ ],
+ "dogruSorun": "kulce",
+ "nedenler": [
+  {
+   "id": "tedarik",
+   "ad": "Tedarikçi siparişi geç getiriyor"
+  },
+  {
+   "id": "fire",
+   "ad": "Döküm gereğinden fazla külçe harcıyor"
+  },
+  {
+   "id": "kayit",
+   "ad": "Sistemdeki stok yanlış, sipariş bu yüzden zamanında çıkmıyor"
+  },
+  {
+   "id": "kacak",
+   "ad": "Külçe depodan kayıtsız çıkıyor"
+  },
+  {
+   "id": "butce",
+   "ad": "Satın alma tasarruf için bilerek az sipariş veriyor"
+  }
+ ],
+ "kok": "kayit",
+ "gozlem": [
+  {
+   "soru": "Döküm ne yapıyor?",
+   "say": "Pres yanındaki külçe sahasında kaç palet var?",
+   "sayKaynak": "kulce",
+   "ad": "Külçe sahası sayımı",
+   "hazirla": "malzeme",
+   "sonra": 6,
+   "kamera": 14,
+   "secenek": [
+    {
+     "id": "malzeme",
+     "metin": "Külçe bitmiş, pres bekliyor",
+     "dogru": [
+      "malzeme",
+      0.25
+     ],
+     "not": "Külçe sahasında {sayi} palet saydım. Döküm külçe bekliyor, pres duruyor.",
+     "destek": [
+      "kayit"
+     ],
+     "curutur": [
+      "fire"
+     ]
+    },
+    {
+     "id": "ariza",
+     "metin": "Pres arızalı",
+     "dogru": [
+      "ariza",
+      0.4
+     ],
+     "not": "Döküm arızalıydı. Külçe sahasında {sayi} palet vardı.",
+     "destek": [],
+     "curutur": []
+    },
+    {
+     "id": "dolu",
+     "metin": "Robot jantı bırakacak yer arıyor",
+     "dogru": [
+      "dolu",
+      0.3
+     ],
+     "not": "Dökümün robotu yer bulamıyor. Külçe sahasında {sayi} palet var.",
+     "destek": [
+      "butce"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "calisiyor",
+     "metin": "Durmadan döküyor",
+     "dogru": [
+      "calisiyor",
+      0
+     ],
+     "not": "Döküm durmadan çalışıyor. Külçe sahasında {sayi} palet var.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "soru": "Tezgâhın önü nasıl?",
+   "say": null,
+   "ad": "Tezgâh gözlemi",
+   "hazirla": "malzeme",
+   "sonra": 70,
+   "kamera": 6,
+   "secenek": [
+    {
+     "id": "bekle",
+     "metin": "Boş, dökümden jant bekliyor",
+     "dogru": [
+      "bekle",
+      0.25
+     ],
+     "not": "Döküm durunca tezgâh da boş kaldı, jant bekliyor.",
+     "destek": [],
+     "curutur": []
+    },
+    {
+     "id": "ariza",
+     "metin": "Arızalı",
+     "dogru": [
+      "ariza",
+      0.4
+     ],
+     "not": "Tezgâh arızalıydı.",
+     "destek": [],
+     "curutur": []
+    },
+    {
+     "id": "dolu",
+     "metin": "Çıkışı dolu, bekliyor",
+     "dogru": [
+      "dolu",
+      0.3
+     ],
+     "not": "Tezgâhın çıkışı dolu, bekliyor.",
+     "destek": [],
+     "curutur": []
+    },
+    {
+     "id": "calisiyor",
+     "metin": "Önünde jant birikmiş, durmadan çalışıyor",
+     "dogru": [
+      "calisiyor",
+      0
+     ],
+     "not": "Tezgâh durmadan çalışıyor.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  null,
+  null
+ ],
+ "olcum": {
+  "is": {
+   "ad": "Bir jantın döküm süresi",
+   "istasyon": [
+    0
+   ],
+   "acik": "Başlangıçta ve bitişte dokun.",
+   "nokta": [
+    [
+     "Üst kalıp indi",
+     "Robot jantı bandın üstüne getirdi"
+    ],
+    null,
+    null,
+    null
+   ],
+   "not": [
+    "Külçe varken döküm bir jantı {ort} saniyede hazır ediyor. ({n} tur, en az {enaz}, en çok {encok})",
+    "",
+    "",
+    ""
+   ],
+   "destek": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "curutur": [
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ },
+ "tablolar": [
+  {
+   "id": "bakiye",
+   "ad": "Külçe bakiyesi",
+   "alt": "Stok programı, akşam kapanışı",
+   "tur": "bakiye",
+   "deger": "Palet",
+   "birim": "palet",
+   "aciklama": "Program girişleri toplar, çıkışları düşer. Sahayı görmez.",
+   "kanit": [
+    {
+     "id": "kay.bakiye",
+     "grup": "Gün",
+     "suz": {},
+     "metin": "Stok programına göre sahada her akşam ortalama {gunOrt} palet külçe var ve sayı her gün artıyor.",
+     "destek": [
+      "kayit"
+     ],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "stokkart",
+   "ad": "Külçe stok kartı",
+   "alt": "Stok programı, giriş ve çıkış hareketleri",
+   "tur": "stokkart",
+   "deger": "Palet",
+   "birim": "palet",
+   "aciklama": "Kaynak sütunu kaydı kimin ya da neyin girdiğini gösterir. E-irsaliye aktarımı şubatta açıldı.",
+   "kanit": [
+    {
+     "id": "kay.kart.irsaliye",
+     "grup": "İrsaliye",
+     "suz": {
+      "Hareket": "Giriş"
+     },
+     "metin": "Stok kartında {sira1} numaralı irsaliye {deger1} palet görünüyor, {sira2} de {deger2} palet.",
+     "destek": [
+      "kayit"
+     ],
+     "curutur": [
+      "kacak"
+     ]
+    },
+    {
+     "id": "kay.kart.kaynak",
+     "grup": "Kaynak",
+     "suz": {
+      "Hareket": "Giriş"
+     },
+     "metin": "Girişler iki kaynaktan ve aynı miktarda: {sira1} {deger1}, {sira2} {deger2} palet.",
+     "destek": [
+      "kayit"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "kay.kart.hareket",
+     "grup": "Hareket",
+     "suz": {},
+     "metin": "Beş günde sisteme {Giriş} palet giriş, {Çıkış} palet çıkış yazılmış.",
+     "destek": [
+      "kayit"
+     ],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "kantar",
+   "ad": "Kantar defteri",
+   "alt": "Güvenlik, kapıdan gerçekten giren kamyonlar",
+   "tur": "kantar",
+   "deger": "Palet",
+   "birim": "palet",
+   "aciklama": "Normal sipariş 24 palet gelir. Acil nakliye 4 palettir, ertesi sabah 10.00 gibi kapıda olur ve pahalıdır.",
+   "kanit": [
+    {
+     "id": "kay.kantar.irsaliye",
+     "grup": "İrsaliye",
+     "suz": {},
+     "metin": "Kantara göre {sira1} numaralı irsaliyeyle gerçekte {deger1} palet girmiş.",
+     "destek": [
+      "kayit"
+     ],
+     "curutur": [
+      "kacak"
+     ]
+    },
+    {
+     "id": "kay.kantar.nakliye",
+     "grup": "Nakliye",
+     "suz": {},
+     "metin": "Beş günde kapıdan giren külçenin tamamı {sira1} nakliye: {deger1} palet. Normal sipariş hiç gelmemiş.",
+     "destek": [
+      "kayit"
+     ],
+     "curutur": [
+      "tedarik"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tuketim",
+   "ad": "Döküm külçe tüketimi",
+   "alt": "Üretim, gün sonu",
+   "tur": "tuketim",
+   "deger": "Külçe",
+   "birim": "palet",
+   "aciklama": "Külçe sütunu palet, Jant sütunu dökülen adettir. Reçeteye göre bir palet 20 jant eder.",
+   "kanit": [
+    {
+     "id": "kay.tuketim",
+     "grup": "Gün",
+     "suz": {},
+     "tuketim": true,
+     "metin": "Döküm beş günde {toplam} palet harcayıp {jant} jant dökmüş: palet başına {pay} jant. Reçete 20 diyor.",
+     "destek": [],
+     "curutur": [
+      "fire",
+      "kacak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sozlesme",
+   "ad": "Külçe alım sözleşmesi",
+   "alt": "Satın alma dosyası",
+   "tur": "belge",
+   "kolon": [
+    "Madde",
+    "Değer"
+   ],
+   "satir": [
+    [
+     "Normal parti",
+     "24 palet"
+    ],
+    [
+     "Teslim süresi",
+     "4 iş günü"
+    ],
+    [
+     "Son 12 teslimde gecikme",
+     "Yok"
+    ],
+    [
+     "Sipariş noktası",
+     "10 palet"
+    ],
+    [
+     "Noktanın yazıldığı tarih",
+     "Haziran 2023"
+    ],
+    [
+     "O günkü tüketim",
+     "Günde 2 palet"
+    ]
+   ],
+   "aciklama": "Sipariş noktası: sistemdeki stok bu sayıya inince program siparişi kendisi açar.",
+   "kanit": [
+    {
+     "id": "kay.sozlesme",
+     "metin": "Sözleşme: teslim 4 iş günü, son 12 teslim zamanında. Sipariş noktası 10 palet ve 2023'ten, günde 2 palet harcanırken yazılmış.",
+     "destek": [
+      "kayit"
+     ],
+     "curutur": [
+      "tedarik",
+      "butce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiyat",
+   "ad": "Teklif ve maliyet listesi",
+   "alt": "Satın alma, Mayıs 2026",
+   "tur": "maliyet",
+   "kolon": [
+    "İş",
+    "Bin TL",
+    "Ödeme"
+   ],
+   "aciklama": "Saha en çok 60 palet alır.",
+   "kanit": []
+  }
+ ],
+ "hesapTur": [
+  "nokta",
+  "kayip",
+  "kazanc"
+ ],
+ "hesaplar": [
+  {
+   "id": "nokta",
+   "ad": "Sipariş kaç palette açılmalı?",
+   "alan": [
+    [
+     "gunluk",
+     "Günde kaç palet gerekiyor"
+    ],
+    [
+     "sure",
+     "Teslim süresi, iş günü"
+    ],
+    [
+     "emniyet",
+     "Emniyet payı, palet"
+    ]
+   ],
+   "adim": [
+    [
+     "beklerken",
+     "gunluk * sure"
+    ],
+    [
+     "nokta",
+     "beklerken + emniyet"
+    ]
+   ],
+   "metin": "Sipariş beklerken {beklerken} palet harcanır. {emniyet} palet emniyetle sipariş noktası {nokta} palet olmalı.",
+   "denetim": {
+    "gunluk": [
+     6.5,
+     0.12
+    ],
+    "sure": [
+     4,
+     0.01
+    ]
+   },
+   "kanit": {
+    "id": "hes.nokta",
+    "metin": "",
+    "destek": [
+     "kayit"
+    ],
+    "curutur": [
+     "butce"
+    ]
+   }
+  },
+  {
+   "id": "kayip",
+   "ad": "Sistemle saha arasındaki fark ne?",
+   "alan": [
+    [
+     "sistem",
+     "Sistemde yazan, palet"
+    ],
+    [
+     "saha",
+     "Sahada sayılan, palet"
+    ]
+   ],
+   "adim": [
+    [
+     "fark",
+     "sistem - saha"
+    ]
+   ],
+   "metin": "Sistemde {sistem} palet, sahada {saha} palet var. {fark} palet yalnız kâğıt üstünde."
+  }
+ ],
+ "oneriler": [
+  {
+   "id": "kayit_nokta",
+   "istasyon": 0,
+   "neden": [
+    "kayit"
+   ],
+   "ad": "E-irsaliye ile elle girişi teke indir, sahayı sayıp sistemi düzelt, sipariş noktasını yenile",
+   "girdi": "nokta",
+   "maliyet": 28,
+   "odeme": "tek",
+   "etki": {
+    "stok": {
+     "cift": false,
+     "sayim": true
+    }
+   },
+   "denenir": false,
+   "ilgili": "depo",
+   "onay": "Bu akşam Sevim Hanım'la sahayı sayıp sistemi düzeltiyorum, elle girişi kapatıyorum. Yeni sipariş noktasını programa yazdım. Tedarikçinin elinde hazır 24 palet varmış, yarın sabah vardiyadan önce indiriyorlar.",
+   "sonuc": {
+    "tuttu": "Döküm bugün hiç külçe beklemedi, hat {adet} jantla kapandı. Öncesi {once}. Program ile saha ilk kez aynı sayıyı gösteriyor.",
+    "az": "Hat {adet} jantla kapandı, öncesi {once}. Külçe bekleme azaldı.",
+    "yok": "Hat {adet} jantla kapandı, öncesi {once}. Külçe yine yetmedi."
+   }
+  },
+  {
+   "id": "tek_giris",
+   "istasyon": 0,
+   "neden": [
+    "kayit"
+   ],
+   "ad": "Yalnız çift girişi kapat ve sistemi sayımla düzelt",
+   "maliyet": 8,
+   "odeme": "tek",
+   "etki": {
+    "stok": {
+     "cift": false,
+     "sayim": true
+    }
+   },
+   "denenir": false,
+   "ilgili": "depo",
+   "onay": "Elle girişi kapattım, akşam sayım yapıyoruz. Program artık doğru sayıyı görecek, ilk partiyi de yarın sabaha istettim.",
+   "sonuc": {
+    "tuttu": "Hat bugün {adet} jantla kapandı, öncesi {once}. Sayılar tuttu. Yalnız sipariş noktası hâlâ 10 palet, teslim ise 4 gün. Bu bana az geliyor, sen ne dersin?",
+    "az": "Hat {adet} jantla kapandı, öncesi {once}. Sayılar tuttu ama sipariş yine geç açılacak gibi.",
+    "yok": "Hat {adet} jantla kapandı, öncesi {once}."
+   }
+  },
+  {
+   "id": "nokta_yukselt",
+   "istasyon": 0,
+   "neden": [
+    "kayit",
+    "butce"
+   ],
+   "ad": "Yalnız sipariş noktasını 26 palete çıkar",
+   "maliyet": 5,
+   "odeme": "tek",
+   "etki": {
+    "stok": {
+     "nokta": 26
+    }
+   },
+   "denenir": true,
+   "ilgili": "depo",
+   "onay": "Programa yazdım, 26 palete inince sipariş açacak.",
+   "sonuc": {
+    "yok": "Hat {adet} jantla kapandı, öncesi {once}. Program sipariş açmadı, çünkü ona göre sahada 26 paletten çok daha fazla külçe var. Oysa ben baktım, yok."
+   }
+  },
+  {
+   "id": "tedarikci",
+   "istasyon": 0,
+   "neden": [
+    "tedarik"
+   ],
+   "ad": "Külçeyi daha hızlı teslim eden bir tedarikçiye geç",
+   "maliyet": 150,
+   "odeme": "tek",
+   "etki": {
+    "plan": null
+   },
+   "denenir": false,
+   "ilgili": "depo",
+   "onay": "Yeni firmayla el sıkıştım, iki günde teslim diyorlar. Yarın başlıyoruz.",
+   "sonuc": {
+    "yok": "Hat {adet} jantla kapandı, öncesi {once}. Yeni firma \"siparişiniz yok ki\" dedi. Haklılar, program sipariş açmamış."
+   }
+  },
+  {
+   "id": "kamera",
+   "istasyon": -1,
+   "neden": [
+    "kacak"
+   ],
+   "ad": "Külçe sahasına kamera ve çıkış barkodu kur",
+   "maliyet": 65,
+   "odeme": "tek",
+   "etki": {
+    "plan": null
+   },
+   "denenir": false,
+   "ilgili": "depo",
+   "onay": "Güvenlikle konuştum, bu gece takıyorlar. Sevim Hanım bunu iyi karşılamadı.",
+   "sonuc": {
+    "yok": "Hat {adet} jantla kapandı, öncesi {once}. Kamerada kayıtsız çıkan tek palet yok. Sevim Hanım'a ne diyeceğimi düşünüyorum."
+   }
+  },
+  {
+   "id": "recete",
+   "istasyon": 0,
+   "neden": [
+    "fire"
+   ],
+   "ad": "Döküm reçetesini ve fire takibini yenile",
+   "maliyet": 40,
+   "odeme": "tek",
+   "etki": {
+    "plan": null
+   },
+   "denenir": true,
+   "ilgili": "usta",
+   "onay": "Halil Usta homurdandı ama yarın yeni reçeteyle başlıyorlar.",
+   "sonuc": {
+    "yok": "Hat {adet} jantla kapandı, öncesi {once}. Palet başına yine 20 jant çıktı. Fire zaten yokmuş."
+   }
+  },
+  {
+   "id": "acil",
+   "istasyon": 0,
+   "neden": [
+    "tedarik",
+    "fire",
+    "kayit",
+    "kacak",
+    "butce"
+   ],
+   "ad": "Her gün acil nakliyeyi 6 palete çıkar",
+   "maliyet": 38,
+   "odeme": "gun",
+   "etki": {
+    "stok": {
+     "acil": 6
+    }
+   },
+   "denenir": true,
+   "ilgili": "depo",
+   "onay": "Nakliyeciyle konuştum, yarından itibaren 6 palet getirecek. Navlunu külçeden pahalıya geliyor, bilgin olsun.",
+   "sonuc": {
+    "tuttu": "Hat {adet} jantla kapandı, öncesi {once}. Günde 38 bin lira navlun ödüyoruz, kazandığımızın hepsi yola gidiyor.",
+    "az": "Hat {adet} jantla kapandı, öncesi {once}. Sabah yine beklendi, günde 38 bin lira navlun gidiyor.",
+    "yok": "Hat {adet} jantla kapandı, öncesi {once}. Sabah saatlerinde döküm yine bekledi."
+   }
+  }
+ ],
+ "kararlar": [
+  {
+   "id": "onay",
+   "ad": "Kalıcı uygulama onayı",
+   "cumle": "Uygun görürseniz yarın sabah uygulanması için onayınızı rica ederim."
+  },
+  {
+   "id": "deneme",
+   "ad": "Bir vardiyalık deneme izni",
+   "cumle": "Yarın bir vardiya denemek için izninizi rica ederim. Sonucu akşam sayıyla paylaşırım."
+  },
+  {
+   "id": "bilgi",
+   "ad": "Yalnız bilgi veriyorum",
+   "cumle": "Bilginize sunarım."
+  }
+ ],
+ "yonetici": "satinalma",
+ "kurallar": {
+  "bilgi": "Notunu aldım, teşekkürler. İçinde bir belge ya da sayı olursa takip edebilirim.",
+  "bilgiKanitli": "Teşekkürler, dosyaya koydum. İrsaliye numarası verdiğin notlar işimi çok kolaylaştırıyor.",
+  "kanitYok": "Bunu neye dayanarak söylüyorsun? Satın almada belgesiz iş yapmam. Hangi irsaliye, hangi gün?",
+  "nedenYok": "Öneri var, neden yok. Külçe neden zamanında gelmiyor, onu yaz.",
+  "nedenUymuyor": "Neden olarak \"{neden}\" yazmışsın ama önerin \"{oneri}\". İkisi arasında bağ göremedim.",
+  "kanitUymuyor": "Bulgularına baktım, hiçbiri \"{neden}\" demiyor. Belgeyle iddia uyuşmalı.",
+  "kanitCelisiyor": "Eklediğin bir bulgu seninle çelişiyor: \"{kanit}\". Bunu bana açıklaman gerekir.",
+  "guvenilmez": "\"{kanit}\" yazmışsın. Sevim Hanım'a sordum, sahadakiyle tutmuyor. Yeniden sayar mısın?",
+  "tekKanit": "Tek belgeyle program değiştirmem. İkinci bir kaynak getir.",
+  "tekKaynak": "Bulguların hepsi aynı yerden. Programda gördüğünü sahada ya da kantarda doğrula.",
+  "rakamYok": "Ne kadar kazanacağız, kaça mal olacak? Günlük jant kaçtan kaça çıkar, yazmadan imzalayamam.",
+  "rakamYanlisTur": "Bu hesabı da sakla ama önce kazancı yaz. Jant kaçtan kaça çıkar, kaç lira eder?",
+  "rakamBaz": "Bugünkü üretimi {yazilan} almışsın. Kayıtlara göre ortalama {gercek}. Hangisi?",
+  "rakamUcuk": "Günde {yazilan} jant yazmışsın. Bu hattan o kadar çıkmaz, Nihat Bey güler.",
+  "rakamEksi": "Yazdığın üretim bugünkünden yüksek değil. Neden para harcayalım?",
+  "maliyetYok": "Maliyeti yazmamışsın. Liste bende, sana da açık.",
+  "maliyetYanlis": "Maliyete {yazilan} yazmışsın, benim listemde öyle değil. Ödeme biçimine de bak.",
+  "denenmez": "Bunun bir günlük denemesi olmaz. Yapacaksak temelli yaparız, kanıtını tamamla.",
+  "tekrar": "Bunu zaten uyguluyoruz. Başka önerin varsa dinlerim.",
+  "girdiYok": "Sipariş noktasını yenileyelim diyorsun ama kaç palet? Hesabını yapıp sayıyı yaz.",
+  "girdiUcuk": "Sipariş noktasına {yazilan} palet yazmışsın. Üstüne 24 palet daha gelince sahaya sığmaz, saha 60 palet alıyor.",
+  "denemeOnay": "Bir günlük denemeyi kabul ediyorum. {onay} Akşam sahaya beraber bakarız.",
+  "denemeKalici": "Deneme kendini gösterdi, kalıcıya çevirdim.",
+  "denemeGeri": "Denemeyi kapattım, eskisine dönüyoruz.",
+  "bilgisiz": "Bir ricam var: bu iş {kisi} tarafını ilgilendiriyor, bilgiye eklemeyi unutma. Benden önce senden duysun.",
+  "onayKapanis": "Yarın akşam programla sahayı yan yana koyup bakarız."
+ },
+ "yanlisKisi": {
+  "depo": "Merhaba, ben giriş yaparım, programı ben değiştiremem. Selin Hanım'a yazman lazım.",
+  "usta": "Evlat bana külçe gelsin yeter, gerisini Selin Hanım'a yaz.",
+  "mudur": "Bu hafta yöneticin Selin Hanım. Ona yaz, para onun imzasından çıkıyor.",
+  "bakim": "Merhaba, bu konu bende değil. Selin Hanım'a yazarsan hızlı ilerler.",
+  "kalite": "Merhaba, külçe kalitesinde sorun yok, geri kalanı Selin Hanım'da.",
+  "planlama": "Selam, külçe gelmeyince planım kayıyor ama karar Selin Hanım'da. Ona yaz.",
+  "ik": "Merhaba, bu konuda doğru kişi Selin Hanım. Kolay gelsin."
+ },
+ "kisiler": [
+  {
+   "id": "satinalma",
+   "ad": "Selin Akın",
+   "unvan": "Satın alma müdürü",
+   "hitap": "Selin Hanım",
+   "guven": 42,
+   "yer": 4,
+   "nokta": "Sevkiyat alanının kenarında",
+   "musait": [
+    [
+     30,
+     120
+    ],
+    [
+     270,
+     540
+    ]
+   ],
+   "mesgul": "Selin Hanım tedarikçi görüşmesinde. 11.00'e kadar ya da 13.30'dan sonra sahada olur.",
+   "selam": [
+    "Merhaba, kısa olsun lütfen.",
+    "Merhaba, buyur.",
+    "Gel, otur. Ne buldun?"
+   ],
+   "sorular": [
+    {
+     "id": "siparis",
+     "soru": "Külçe siparişi nasıl açılıyor?",
+     "cevap": "Ben elle açmıyorum. Program stok 10 palete inince siparişi kendisi yolluyor. Nisandan beri normal sipariş çıkmadı, çünkü programa göre sahada dağ gibi külçe var. Döküm bağırınca acil nakliye çağırıyorum.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.satinalma.siparis",
+      "metin": "Selin Hanım: Siparişi stok 10 palete inince program açıyor. Nisandan beri normal sipariş çıkmamış, programda stok yüksek.",
+      "destek": [
+       "kayit"
+      ],
+      "curutur": [
+       "butce"
+      ]
+     }
+    },
+    {
+     "id": "tedarik",
+     "soru": "Tedarikçi zamanında getiriyor mu?",
+     "cevap": "Verdiğim siparişi dört iş gününde getirdiler, bir kere şaşmadı. Sipariş vermezsem ne getirsinler?",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.satinalma.tedarik",
+      "metin": "Selin Hanım: Tedarikçi verilen siparişi hep dört iş gününde getirmiş.",
+      "destek": [],
+      "curutur": [
+       "tedarik"
+      ]
+     }
+    },
+    {
+     "id": "nokta",
+     "soru": "Neden 10 palet?",
+     "kosul": {
+      "kanit": [
+       "kon.satinalma.siparis",
+       "kay.sozlesme"
+      ]
+     },
+     "cevap": "2023'te öyle yazılmış, ben göreve gelmeden önce. O zaman hattın yarısı yoktu. Sorgulamadım açıkçası.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.satinalma.nokta",
+      "metin": "Selin Hanım: 10 paletlik sipariş noktası 2023'ten kalma, o zaman üretim çok daha azdı.",
+      "destek": [
+       "kayit"
+      ],
+      "curutur": [],
+      "ayrinti": true
+     }
+    },
+    {
+     "id": "mail",
+     "soru": "Bir öneri getirirsem neye bakarsınız?",
+     "cevap": "Belgeye. İrsaliye numarası, sayım, teslim süresi. Sipariş noktası değişecekse hesabını da isterim, yuvarlak sayı kabul etmem.",
+     "guven": 4
+    },
+    {
+     "id": "suc",
+     "soru": "Tasarruf için mi az alıyorsunuz?",
+     "cevap": "Acil nakliyeye ödediğimi görsen bunu sormazdın. Bir dahaki sefere önce faturaya bak.",
+     "guven": -12
+    }
+   ]
+  },
+  {
+   "id": "depo",
+   "ad": "Sevim Kaya",
+   "unvan": "Depo sorumlusu",
+   "hitap": "Sevim Hanım",
+   "guven": 36,
+   "yer": 4,
+   "nokta": "Sevkiyatın yanında",
+   "musait": [
+    [
+     60,
+     180
+    ],
+    [
+     240,
+     480
+    ]
+   ],
+   "mesgul": "Sevim Hanım mal kabulde. 10.00-12.00 ve 13.00-17.00 arasında sevkiyatın yanında olur.",
+   "selam": [
+    "Merhaba. Eksik külçe için geldiyseniz, bende eksik yok.",
+    "Merhaba, buyurun.",
+    "Gel, çay taze. Külçeyi mi soracaksın?"
+   ],
+   "sorular": [
+    {
+     "id": "giris",
+     "soru": "Külçe gelince ne yapıyorsunuz, baştan sona anlatır mısınız?",
+     "cevap": "Kamyon kantardan geçer, irsaliyeyi alırım, sayarım, programa girerim. On iki yıldır böyle. Hiç atlamam, istersen defterimi göstereyim.",
+     "guven": 10,
+     "kanit": {
+      "id": "kon.depo.giris",
+      "metin": "Sevim Hanım: Her irsaliyeyi sayıp programa kendisi giriyor, hiç atlamıyor.",
+      "destek": [],
+      "curutur": []
+     }
+    },
+    {
+     "id": "eirsaliye",
+     "soru": "Şubatta açılan e-irsaliye sizin işinizi değiştirdi mi?",
+     "kosul": {
+      "kanit": [
+       "kay.kart.kaynak",
+       "kay.kart.irsaliye",
+       "istek.eirsaliye"
+      ]
+     },
+     "cevap": "Bana \"sistem yenilendi\" dediler, o kadar. Ben işimi yapmaya devam ettim. Bir dakika... O da mı giriyormuş? Bana kimse söylemedi bunu.",
+     "guven": 10,
+     "kanit": {
+      "id": "kon.depo.eirsaliye",
+      "metin": "Sevim Hanım: E-irsaliyenin girişleri kendiliğinden yaptığını bilmiyordu, elle girmeye devam etmiş.",
+      "destek": [
+       "kayit"
+      ],
+      "curutur": [
+       "kacak"
+      ],
+      "ayrinti": true
+     }
+    },
+    {
+     "id": "sayim",
+     "soru": "En son ne zaman sayım yapıldı?",
+     "cevap": "Yılbaşında. O gün programla saha tuttu, tutanağı var. Bir daha isteyen olmadı.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.depo.sayim",
+      "metin": "Sevim Hanım: Yılbaşı sayımında program ile saha tutuyormuş. O günden beri sayım yapılmamış.",
+      "destek": [
+       "kayit"
+      ],
+      "curutur": [
+       "kacak"
+      ]
+     }
+    },
+    {
+     "id": "suc",
+     "soru": "Sistemde olan külçe sahada yok. Nereye gitti sizce?",
+     "cevap": "Bana hırsız mı diyorsunuz? On iki yıldır buradayım. Bu konuşmayı Selin Hanım'ın yanında yapalım.",
+     "guven": -18
+    }
+   ]
+  },
+  {
+   "id": "usta",
+   "ad": "Halil Demirtaş",
+   "unvan": "Vardiya ustası",
+   "hitap": "Halil Usta",
+   "guven": 45,
+   "yer": 1,
+   "nokta": "Dökümün yanında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Söyle evlat.",
+    "Gel evlat.",
+    "Gel gel, sen iş bilirsin artık."
+   ],
+   "sorular": [
+    {
+     "id": "bekleme",
+     "soru": "Döküm neden duruyor usta?",
+     "cevap": "Külçe yok evlat. Sabah gelirim saha süpürülmüş gibi. Onda kamyon gelir dört paletle, ikindiye biter. Programa bakarsan külçenin içinde yüzüyoruz.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.usta.bekleme",
+      "metin": "Halil Usta: Sabah saha boş, 10.00 gibi 4 palet geliyor, ikindide bitiyor.",
+      "destek": [
+       "kayit"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "fire",
+     "soru": "Bir paletten kaç jant döküyorsunuz?",
+     "cevap": "Yirmi. Eskiden de yirmiydi. Çapağı bile fırına geri atarım, külçe benim namusum.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.usta.fire",
+      "metin": "Halil Usta: Bir paletten 20 jant çıkıyor, çapak fırına geri dönüyor.",
+      "destek": [],
+      "curutur": [
+       "fire"
+      ]
+     }
+    },
+    {
+     "id": "tedarik",
+     "soru": "Tedarikçi mi oyalıyor sizce?",
+     "cevap": "Kesin onlar. Eskiden koca kamyon gelirdi, şimdi yarım kamyonet. Ben öyle biliyorum.",
+     "guven": 3,
+     "kanit": {
+      "id": "kon.usta.tedarik",
+      "metin": "Halil Usta: Eskiden büyük kamyon gelirken şimdi küçük araç geliyor, tedarikçi oyalıyor.",
+      "destek": [
+       "tedarik"
+      ],
+      "curutur": []
+     }
+    }
+   ]
+  }
+ ],
+ "digerKisiler": [
+  {
+   "id": "mudur",
+   "ad": "Nihat Karaca",
+   "unvan": "Üretim müdürü",
+   "hitap": "Nihat Bey"
+  },
+  {
+   "id": "bakim",
+   "ad": "Gülay Ersöz",
+   "unvan": "Bakım şefi",
+   "hitap": "Gülay Hanım"
+  },
+  {
+   "id": "kalite",
+   "ad": "Deniz Yalın",
+   "unvan": "Kalite mühendisi",
+   "hitap": "Deniz Hanım"
+  },
+  {
+   "id": "planlama",
+   "ad": "Okan Tezel",
+   "unvan": "Planlama uzmanı",
+   "hitap": "Okan Bey"
+  },
+  {
+   "id": "ik",
+   "ad": "Pelin Sarı",
+   "unvan": "İnsan kaynakları",
+   "hitap": "Pelin Hanım"
+  },
+  {
+   "id": "danisman",
+   "ad": "Feride Uluğ",
+   "unvan": "Danışman mühendis",
+   "hitap": "Feride Hanım",
+   "yazilmaz": true
+  },
+  {
+   "id": "sistem",
+   "ad": "Bilgi işlem",
+   "unvan": "Otomatik ileti",
+   "hitap": "",
+   "yazilmaz": true
+  }
+ ],
+ "postalar": [
+  {
+   "id": "gorev",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "satinalma",
+   "konu": "Bu haftaki konun: kâğıtta var, sahada yok",
+   "metin": "Merhaba {ad},\n\nHoş geldin. Stok programına göre külçe sahamız dolu. Halil Usta ise her gün külçesiz kalıyor, hat 130 yerine 90 civarı jant çıkarıyor. Her gün acil nakliyeyle idare ediyorum, pahalı ve yetmiyor.\n\nCuma akşamına kadar senden beklediğim:\n1. Külçe neden zamanında gelmiyor?\n2. En az iki ayrı kaynaktan bulgu.\n3. Öneri, maliyeti ve günlük jant kaçtan kaça çıkar.\n\nStok kartı, kantar defteri ve sözleşme sana açıldı.\n\nSelin Akın\nSatın alma müdürü"
+  },
+  {
+   "id": "ustaMail",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "usta",
+   "konu": "külçe",
+   "metin": "Selam evlat,\n\nSabah yine sahada bir palet yoktu. Tedarikçi bizi oyalıyor bence, Selin Hanım'a söyle değiştirsin.\n\nHalil"
+  },
+  {
+   "id": "planIyi",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "planlama",
+   "konu": "Sıra duruyor",
+   "kosul": {
+    "birim": [
+     "planlama",
+     true
+    ]
+   },
+   "metin": "Selam {ad},\n\nKurduğun sıra bozulmadı, araçlar saatinde dolu gidiyor. Bu hafta külçe yüzünden jant çıkmıyor, o ayrı. Kolay gelsin.\n\nOkan"
+  },
+  {
+   "id": "planKotu",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "planlama",
+   "konu": "Geçen haftadan",
+   "kosul": {
+    "birim": [
+     "planlama",
+     false
+    ]
+   },
+   "metin": "Selam {ad},\n\nSen gittikten sonra Cemal Usta söyledi, günde dokuz kere renk değiştiriyormuşuz. Sırayı renge göre dizdim, gecikme bitti. Aklında olsun. Kolay gelsin.\n\nOkan"
+  },
+  {
+   "id": "yemek",
+   "gun": 1,
+   "dk": 180,
+   "kimden": "sistem",
+   "konu": "Yemekhane haftalık menü",
+   "metin": "Pazartesi: domates çorbası, izmir köfte, pilav\nSalı: yayla, taze fasulye, makarna\nÇarşamba: mercimek, tavuk, bulgur\nPerşembe: ezogelin, nohut, pilav\nCuma: tarhana, balık, salata\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "mudurSoru",
+   "gun": 1,
+   "dk": 270,
+   "kimden": "mudur",
+   "konu": "Sevim Hanım konusu",
+   "metin": "{ad},\n\nMuhasebe \"sahada yoksa biri götürmüştür\" diyor. Sevim Hanım'ı mı araştırsak?\n\nNihat",
+   "yanit": [
+    {
+     "ad": "Elimizde öyle bir kanıt yok. Önce kantar ile stok kartını karşılaştıracağım.",
+     "sure": 5,
+     "puan": 3,
+     "cevap": "Doğru. Kimsenin adını ağzımıza almayalım o zaman."
+    },
+    {
+     "ad": "Olabilir, bence bakılmalı.",
+     "sure": 5,
+     "puan": -4,
+     "cevap": "Baktırdım, bir şey çıkmadı. Kadın kırıldı. Bundan sonra elinde kâğıt olmadan isim verme."
+    }
+   ]
+  },
+  {
+   "id": "satinalma2",
+   "gun": 2,
+   "dk": 30,
+   "kimden": "satinalma",
+   "konu": "Dün",
+   "metin": "Merhaba {ad},\n\nDün hat {dun} jantla kapandı, döküm yine külçe bekledi. Akşam bana neye baktığını kısaca yazar mısın?\n\nSelin"
+  },
+  {
+   "id": "sistemE",
+   "gun": 2,
+   "dk": 90,
+   "kimden": "sistem",
+   "konu": "E-irsaliye aktarım raporu",
+   "metin": "E-irsaliye aktarımı son 5 iş gününde sorunsuz çalıştı. Gelen irsaliyeler stok kartına otomatik işlenmiştir.\n\nBu ileti otomatik gönderilmiştir. Soru sormak için yanıtlayabilirsiniz.",
+   "yanit": [
+    {
+     "ad": "Aktarım, aynı irsaliye elle girilmişse bunu fark ediyor mu?",
+     "sure": 10,
+     "puan": 2,
+     "kanit": {
+      "id": "istek.eirsaliye",
+      "metin": "Bilgi işlem: E-irsaliye aktarımı 2 Şubat'ta açıldı, elle girilen aynı numarayı denetlemiyor.",
+      "destek": [
+       "kayit"
+      ],
+      "curutur": [],
+      "kaynak": "kayit"
+     },
+     "cevap": "Hayır. Aktarım 2 Şubat'ta açıldı, aynı numaranın elle girilip girilmediği denetlenmiyor. Talep açarsanız eklenebilir."
+    }
+   ]
+  },
+  {
+   "id": "satinalma3",
+   "gun": 3,
+   "dk": 30,
+   "kimden": "satinalma",
+   "konu": "Takvim",
+   "kosul": {
+    "oneriYok": true
+   },
+   "metin": "Merhaba {ad},\n\nHenüz önerin gelmedi. Onayladığım işi ertesi sabah başlatabiliyorum. Cuma son gün, geriye doğru say.\n\nSelin"
+  },
+  {
+   "id": "ik1",
+   "gun": 4,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Final sunumu",
+   "metin": "Merhaba {ad},\n\nPazartesi genel müdürümüz Tülin Arıkan'a üç dakikalık bir sunum yapacaksın. Bütün birimlerden bulgularını kullanabilirsin. Defterlerini kapatmadan önce eksik bırakma.\n\nPelin",
+   "yanit": [
+    {
+     "ad": "Teşekkürler, hazırlanıyorum.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Bol şans, üç dakika kısa süre."
+    }
+   ]
+  }
+ ],
+ "ipuclari": [
+  {
+   "kosulYok": [
+    "goz.0",
+    "kay.bakiye",
+    "kon.usta.bekleme"
+   ],
+   "metin": "İki sayı var: programın söylediği ve sahada duran. İkisini aynı gün yan yana yaz, sonra farkı konuşalım."
+  },
+  {
+   "kosulYok": [
+    "kay.kart.irsaliye",
+    "kay.kart.kaynak",
+    "kay.kart.hareket"
+   ],
+   "metin": "Fark varsa ya çıkan yazılmamıştır ya giren fazla yazılmıştır. Kantar defterindeki bir irsaliyeyi al, stok kartında aynı numarayı ara."
+  },
+  {
+   "kosulYok": [
+    "kay.sozlesme",
+    "kon.satinalma.nokta",
+    "hes.nokta"
+   ],
+   "metin": "Kaydı düzelttin diyelim. Sipariş açıldıktan sonra külçe kaç günde geliyor, o sırada kaç palet harcanıyor? 10 palet buna yeter mi?"
+  },
+  {
+   "kosulYok": [],
+   "metin": "Elinde yeterince belge var. Sipariş noktanı hesapla, günlük kazancını çıkar, Selin Hanım'a yaz."
+  }
+ ],
+ "yorumlar": [
+  {
+   "yoksa": [
+    "goz.0"
+   ],
+   "metin": "Sahaya inip külçeyi saymadın. Programın yanıldığını gösteren en açık bulgu oydu."
+  },
+  {
+   "yoksa": [
+    "kay.kart.irsaliye",
+    "kay.kart.kaynak"
+   ],
+   "metin": "Stok kartını irsaliyeye göre toplamadın. Aynı numara iki kez duruyordu."
+  },
+  {
+   "yoksa": [
+    "hes.nokta"
+   ],
+   "metin": "Sipariş noktasını hesaplamadın. Kayıt düzelse bile 10 palet, dört günlük teslimi karşılamıyordu."
+  },
+  {
+   "yoksa": [
+    "kon.depo.eirsaliye",
+    "istek.eirsaliye"
+   ],
+   "metin": "İki girişin neden oluştuğunu, yani e-irsaliyenin şubatta kimseye anlatılmadan açıldığını bulmadın."
+  }
+ ],
+ "guvenYorumu": {
+  "kisi": "depo",
+  "esik": 52,
+  "metin": "Sevim Hanım zan altındaydı, onu suçlamadan dinledin. İki kaydın nasıl oluştuğu öyle ortaya çıktı."
+ },
+ "kapanis": {
+  "soru": "Aynı durum bir daha olmasın diye ne öneriyorsun?",
+  "secenek": [
+   {
+    "ad": "Yılbaşında yine sayım yapılsın.",
+    "puan": 1,
+    "yorum": "Kapanışta yılda bir sayımı yeterli gördün. Bu sorun şubattan mayısa kadar öyle saklanmıştı."
+   },
+   {
+    "ad": "Sevim Hanım bundan sonra daha dikkatli olsun.",
+    "puan": 0,
+    "yorum": "Kapanışta çözümü bir kişinin dikkatine bıraktın. Hatayı yapan kişi değil, kimsenin haber vermediği değişiklikti."
+   },
+   {
+    "ad": "Her cuma rastgele bir malzeme sayılsın, program ile fark çıkarsa aynı gün araştırılsın. Sipariş noktası altı ayda bir yeniden hesaplansın.",
+    "puan": 3,
+    "yorum": "Kapanışta düzenli sayım ve sipariş noktası gözden geçirmesi koydun. Kayıt bir daha sessizce bozulamaz."
+   }
+  ]
+ },
+ "sonYazi": {
+  "iyi": "Üç ay acil nakliye ödedim, sebebi iki kez basılan bir kayıtmış. Belgesiyle getirdin, hesabını da yaptın. Teşekkür ederim.",
+  "eh": "Sorunu çözdün, dosyada eksikler kaldı. Aşağıya yazdım.",
+  "sayi": "Üretim arttı ama nedenini belgeyle gösteremedin. Denetimde bana soracaklar, ne diyeceğimi bilmiyorum.",
+  "kotu": "Külçe sorunu bu hafta çözülmedi. Neyi kaçırdığını aşağıda yazdım.",
+  "baslik": "Hattın yeni hali",
+  "birim": "jant"
+ },
+ "yontem": {
+  "ad": "Stok doğruluğu ve sipariş noktası",
+  "anlat": "Programdaki stok ile sahadaki stok ayrı şeylerdir. Aynı belgeyi üç yerde izlemek (irsaliye, kantar, stok kartı) farkın nerede doğduğunu gösterir. Kayıt doğruysa sipariş, eldeki stok teslim süresini karşılayacak düzeye indiğinde açılır.",
+  "formul": [
+   {
+    "ad": "Stok doğruluğu",
+    "f": "sahada sayılan ÷ sistemde yazan × 100",
+    "o": "{stokSaha} palet ÷ {stokSistem} palet = yüzde {stokOran}"
+   },
+   {
+    "ad": "Sipariş noktası",
+    "f": "günlük tüketim × teslim süresi + emniyet stoğu",
+    "o": "6,5 × 4 = 26 palet, artı emniyet"
+   },
+   {
+    "ad": "Kural",
+    "f": "giren = kantar = stok kartı",
+    "o": "her irsaliye numarası kartta bir kez"
+   }
+  ]
+ }
+}

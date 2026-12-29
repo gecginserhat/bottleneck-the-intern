@@ -1,0 +1,1271 @@
+{
+ "id": "sinyal",
+ "birim": "Otomasyon",
+ "surum": 1,
+ "tohum": 8423,
+ "firma": "Yeldere Jant",
+ "hedef": 130,
+ "netDakika": 480,
+ "katki": 850,
+ "gunler": [
+  "9 Mart Pazartesi",
+  "10 Mart Salı",
+  "11 Mart Çarşamba",
+  "12 Mart Perşembe",
+  "13 Mart Cuma"
+ ],
+ "ilkDakika": 30,
+ "karsilama": "Elektrik-elektronik mühendisi olarak ilk haftan otomasyonda, yöneticin Kenan Avcı. Tezgâhın önünde jant bekliyor, tezgâh ise boş duruyor. Herkes robotu suçluyor.",
+ "sureler": {
+  "gozlem": 30,
+  "olcum": 60,
+  "konusma": 20,
+  "kayit": 30,
+  "hesap": 10,
+  "mail": 15,
+  "danisman": 10
+ },
+ "takvim": [
+  {
+   "gun": 1,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Ekiple tanışma"
+  },
+  {
+   "gun": 1,
+   "dk": 420,
+   "sure": 45,
+   "ad": "Robot hücresi güvenlik eğitimi"
+  },
+  {
+   "gun": 2,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah elektrik toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah elektrik toplantısı"
+  },
+  {
+   "gun": 4,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah elektrik toplantısı"
+  },
+  {
+   "gun": 5,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah elektrik toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 390,
+   "sure": 60,
+   "ad": "Acil durdurma testi"
+  }
+ ],
+ "ayar": {
+  "robot": [
+   1,
+   1.4,
+   1,
+   1
+  ],
+  "plc": {
+   "gecikme": 3,
+   "titrek": 0.5
+  }
+ },
+ "gecmis": [
+  {
+   "gun": "2 Mar Pzt"
+  },
+  {
+   "gun": "3 Mar Sal"
+  },
+  {
+   "gun": "4 Mar Çar"
+  },
+  {
+   "gun": "5 Mar Per"
+  },
+  {
+   "gun": "6 Mar Cum"
+  }
+ ],
+ "durumAd": {
+  "bekle": "Boşta"
+ },
+ "ilkIstasyon": 1,
+ "sorun": [
+  {
+   "id": "hat",
+   "metin": "Tezgâh, önünde jant varken boş bekliyor, hat günde 130 jantı bulamıyor."
+  },
+  {
+   "id": "ariza",
+   "metin": "Robot sık sık arızalanıp duruyor."
+  },
+  {
+   "id": "enerji",
+   "metin": "Robot hücresi fazla elektrik harcıyor."
+  }
+ ],
+ "dogruSorun": "hat",
+ "nedenler": [
+  {
+   "id": "robot",
+   "ad": "Robot yavaş, jantı geç götürüyor"
+  },
+  {
+   "id": "sensor",
+   "ad": "Tezgâh hazır sensörü arızalı"
+  },
+  {
+   "id": "dokum",
+   "ad": "Döküm tezgâhı jantsız bırakıyor"
+  },
+  {
+   "id": "tezgah",
+   "ad": "Tezgâhın kesmesi uzun sürüyor"
+  },
+  {
+   "id": "bekleme",
+   "ad": "Robot programında gereğinden uzun bir bekleme var"
+  }
+ ],
+ "kok": "bekleme",
+ "gozlem": [
+  null,
+  {
+   "soru": "Tezgâhın önünde ne oluyor?",
+   "say": "Tezgâhın önünde kaç jant bekliyor?",
+   "ad": "Tezgâh gözlemi",
+   "secenek": [
+    {
+     "id": "bekle",
+     "metin": "Tezgâh boş, kapısı açık. Önünde jant var ama robot bir süre kıpırdamıyor",
+     "enAz": 2,
+     "dogru": [
+      "bekle",
+      0.11
+     ],
+     "not": "Tezgâh boş, kapısı açık, önünde {sayi} jant bekliyor. Robot yine de bir süre kıpırdamadan duruyor.",
+     "destek": [
+      "bekleme"
+     ],
+     "curutur": [
+      "dokum"
+     ]
+    },
+    {
+     "id": "ariza",
+     "metin": "Bakım ekibi başında, makine arızalı",
+     "dogru": [
+      "ariza",
+      0.4
+     ],
+     "not": "Tezgâh arızalıydı.",
+     "destek": []
+    },
+    {
+     "id": "bos",
+     "metin": "Tezgâh boş, önünde hiç jant yok",
+     "dogru": [
+      "bekle",
+      0.8
+     ],
+     "not": "Tezgâh boş, önünde jant yok.",
+     "destek": [
+      "dokum"
+     ]
+    },
+    {
+     "id": "calisiyor",
+     "metin": "Biten jantın yerine robot hemen yenisini koyuyor",
+     "dogru": [
+      "calisiyor",
+      0
+     ],
+     "not": "Tezgâh boşalınca robot hemen yeni jantı koyuyor. Önünde {sayi} jant bekliyor.",
+     "destek": [
+      "tezgah"
+     ],
+     "curutur": [
+      "bekleme"
+     ]
+    }
+   ]
+  },
+  null,
+  null
+ ],
+ "olcum": {
+  "sinyal": {
+   "cihaz": "sinyal",
+   "ad": "Sinyal kaydı al",
+   "istasyon": [
+    1
+   ],
+   "acik": "Sensör, robot ve mil sinyallerini kaydet",
+   "kamera": 6,
+   "soru": "Boş geçen süre nerede?",
+   "secenek": [
+    {
+     "id": "sensor",
+     "metin": "Hazır sinyali kaybolup duruyor, robot onu beklediği için gecikiyor",
+     "not": "Sinyal kaydında hazır sinyali kopuk kopuk geliyor. İşaretlediğim aralık {sn} saniye.",
+     "destek": [
+      "sensor"
+     ]
+    },
+    {
+     "id": "gecikme",
+     "metin": "Jant var, tezgâh hazır, ikisi de sabit. Robot buna rağmen uzun süre başlamıyor",
+     "not": "Sinyal kaydı: jant yerinde ve tezgâh hazırken robot {sn} saniye bekliyor, sonra başlıyor. Hazır sinyali ilk saniyelerden sonra hiç kopmuyor.",
+     "destek": [
+      "bekleme"
+     ],
+     "curutur": [
+      "sensor",
+      "dokum"
+     ]
+    },
+    {
+     "id": "robot",
+     "metin": "Robot hemen başlıyor ama hareketi uzun sürüyor",
+     "not": "Sinyal kaydında robot hemen başlıyor, hareketi uzun. İşaretlediğim aralık {sn} saniye.",
+     "destek": [
+      "robot"
+     ]
+    },
+    {
+     "id": "normal",
+     "metin": "Robot, tezgâh hazır olunca kısa sürede başlıyor",
+     "not": "Sinyal kaydı: robot tezgâh hazır olduktan {sn} saniye sonra başlıyor.",
+     "destek": [],
+     "curutur": [
+      "bekleme"
+     ]
+    }
+   ]
+  },
+  "is": {
+   "ad": "Robotun ve tezgâhın bir jantlık işi",
+   "istasyon": [
+    1
+   ],
+   "acik": "Başlangıçta ve bitişte dokun. Aradaki bekleme bu süreye girmez.",
+   "nokta": [
+    null,
+    [
+     "Robot jantı almaya uzandı",
+     "Robot jantı banda bıraktı"
+    ],
+    null,
+    null
+   ],
+   "not": [
+    "",
+    "Robot kalktıktan sonra bir jantlık iş {ort} saniye sürüyor, standart süre 200. ({n} tur, en az {enaz}, en çok {encok})",
+    "",
+    ""
+   ],
+   "destek": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "curutur": [
+    [],
+    [
+     "robot",
+     "tezgah"
+    ],
+    [],
+    []
+   ]
+  }
+ },
+ "tablolar": [
+  {
+   "id": "durus",
+   "ad": "İstasyon bekleme kayıtları",
+   "alt": "Üretim sistemi",
+   "tur": "durus",
+   "aciklama": "Sistem boşta beklemenin nedenini yazmaz.",
+   "kanit": [
+    {
+     "id": "kay.durus.tezgah",
+     "metin": "Geçen haftadan bu yana tezgâh {Boşta bekleme} dakika boşta beklemiş, arızası {Arıza} dakika.",
+     "destek": [
+      "bekleme"
+     ],
+     "curutur": [],
+     "grup": "Neden",
+     "suz": {
+      "İstasyon": "Tezgâh"
+     }
+    },
+    {
+     "id": "kay.durus.dokum",
+     "metin": "Döküm {Çıkış dolu} dakika çıkışı dolu diye durmuş. Yani ürettiği jantı koyacak yer bulamıyor.",
+     "destek": [],
+     "curutur": [
+      "dokum"
+     ],
+     "grup": "Neden",
+     "suz": {
+      "İstasyon": "Döküm"
+     }
+    }
+   ],
+   "istasyon": [
+    0,
+    1
+   ],
+   "deger": "Dakika",
+   "birim": "dakika",
+   "kod": {
+    "ariza": "Arıza",
+    "bekle": "Boşta bekleme",
+    "dolu": "Çıkış dolu"
+   }
+  },
+  {
+   "id": "program",
+   "ad": "Robot programı, ağ 14",
+   "alt": "Merdiven gösterimi, son yedek",
+   "tur": "belge",
+   "aciklama": "Zamanlayıcının girişi kesilirse sayma baştan başlar. Süre dolunca çıkış açılır.",
+   "kanit": [
+    {
+     "id": "kay.program",
+     "metin": "Robot programında T12 zamanlayıcısı, tezgâh hazır olduktan sonra robotu 60 saniye bekletiyor.",
+     "destek": [
+      "bekleme"
+     ],
+     "curutur": []
+    }
+   ],
+   "cizim": "merdiven",
+   "kolon": [
+    "Adres",
+    "Anlamı"
+   ],
+   "satir": [
+    [
+     "I0.3",
+     "Bant sonunda jant var"
+    ],
+    [
+     "I0.5",
+     "Tezgâh hazır, kapı açık"
+    ],
+    [
+     "T12",
+     "Açma gecikmesi, 60 sn"
+    ],
+    [
+     "Q1.2",
+     "Robot başla"
+    ]
+   ]
+  },
+  {
+   "id": "degisim",
+   "ad": "Program değişiklik kaydı",
+   "alt": "Otomasyon klasörü",
+   "tur": "belge",
+   "aciklama": "Titreme: sinyalin oturana kadar gidip gelmesi. Robot sinyal otururken kalkarsa alarma düşer.",
+   "kanit": [
+    {
+     "id": "kay.degisim",
+     "metin": "T12 ocak ayında, titreyen kapı anahtarı yüzünden \"geçici\" diye 15 saniyeden 60 saniyeye çıkarılmış. Anahtar 2 Şubat'ta yenilenmiş, süre geri alınmamış.",
+     "destek": [
+      "bekleme"
+     ],
+     "curutur": [
+      "sensor"
+     ]
+    }
+   ],
+   "kolon": [
+    "Tarih",
+    "Değişiklik"
+   ],
+   "satir": [
+    [
+     "8 Oca",
+     "Robot devreye alındı. T12 = 15 sn"
+    ],
+    [
+     "17 Oca",
+     "Kapı anahtarı 40 sn titriyor, robot alarma düşüyor. T12 geçici olarak 60 sn"
+    ],
+    [
+     "2 Şub",
+     "Kapı anahtarı yenilendi. Titreme 10 sn"
+    ],
+    [
+     "2 Şub",
+     "T12 kontrolü: (boş)"
+    ]
+   ]
+  },
+  {
+   "id": "robot",
+   "ad": "Robot çevrim raporu",
+   "alt": "Üretici servisi, şubat",
+   "tur": "belge",
+   "aciklama": "Hız yüzde olarak verilir, 100 en yüksek hızdır.",
+   "kanit": [
+    {
+     "id": "kay.robot",
+     "metin": "Servis raporuna göre robot tam hızında çalışıyor, hareketleri katalog süresinde.",
+     "destek": [],
+     "curutur": [
+      "robot"
+     ]
+    }
+   ],
+   "kolon": [
+    "Ölçü",
+    "Değer",
+    "Katalog"
+   ],
+   "satir": [
+    [
+     "Çalışma hızı",
+     "%100",
+     "%100"
+    ],
+    [
+     "Al ve koy",
+     "34 sn",
+     "34 sn"
+    ],
+    [
+     "Konum hatası",
+     "0,04 mm",
+     "0,06 mm"
+    ]
+   ]
+  },
+  {
+   "id": "uretim",
+   "ad": "Saatlik üretim",
+   "alt": "Döküm ve sevk adetleri",
+   "tur": "uretim",
+   "aciklama": "Sevk adedi palete dizilen janttır.",
+   "kanit": [
+    {
+     "id": "kay.uretim.gun",
+     "metin": "Hat günde ortalama {gunOrt} jant sevk ediyor, hedef 130.",
+     "destek": [],
+     "curutur": [],
+     "grup": "Gün",
+     "suz": {}
+    }
+   ],
+   "deger": "Sevk",
+   "birim": "sevk edilen jant"
+  },
+  {
+   "id": "fiyat",
+   "ad": "Teklif ve maliyet listesi",
+   "alt": "Satın alma, Mart 2026",
+   "tur": "maliyet",
+   "aciklama": "Kayıp ya da kazanılan her jantın katkısı 850 TL alınır.",
+   "kanit": [],
+   "kolon": [
+    "İş",
+    "Bin TL",
+    "Ödeme"
+   ]
+  }
+ ],
+ "hesapTur": [
+  "bekleme",
+  "adet",
+  "kazanc"
+ ],
+ "hesaplar": [
+  {
+   "id": "bekleme",
+   "ad": "Bu bekleme günde ne kadar eder?",
+   "alan": [
+    [
+     "adet",
+     "Günde çıkan jant"
+    ],
+    [
+     "sn",
+     "Her jantta bekleme, saniye"
+    ]
+   ],
+   "adim": [
+    [
+     "dakika",
+     "adet * sn / 60"
+    ]
+   ],
+   "metin": "Günde {adet} jantın her birinde {sn} saniye bekleme, toplam {dakika} dakika eder.",
+   "denetim": {
+    "adet": [
+     "baz",
+     0.08
+    ],
+    "sn": [
+     60,
+     0.12
+    ]
+   },
+   "kanit": {
+    "id": "hes.bekleme",
+    "destek": [
+     "bekleme"
+    ],
+    "curutur": []
+   }
+  }
+ ],
+ "oneriler": [
+  {
+   "id": "robot_yeni",
+   "istasyon": 1,
+   "neden": [
+    "robot"
+   ],
+   "ad": "Daha hızlı bir robot al",
+   "maliyet": 950,
+   "odeme": "tek",
+   "etki": {
+    "robot": [
+     null,
+     1.7,
+     null,
+     null
+    ]
+   },
+   "denenir": false,
+   "ilgili": "usta",
+   "onay": "Büyük para. Rakamın var diye onaylıyorum, firma elindeki robotu bu gece takacak.",
+   "sonuc": {
+    "az": "Yeni robotla {adet} jant, öncesi {once}. Kolu hızlı ama her jantta yine duruyor, sonra kalkıyor. 950 bine birkaç jant aldık.",
+    "yok": "Yeni robotla {adet} jant, öncesi {once}. O da her jantta duruyor."
+   }
+  },
+  {
+   "id": "sensor_yeni",
+   "istasyon": 1,
+   "neden": [
+    "sensor"
+   ],
+   "ad": "Tezgâh hazır sensörünü yenile",
+   "maliyet": 18,
+   "odeme": "tek",
+   "etki": {
+    "plc": {
+     "titrek": 0.4
+    }
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Yedeği dolapta, akşam değiştiriyoruz.",
+   "sonuc": {
+    "yok": "Sensör yeni, {adet} jant çıktı. Öncesi {once}. Sinyal zaten geliyormuş, robot yine bekledi.",
+    "az": "Yeni sensörle {adet} jant, öncesi {once}. Robot yine bekliyor."
+   }
+  },
+  {
+   "id": "sure",
+   "istasyon": 1,
+   "neden": [
+    "bekleme"
+   ],
+   "ad": "T12 bekleme süresini kapı anahtarına göre yeniden ayarla",
+   "maliyet": 6,
+   "odeme": "tek",
+   "etki": {
+    "plc": {}
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Geçici diye yazılmış, iki aydır duruyor. Gözümden kaçmış. Yarın sabah vardiyadan önce süreyi yazıp ilk on çevrimi birlikte izleyeceğiz.",
+   "sonuc": {
+    "tuttu": "Gün {adet} jantla kapandı, öncesi {once}. Robot tezgâh hazır olur olmaz kalkıyor, alarm da yok. Altı bin liralık iş.",
+    "az": "Gün {adet} jantla kapandı, öncesi {once}. Bekleme kısaldı ama hâlâ gereğinden uzun. Sinyal kaç saniyede oturuyor, ona göre ayarla.",
+    "yok": "Gün {adet} jantla kapandı, öncesi {once}. Robot sinyal oturmadan kalkıp defalarca alarma düştü. Süre çok kısa kaldı, kapı anahtarının kaç saniye titrediğine bak."
+   },
+   "girdi": "sayi",
+   "sayi": {
+    "yol": [
+     "plc",
+     "gecikme"
+    ],
+    "carpan": 0.05,
+    "ad": "Yeni bekleme süresi, saniye",
+    "enAz": 1,
+    "enCok": 120,
+    "simdi": 60,
+    "metin": "T12 {g} saniyeye ayarlansın."
+   }
+  },
+  {
+   "id": "kesme",
+   "istasyon": 1,
+   "neden": [
+    "tezgah"
+   ],
+   "ad": "Tezgâhın kesme programını hızlandır",
+   "maliyet": 75,
+   "odeme": "tek",
+   "etki": {
+    "isleme": 1.12
+   },
+   "denenir": false,
+   "ilgili": "operator",
+   "onay": "Programı firma gece yükleyecek, uçları da ona göre aldık.",
+   "sonuc": {
+    "az": "Kesme kısaldı, {adet} jant çıktı. Öncesi {once}. Tezgâh hızlandı, sonra yine boş bekledi.",
+    "yok": "Kesme kısaldı, {adet} jant çıktı. Öncesi {once}. Tezgâh daha çabuk bitirip daha çok bekliyor."
+   }
+  },
+  {
+   "id": "dokum_hiz",
+   "istasyon": 0,
+   "neden": [
+    "dokum"
+   ],
+   "ad": "Döküm çevrimini kısalt, kalıp soğutmasını güçlendir",
+   "maliyet": 90,
+   "odeme": "tek",
+   "etki": {
+    "hiz": [
+     1.3,
+     null,
+     null,
+     null
+    ]
+   },
+   "denenir": true,
+   "ilgili": "usta",
+   "onay": "Halil Usta hazır, soğutmayı bu gece bağlıyor.",
+   "sonuc": {
+    "yok": "Döküm hızlandı, {adet} jant çıktı. Öncesi {once}. Tezgâhın önündeki sıra uzadı, tezgâh yine boş bekledi."
+   }
+  },
+  {
+   "id": "mesai",
+   "istasyon": -1,
+   "neden": [
+    "robot",
+    "sensor",
+    "dokum",
+    "tezgah",
+    "bekleme"
+   ],
+   "ad": "Her gün 2 saat fazla mesai yap",
+   "maliyet": 46,
+   "odeme": "gun",
+   "etki": {
+    "mesai": 120
+   },
+   "denenir": true,
+   "ilgili": "usta",
+   "onay": "Nihat Bey onayladı ama soruyor: bu ne zamana kadar sürecek?",
+   "sonuc": {
+    "tuttu": "Mesaiyle {adet} jant, öncesi {once}. Günde 46 bin ödüyoruz, robot aynı şekilde bekliyor.",
+    "az": "Mesaiyle {adet} jant, öncesi {once}. Günde 46 bin ödüyoruz, robot aynı şekilde bekliyor.",
+    "yok": "Mesaiye rağmen {adet} jant, öncesi {once}."
+   }
+  }
+ ],
+ "kararlar": [
+  {
+   "id": "onay",
+   "ad": "Kalıcı uygulama onayı",
+   "cumle": "Uygun görürseniz yarın sabah uygulanması için onayınızı rica ederim."
+  },
+  {
+   "id": "deneme",
+   "ad": "Bir vardiyalık deneme izni",
+   "cumle": "Yarın bir vardiya denemek için izninizi rica ederim. Sonucu akşam sayıyla paylaşırım."
+  },
+  {
+   "id": "bilgi",
+   "ad": "Yalnız bilgi veriyorum",
+   "cumle": "Bilginize sunarım."
+  }
+ ],
+ "yonetici": "elektrik",
+ "kurallar": {
+  "bilgi": "Aldım, teşekkürler. Bir karar istiyorsan önerini, maliyetini ve getirisini de ekle.",
+  "bilgiKanitli": "Güzel, dosyaya ekledim. Kayıtla sahayı yan yana koymaya devam et.",
+  "kanitYok": "Bunu neye dayanarak söylüyorsun? Elektrikte tahminle iş yapmam. Kayıt, ölçüm ya da şema göster.",
+  "nedenYok": "Ne yapılacağını yazmışsın, neden olduğunu yazmamışsın. Önce arızayı tarif et.",
+  "nedenUymuyor": "Neden \"{neden}\" diyorsun, önerin \"{oneri}\". Bu öneri o nedeni ortadan kaldırmaz. Tekrar düşün.",
+  "kanitUymuyor": "Eklediğin bulgular \"{neden}\" sonucuna götürmüyor. Hangisi bunu gösteriyor?",
+  "kanitCelisiyor": "Eklediğin bir bulgu kendi söylediğinin tersini gösteriyor: \"{kanit}\". Önce bunu açıkla.",
+  "guvenilmez": "\"{kanit}\" yazmışsın. Kendi cihazımla baktım, aynı sonucu görmedim. Ölçümü tekrarla.",
+  "tekKanit": "Tek bulguyla programa da panoya da dokunmam. İkinci bir yerden doğrula ya da bir vardiyalık deneme iste.",
+  "tekKaynak": "Bulguların hepsi aynı kaynaktan. Kayıt, ölçüm, saha, insan: ikisi aynı şeyi söylesin.",
+  "rakamYok": "Ne kadar kazanacağız, kaça mal olacak? Günde kaç jant fark eder, hesabını ekle.",
+  "rakamYanlisTur": "Bu hesap işe yarar ama sorduğum başka. Günde kaç jant kazanıyoruz, kaç lira eder?",
+  "rakamBaz": "Bugünkü üretimi {yazilan} jant almışsın. Kayıtta {gercek} görünüyor. Düzelt.",
+  "rakamUcuk": "Günde {yazilan} jant bu hattın yapabileceğinin çok üstünde. Hangi süreyle hesapladın?",
+  "rakamEksi": "Beklediğin sayı bugünkünden yüksek değil. O zaman neden dokunalım?",
+  "maliyetYok": "Maliyeti yazmamışsın. Teklif listesi Kayıtlar'da duruyor.",
+  "maliyetYanlis": "Maliyete {yazilan} yazmışsın, listede farklı. Tutara ve ödeme biçimine tekrar bak.",
+  "denenmez": "Bunun denemesi olmaz, ya alınır ya alınmaz. Kalıcı onay iste, kanıtını ona göre koy.",
+  "tekrar": "Bunu zaten yaptık. Yeni bir şey varsa onu yaz.",
+  "denemeOnay": "Bir vardiya deneriz. {onay} Akşam sayıya birlikte bakalım.",
+  "denemeKalici": "Deneme sayıyı yükseltti, geri almıyorum. Böyle kalıyor.",
+  "denemeGeri": "Denemeyi geri aldım, eski ayara döndük.",
+  "bilgisiz": "Bir not: bu değişiklik {kisi} tarafını da ilgilendiriyor, haberi sonradan oldu. Bundan sonra bilgiye ekle.",
+  "onayKapanis": "Sonucu yarın akşam sayıdan okuruz.",
+  "girdiYok": "Süreyi değiştirelim diyorsun, kaç saniye olacak? Sayıyı yaz.",
+  "girdiUcuk": "{yazilan} saniye yazmışsın. Böyle bir süre bu çevrime uymaz.",
+  "girdiAyni": "Yazdığın süre zaten programdaki süre. Neyi değiştiriyoruz?"
+ },
+ "yanlisKisi": {
+  "operator": "Ben düğmeye basarım, robotun programı bende değil. Kenan Bey'e yaz. Mailini paydosta gördüm.",
+  "usta": "Evlat ben o ekranlardan anlamam. Elektrik işi Kenan Bey'de, ona yaz.",
+  "mudur": "Bu Kenan Bey'in işi. Ona yaz, bütçe gerekirse bana gelir.",
+  "bakim": "Merhaba, mekanik tarafta bir şey yok, program Kenan Bey'de. Ona iletmen gerekiyor.",
+  "kalite": "Selam, bu konu otomasyonun. Kenan Bey'e yönlendirmen lazım.",
+  "ik": "Merhaba, bu konuda yöneticin Kenan Bey. Ona yazmalısın.",
+  "planlama": "Merhaba, hat ayarına Kenan Bey karar verir. Sonucu bana da yazarsan sevinirim."
+ },
+ "kisiler": [
+  {
+   "id": "elektrik",
+   "ad": "Kenan Avcı",
+   "unvan": "Elektrik ve otomasyon şefi",
+   "hitap": "Kenan Bey",
+   "guven": 44,
+   "yer": 2,
+   "nokta": "Robot panosunun yanında",
+   "musait": [
+    [
+     30,
+     180
+    ],
+    [
+     330,
+     540
+    ]
+   ],
+   "mesgul": "Kenan Bey trafo odasında. 12.00'ye kadar ya da 14.30'dan sonra tezgâhın yanında olur.",
+   "selam": [
+    "Merhaba, buyur.",
+    "Merhaba, nasıl gidiyor?",
+    "Gel, kayda birlikte bakalım."
+   ],
+   "sorular": [
+    {
+     "id": "durum",
+     "soru": "Robotun geçmişini sizden dinleyebilir miyim?",
+     "cevap": "Ocakta devreye aldık. İlk haftalar çok alarm verdi, kapı anahtarının sinyali titriyordu. O sensörden hiç emin olamadım, bana sorarsan yine o.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.elektrik.durum",
+      "metin": "Kenan Bey: Robot ocakta devreye alındı, ilk haftalar kapı anahtarının sinyali titriyordu. Sensörden şüpheleniyor.",
+      "destek": [
+       "sensor"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "test",
+     "soru": "Yeni anahtar takıldıktan sonra sinyal ölçülmüş müydü?",
+     "cevap": "Evet, kapı açıldıktan en geç 10 saniye sonra oturuyor. Ondan sonra hiç kopmuyor. Yani sensör şimdi iyi, doğru.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.elektrik.titreme",
+      "metin": "Kenan Bey: Yeni kapı anahtarında sinyal en geç 10 saniyede oturuyor, sonra hiç kopmuyor.",
+      "destek": [],
+      "curutur": [
+       "sensor"
+      ],
+      "ayrinti": true
+     },
+     "kosul": {
+      "soruldu": [
+       "elektrik.durum"
+      ]
+     }
+    },
+    {
+     "id": "t12",
+     "soru": "T12 neden 60 saniye?",
+     "cevap": "Titreme yüzünden ocakta uzattık, geçiciydi... Anahtar değişince geri almamız gerekirdi. Kayıtta satır boş, değil mi? Sinyal oturduktan sonra biraz pay bırakmak yeter.",
+     "guven": 9,
+     "kanit": {
+      "id": "kon.elektrik.t12",
+      "metin": "Kenan Bey: T12 titreme yüzünden geçici olarak uzatıldı, anahtar yenilenince geri alınması unutuldu.",
+      "destek": [
+       "bekleme"
+      ],
+      "curutur": [
+       "sensor"
+      ]
+     },
+     "kosul": {
+      "kanit": [
+       "kay.program",
+       "kay.degisim",
+       "cih.sinyal.1"
+      ]
+     }
+    },
+    {
+     "id": "mail",
+     "soru": "Size öneri yazarsam nelere bakarsınız?",
+     "cevap": "Kayıt ya da ölçüm, iki ayrı yerden. Ayarı değiştireceksek kaç olacağını da yaz, \"azaltalım\" deme.",
+     "guven": 5
+    },
+    {
+     "id": "suc",
+     "soru": "Bu gecikmeyi siz mi unuttunuz?",
+     "cevap": "Önce ne bulduğunu göster, sonra kimin unuttuğunu konuşuruz.",
+     "guven": -13
+    }
+   ]
+  },
+  {
+   "id": "operator",
+   "ad": "Murat Şen",
+   "unvan": "Tezgâh operatörü",
+   "hitap": "Murat",
+   "guven": 38,
+   "yer": 2,
+   "nokta": "Tezgâhın kumandasında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Buyur, elim işte ama söyle.",
+    "Gel, ne lazım?",
+    "Geldin mi, bak yine bekliyor."
+   ],
+   "sorular": [
+    {
+     "id": "tanis",
+     "soru": "Kolay gelsin. Biraz yanında durup çevrimi izleyebilir miyim?",
+     "cevap": "İzle. Kapı açılır, yeşil yanar, robot da düşünür durur. Alıştık artık.",
+     "guven": 10,
+     "kanit": {
+      "id": "kon.operator.dusunur",
+      "metin": "Murat: Kapı açılıp yeşil ışık yandıktan sonra robot uzun süre bekliyor, sonra kalkıyor.",
+      "destek": [
+       "bekleme"
+      ],
+      "curutur": [
+       "tezgah"
+      ]
+     }
+    },
+    {
+     "id": "hep",
+     "soru": "Hep böyle miydi?",
+     "cevap": "İlk geldiği hafta hemen kalkardı. Sonra alarmlar başladı, akşam bir şey yaptılar. Alarm kesildi, bu bekleme geldi.",
+     "guven": 7,
+     "kanit": {
+      "id": "kon.operator.once",
+      "metin": "Murat: Robot ilk hafta hemen kalkıyordu. Alarmları kesmek için yapılan bir ayardan sonra beklemeye başladı.",
+      "destek": [
+       "bekleme"
+      ],
+      "curutur": [
+       "robot"
+      ]
+     },
+     "kosul": {
+      "soruldu": [
+       "operator.tanis"
+      ]
+     }
+    },
+    {
+     "id": "hiz",
+     "soru": "Robot kalktıktan sonra yavaş mı?",
+     "cevap": "Yok, kalktı mı uçuyor. Hızına lafım yok.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.operator.hiz",
+      "metin": "Murat: Robot kalktıktan sonra hızlı, sorun kalkmadan önceki beklemede.",
+      "destek": [
+       "bekleme"
+      ],
+      "curutur": [
+       "robot"
+      ]
+     },
+     "kosul": {
+      "guven": 44
+     }
+    },
+    {
+     "id": "suc",
+     "soru": "Robotu sen mi geç başlatıyorsun?",
+     "cevap": "Otomatikte benim düğmem yok ki. Ekranı aç bak.",
+     "guven": -13
+    }
+   ]
+  },
+  {
+   "id": "usta",
+   "ad": "Halil Demirtaş",
+   "unvan": "Vardiya ustası",
+   "hitap": "Halil Usta",
+   "guven": 38,
+   "yer": 1,
+   "nokta": "Dökümün yanında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Söyle, işim var.",
+    "Gel mühendis, ne lazım?",
+    "Gel evlat, anlat."
+   ],
+   "sorular": [
+    {
+     "id": "neden",
+     "soru": "Halil Usta, hat sizce neden geride?",
+     "cevap": "O robot yavaş. Eskiden iki kişi elle koyardı, daha hızlıydı. Yenisini alsınlar ya da kaldırsınlar.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.usta.robot",
+      "metin": "Halil Usta: Robot yavaş, elle yükleme daha hızlıydı.",
+      "destek": [
+       "robot"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "dokum",
+     "soru": "Döküm tezgâha yetişiyor mu?",
+     "cevap": "Yetişiyor da artıyor bile. Bant dolu, pres jantı koyacak yer bulamıyor.",
+     "guven": 4,
+     "kanit": {
+      "id": "kon.usta.dokum",
+      "metin": "Halil Usta: Döküm fazlasıyla yetişiyor, bant dolu olduğu için pres bekliyor.",
+      "destek": [],
+      "curutur": [
+       "dokum"
+      ]
+     }
+    },
+    {
+     "id": "sayi",
+     "soru": "Bir çevrimde robot ne kadar bekliyor, hiç baktınız mı?",
+     "cevap": "Saat tutmadım. Bir sigaralık değil ama bir dakika vardır herhalde.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.usta.dakika",
+      "metin": "Halil Usta: Robot her jantta bir dakika kadar bekliyor.",
+      "destek": [
+       "bekleme"
+      ],
+      "curutur": []
+     },
+     "kosul": {
+      "soruldu": [
+       "usta.neden"
+      ],
+      "guven": 42
+     }
+    }
+   ]
+  }
+ ],
+ "digerKisiler": [
+  {
+   "id": "mudur",
+   "ad": "Nihat Karaca",
+   "unvan": "Üretim müdürü",
+   "hitap": "Nihat Bey"
+  },
+  {
+   "id": "bakim",
+   "ad": "Gülay Ersöz",
+   "unvan": "Bakım şefi",
+   "hitap": "Gülay Hanım"
+  },
+  {
+   "id": "kalite",
+   "ad": "Deniz Yalın",
+   "unvan": "Kalite mühendisi",
+   "hitap": "Deniz Hanım"
+  },
+  {
+   "id": "ik",
+   "ad": "Pelin Sarı",
+   "unvan": "İnsan kaynakları",
+   "hitap": "Pelin Hanım"
+  },
+  {
+   "id": "planlama",
+   "ad": "Okan Tezel",
+   "unvan": "Planlama uzmanı",
+   "hitap": "Okan Bey"
+  },
+  {
+   "id": "danisman",
+   "ad": "Feride Uluğ",
+   "unvan": "Danışman mühendis",
+   "hitap": "Feride Hanım",
+   "yazilmaz": true
+  },
+  {
+   "id": "sistem",
+   "ad": "Bilgi işlem",
+   "unvan": "Otomatik ileti",
+   "hitap": "",
+   "yazilmaz": true
+  }
+ ],
+ "postalar": [
+  {
+   "id": "gorev",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "elektrik",
+   "konu": "Bu haftaki işin: robot ve tezgâh",
+   "metin": "Merhaba {ad},\n\nHoş geldin. Tezgâhın önünde jant bekliyor, tezgâh boş, hat 130'un altında. Nihat Bey yeni robot istiyor, 950 bin lira.\n\nBen kapı sensöründen şüpheleniyorum. Karar vermeden önce sinyallerin kaydını görmek isterim. Kayıt cihazı sende, robot programının yedeği Kayıtlar'da.\n\nCumaya kadar:\n1. Tezgâh neden boş bekliyor.\n2. Neye dayandığın.\n3. Ne yapalım, kaça mal olur, günde kaç jant getirir.\n\nKenan Avcı\nElektrik ve otomasyon şefi"
+  },
+  {
+   "id": "ik0",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Hoş geldin",
+   "metin": "Merhaba {ad},\n\nStajının hayırlı olmasını dilerim. Baretini ve yeleğini girişten alabilirsin. Staj evrakını perşembeye kadar bana ulaştırman yeterli.\n\nPelin"
+  },
+  {
+   "id": "mudur1",
+   "gun": 1,
+   "dk": 180,
+   "kimden": "mudur",
+   "konu": "Yeni robot",
+   "metin": "{ad},\n\nRobot firması cumaya kadar teklif tutuyor. 950 bin. Almamız mı gerekiyor, elimizdekini mi düzelteceğiz? Kenan Bey'e yazdığını ben de okuyacağım.\n\nNihat"
+  },
+  {
+   "id": "elektrik2",
+   "gun": 2,
+   "dk": 30,
+   "kimden": "elektrik",
+   "konu": "Dün",
+   "metin": "{ad},\n\nDün {dun} jant. Akşama kısa bir not yaz: hangi sinyale baktın, neyi eledin.\n\nKenan"
+  },
+  {
+   "id": "okan1",
+   "gun": 2,
+   "dk": 120,
+   "kimden": "planlama",
+   "konu": "Yeni robot plana girsin mi?",
+   "metin": "Merhaba {ad},\n\nYeni robot gelirse hat iki gün duracak. Plana şimdiden yazayım mı?\n\nOkan",
+   "yanit": [
+    {
+     "ad": "Henüz yazmayın. Robotun neden beklediğini ölçüyorum, belki gerekmez.",
+     "sure": 5,
+     "puan": 2,
+     "cevap": "Güzel haber, iki gün kurtarırız."
+    },
+    {
+     "ad": "Yazın, robot değişecek gibi.",
+     "sure": 0,
+     "puan": -2,
+     "cevap": "Yazdım, Kenan Bey sildirdi. Henüz karar yokmuş."
+    }
+   ]
+  },
+  {
+   "id": "murat1",
+   "gun": 2,
+   "dk": 300,
+   "kimden": "operator",
+   "konu": "sarı lamba",
+   "metin": "Kolay gelsin. Robot beklerken panoda sarı bir lamba yanıyor, altında T12 yazıyor. Süresini tutup bakmak istersen gel.\n\nMurat",
+   "yanit": [
+    {
+     "ad": "Geliyorum, yarım saat birlikte sayalım.",
+     "sure": 30,
+     "puan": 2,
+     "kanit": {
+      "id": "istek.lamba",
+      "kaynak": "saha",
+      "metin": "Murat ile saydım: T12 lambası her çevrimde bir dakika yanıyor, sönünce robot kalkıyor.",
+      "destek": [
+       "bekleme"
+      ],
+      "curutur": [
+       "robot"
+      ]
+     },
+     "cevap": "Demek o lamba bunun içinmiş."
+    },
+    {
+     "ad": "Teşekkürler, not aldım.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Tamamdır."
+    }
+   ]
+  },
+  {
+   "id": "yemek",
+   "gun": 2,
+   "dk": 180,
+   "kimden": "sistem",
+   "konu": "Parola yenileme",
+   "metin": "Kurumsal parolanızın süresi 10 gün içinde dolacaktır. Yenilemek için bilgi işlem masasına uğrayınız.\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "elektrik3",
+   "gun": 3,
+   "dk": 30,
+   "kimden": "elektrik",
+   "konu": "Öneri",
+   "kosul": {
+    "oneriYok": true
+   },
+   "metin": "{ad},\n\nHenüz bir önerin gelmedi. Bugün yazarsan yarın sabah uygularız, sonucu hafta bitmeden görürsün.\n\nKenan"
+  },
+  {
+   "id": "ik2",
+   "gun": 5,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Birim değerlendirmen bugün",
+   "metin": "Merhaba {ad},\n\nOtomasyondaki haftan bugün bitiyor. Akşam Kenan Bey değerlendirmeni yazacak. Defterini tamamlamayı unutma.\n\nPelin"
+  }
+ ],
+ "ipuclari": [
+  {
+   "kosulYok": [
+    "goz.1",
+    "kay.durus.tezgah"
+   ],
+   "metin": "Tezgâhın başında bir çevrimi baştan sona izle. Kapı açıldıktan sonra kim kimi bekliyor?"
+  },
+  {
+   "kosulYok": [
+    "cih.sinyal.1"
+   ],
+   "metin": "Dört sinyali aynı anda kaydet. Jant var, tezgâh hazır, robot başlamıyor. Bu üç çizginin arasındaki boşluğu ölç."
+  },
+  {
+   "kosulYok": [
+    "kay.program",
+    "kay.degisim",
+    "kon.elektrik.t12"
+   ],
+   "metin": "Ölçtüğün süre yuvarlak bir sayıysa onu bir insan yazmıştır. Robot programına ve değişiklik kaydına bak."
+  },
+  {
+   "kosulYok": [],
+   "metin": "Elinde yeterince şey var. Yeni süreyi sinyalin oturma süresinden çıkar, biraz pay bırak. Sıfırlamak robotu alarma düşürür."
+  }
+ ],
+ "yorumlar": [
+  {
+   "yoksa": [
+    "cih.sinyal.1"
+   ],
+   "metin": "Sinyal kaydı almadın. Kaybın robotta mı, sensörde mi, programda mı olduğunu tek bakışta o gösteriyordu."
+  },
+  {
+   "yoksa": [
+    "kay.program"
+   ],
+   "metin": "Robot programını açmadın. 60 saniye orada yazıyordu."
+  },
+  {
+   "yoksa": [
+    "kay.degisim",
+    "kon.elektrik.t12"
+   ],
+   "metin": "Sürenin neden konduğunu araştırmadın. Bir bekleme konmuşsa sebebi vardır, sebebi bilmeden kaldırmak tehlikelidir."
+  },
+  {
+   "yoksa": [
+    "olc.is.1",
+    "kay.robot",
+    "kon.operator.hiz"
+   ],
+   "metin": "Robotun hızını ölçüp elemedin. 950 binlik öneriyi çürüten bilgi oydu."
+  }
+ ],
+ "guvenYorumu": {
+  "kisi": "operator",
+  "esik": 52,
+  "metin": "Murat sana robotun ilk haftasını anlattı. Neyin ne zaman değiştiğini bilen kişi oydu."
+ },
+ "sonYazi": {
+  "iyi": "Yeni robot almadan işi çözdün. Süreyi körlemesine kısaltmadın, neden konduğunu da buldun. İyi mühendislik budur.",
+  "eh": "Sonuca ulaştın. Eksik bıraktıkların aşağıda yazıyor.",
+  "sayi": "Sayı yükseldi ama tezgâhın neden beklediğini bana sağlam gösteremedin.",
+  "kotu": "Tezgâh bu hafta da boş bekledi. Neyi kaçırdığını aşağıya yazdım."
+ },
+ "yontem": {
+  "ad": "Sinyal zaman diyagramı ve PLC zamanlayıcısı",
+  "anlat": "Otomasyonda kayıp çoğu zaman makinenin hızında değil, iki hareket arasındaki beklemededir. Sinyaller aynı zaman ekseninde çizilince kimin kimi beklediği görünür. Açma gecikmesi (TON) titreyen bir sinyali süzmek için konur: süre, sinyalin oturma süresinden biraz uzun olmalı. Kısa olursa alarm, uzun olursa kayıp üretir.",
+  "formul": [
+   {
+    "ad": "Zamanlayıcı süresi",
+    "f": "sinyalin oturma süresi + güvenlik payı",
+    "o": "{titrek} sn + pay. Programda {gecikme} sn yazıyordu"
+   },
+   {
+    "ad": "Günlük kayıp",
+    "f": "jant sayısı × bekleme ÷ 60",
+    "o": "{baz} × {gecikme} sn = {gecikmeGun} dakika"
+   },
+   {
+    "ad": "Çevrim süresi",
+    "f": "al ve koy + kesme + bekleme",
+    "o": "iki jant arası {cevrim} sn, bunun {gecikme} saniyesi bekleme"
+   }
+  ]
+ },
+ "kapanis": {
+  "soru": "Geçici konan ayarlar unutulmasın diye ne öneriyorsun?",
+  "secenek": [
+   {
+    "ad": "Programa bundan sonra yalnız Kenan Bey dokunsun.",
+    "puan": 1,
+    "yorum": "Kapanışta yetkiyi daralttın. Bu değişiklikleri azaltır ama unutulanı hatırlatmaz."
+   },
+   {
+    "ad": "Geçici ayarlar zaten nadir, ayrıca bir düzen gerekmez.",
+    "puan": 0,
+    "yorum": "Kapanışta düzene gerek görmedin. Bu ayar iki ay böyle fark edilmeden durdu."
+   },
+   {
+    "ad": "Her geçici değişiklik nedeni, sorumlusu ve bitiş tarihiyle kaydedilsin. Tarihi geçenler sabah toplantısında okunsun.",
+    "puan": 3,
+    "yorum": "Kapanışta geçici ayara bir son tarih koydun. Unutulan satır her sabah karşımıza çıkacak."
+   }
+  ]
+ }
+}

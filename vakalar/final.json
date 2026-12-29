@@ -1,0 +1,259 @@
+{
+ "id": "final",
+ "birim": "Final sunumu",
+ "tohum": 9107,
+ "kisi": {
+  "id": "genel",
+  "ad": "Tülin Arıkan",
+  "unvan": "Genel müdür"
+ },
+ "toplamSure": 180,
+ "enAz": 130,
+ "davet": "Pazartesi 09.30, toplantı odası. Genel müdür Tülin Arıkan seni dinleyecek. Üç dakikan var, sonra üç soru soracak.\n\nÖn bilgi: \"Her haftayı tek tek dinlemek istemiyorum. Bana bir sorunu baştan sona göster, nasıl emin olduğunu ve ne değiştiğini anlat. Olmayanı da söyleyebilirsin.\"",
+ "sure": {
+  "giris": 10,
+  "sorun": 15,
+  "neden": 20,
+  "kanit": 25,
+  "sonuc": 15,
+  "ders": 20,
+  "toplam": 20
+ },
+ "slayt": {
+  "giris": {
+   "ad": "Kendini tanıt",
+   "metin": "Merhaba, stajım boyunca fabrikanın birimlerinde birer hafta geçirdim. Bugün en çok işe yarayanları anlatacağım."
+  },
+  "sorun": {
+   "ad": "sorun",
+   "metin": "{konu}"
+  },
+  "neden": {
+   "ad": "neden",
+   "metin": "Kök neden: {nedenK}."
+  },
+  "kanit": {
+   "ad": "kanıt",
+   "metin": "{kanit}"
+  },
+  "sonuc": {
+   "ad": "ne değişti",
+   "metin": "Uyguladığımız: {oneriK}. Günde {once} {olcu} iken {sonra} {olcu} oldu, hedef {hedef}."
+  },
+  "ders": {
+   "ad": "yapamadığım",
+   "metin": "{birim} haftasında sorunu çözemedim. Asıl neden şuymuş: {kokK}. Bir dahaki sefere önce bunu ölçerim."
+  },
+  "toplam": {
+   "ad": "Toplam kazanç",
+   "metin": "{sayi} birimde sonuç aldık: {birimler}. Kendi hesabımla günde {tl} bin TL net kazanç."
+  }
+ },
+ "yok": "Bunu gösterecek bir bulgum yok, söylemem doğru olmaz.",
+ "soru": {
+  "emin": "{birim} için \"{neden}\" dedin. Bundan nasıl eminsin? Bana tek bir bulgu göster.",
+  "degil": "{birim} tarafında bana \"{diger}\" diyenler de oldu. Onu neyle eledin?",
+  "cozulmedi": "{birim} haftasını sonuçsuz kapatmışsın. Ne oldu?"
+ },
+ "cozulmediSec": [
+  {
+   "ad": "Nedeni yanlış yerde aradım. Asıl neden şuymuş: {kokK}. İlk gün sahada ölçseydim görürdüm.",
+   "puan": 3,
+   "c": "ders"
+  },
+  {
+   "ad": "Oradaki arkadaşlar beni yanlış yönlendirdi.",
+   "puan": 0,
+   "c": "suclama"
+  },
+  {
+   "ad": "Bir hafta yetmedi, biraz daha sürem olsa çözerdim.",
+   "puan": 1,
+   "c": "bahane"
+  }
+ ],
+ "genel": [
+  {
+   "soru": "Bu fabrikada yarın işe başlasan ilk gün ne yaparsın?",
+   "secenek": [
+    {
+     "ad": "Sahaya iner, hattı izler, ölçerim. Sonra kayıtlarla karşılaştırırım.",
+     "puan": 3,
+     "c": "saha"
+    },
+    {
+     "ad": "Herkesin kullanacağı yeni bir yazılım alınmasını isterim.",
+     "puan": 0,
+     "c": "yazilim"
+    },
+    {
+     "ad": "Önce herkese fikrini sorarım.",
+     "puan": 1,
+     "c": "fikir"
+    }
+   ]
+  },
+  {
+   "soru": "Yaptığın değişiklikler sen gidince bozulmasın diye ne lazım?",
+   "secenek": [
+    {
+     "ad": "Her biri için kimin, ne sıklıkla, hangi sayıya bakacağı yazılı olmalı.",
+     "puan": 3,
+     "c": "duzen"
+    },
+    {
+     "ad": "Arkadaşlar artık biliyor, bozulmaz.",
+     "puan": 0,
+     "c": "guven"
+    },
+    {
+     "ad": "Ara sıra bir stajyer daha alıp baktırabilirsiniz.",
+     "puan": 1,
+     "c": "stajyer"
+    }
+   ]
+  },
+  {
+   "soru": "Stajında en pahalıya mal olan yanlış inanç neydi?",
+   "secenek": [
+    {
+     "ad": "Sorunun, en çok şikâyet edilen yerde olduğu.",
+     "puan": 3,
+     "c": "inanc"
+    },
+    {
+     "ad": "Makinelerin eski olduğu.",
+     "puan": 0,
+     "c": "makine"
+    },
+    {
+     "ad": "İnsanların işini yapmadığı.",
+     "puan": 0,
+     "c": "insanSuc"
+    }
+   ]
+  }
+ ],
+ "cevap": {
+  "iyi": "Tamam. Bunu görünce ben de aynı sonuca varırdım.",
+  "insan": "Birinin sözü önemli ama ben olsam bir de ölçerdim. Yine de anladım.",
+  "olcumsuz": "Bu sayıya baktım, sahadakiyle tutmuyor. Bana göstermeden önce doğrulamalıydın.",
+  "alakasiz": "Bu doğru olabilir ama sorduğum şeyi göstermiyor.",
+  "yokAma": "Dürüstsün ama defterinde bunun kanıtı duruyordu. Çalıştığın işi bilmen gerekir.",
+  "durust": "Bilmediğini söylemen iyi. Bir dahaki sefere bulguyu da getir.",
+  "ders": "Bunu duymak isterdim. Neyi yanlış yaptığını bilen, ikinciyi doğru yapar.",
+  "suclama": "Kimse sana yanlış söylemek istememiştir. Herkes kendi gördüğünü söyler, birleştirmek senin işindi.",
+  "bahane": "Süre herkese yetmez. Neye harcadığını sormuştum.",
+  "saha": "Doğru yer. Masada bulunan sorunların çoğu masada kalıyor.",
+  "yazilim": "Bu yıl üç yazılım aldık. Sorun hiçbirinde değildi.",
+  "fikir": "İyi başlangıç ama herkesin fikri farklı çıkınca ne yapacağını da söylemeliydin.",
+  "duzen": "Aynen böyle. Not alıyorum.",
+  "guven": "Üç ay sonra herkes unutur. Bunu çok gördüm.",
+  "stajyer": "Bu bir düzen değil, bir hatırlatma olur.",
+  "inanc": "Evet. Ses çıkan yer ile sorun olan yer çoğu zaman ayrı.",
+  "makine": "O makineler doğru kullanılınca hedefi tutturuyor, bunu sen gösterdin.",
+  "insanSuc": "Sahada tam tersini gördüğünü sanıyordum."
+ },
+ "not": {
+  "kesildi": "Üç dakikayı aştın, genel müdür sözünü kesti. Son slaytların dinlenmedi.",
+  "sure": "Süreni iyi kullandın.",
+  "kisa": "Sunumun kısa kaldı. Kullanmadığın sürede bir kanıt daha gösterebilirdin.",
+  "tam": "Baştan sona anlattığın birimler: {birimler}. Sorun, neden, kanıt ve sonuç sırayla geldi.",
+  "yarim": "Yarım kalan anlatımlar: {birimler}. Bir halkası eksik olan hikâye soru işareti bırakır.",
+  "dayanaksiz": "Doğrulanmamış bir nedeni kesin gibi sundun: {birimler}.",
+  "toplamYok": "Toplam kazancı söylemedin. Yönetici ilk onu merak eder.",
+  "ders": "Çözemediğin haftayı da anlattın. Bu güven verdi.",
+  "ek": "Süreni şuna da ayırdın: {ad}. Genel müdür bunu sormamıştı."
+ },
+ "esik": {
+  "teklif": [
+   70,
+   4
+  ],
+  "referans": [
+   45,
+   2
+  ]
+ },
+ "sonuc": {
+  "teklif": {
+   "baslik": "İş teklifi",
+   "imza": "Pelin Sarı\nİnsan kaynakları",
+   "metin": "Sayın {ad},\n\nStajınız boyunca {cozulen} birimde kök nedeni bulup sonucu sahada gösterdiniz. Genel müdürümüz Tülin Arıkan ve birim yöneticilerinin ortak görüşüyle, size {unvan} olarak tam zamanlı görev teklif ediyoruz.\n\nİlk göreviniz sürekli iyileştirme ekibinde olacak. Kararınızı iki hafta içinde bildirmenizi rica ederiz."
+  },
+  "referans": {
+   "baslik": "Referans mektubu",
+   "imza": "Nihat Karaca\nÜretim müdürü",
+   "metin": "İlgili kişiye,\n\n{ad}, fabrikamızda {bolum} stajını tamamlamıştır. {cozulen} birimde sorunun nedenini kanıtıyla göstermiş, önerileri uygulanmıştır. Sahaya inen, ölçmeden konuşmayan bir çalışma alışkanlığı vardır.\n\nŞu an açık kadromuz yok. Kendisini benzer görevler için öneririm."
+  },
+  "tekrar": {
+   "baslik": "Tekrar başvur",
+   "imza": "Pelin Sarı\nİnsan kaynakları",
+   "metin": "Merhaba {ad},\n\nStajını tamamladın, emeğin için teşekkür ederiz. Bu dönem {cozulen} birimde sonuca ulaşıldı. Yöneticilerin en çok değindiği konu, önerilerin yeterli kanıta dayanmamasıydı.\n\nGelecek dönem için yeniden başvurmanı isteriz. Karnendeki notlara bakarak eksik kalan birimleri yeniden çalışabilirsin."
+  }
+ },
+ "dal": {
+  "endustri": {
+   "unvan": "endüstri mühendisi",
+   "bolum": "endüstri mühendisliği"
+  },
+  "makine": {
+   "unvan": "makine mühendisi",
+   "bolum": "makine mühendisliği",
+   "esik": {
+    "teklif": [
+     70,
+     2
+    ],
+    "referans": [
+     45,
+     1
+    ]
+   },
+   "davet": "Pazartesi 09.30, toplantı odası. Genel müdür Tülin Arıkan seni dinleyecek. Üç dakikan var, sonra üç soru soracak.\n\nÖn bilgi: \"Stajı gün gün dinlemek istemiyorum. Bana bir sorunu baştan sona göster, nasıl emin olduğunu ve ne değiştiğini anlat. Olmayanı da söyleyebilirsin.\"",
+   "ek": [
+    {
+     "id": "cihaz",
+     "ad": "Kullandığım ölçü aletleri",
+     "sn": 20,
+     "metin": "Titreşim ölçer, ısıl kamera ve delik komparatörü kullandım. Her birinin nasıl çalıştığını anlatacağım."
+    },
+    {
+     "id": "gunluk",
+     "ad": "Gün gün stajım",
+     "sn": 25,
+     "metin": "İlk gün ekiple tanıştım, ikinci gün eğitim aldım, üçüncü gün sahaya indim. Sırayla anlatacağım."
+    }
+   ]
+  },
+  "elektrik": {
+   "unvan": "elektrik-elektronik mühendisi",
+   "bolum": "elektrik-elektronik mühendisliği",
+   "esik": {
+    "teklif": [
+     70,
+     2
+    ],
+    "referans": [
+     45,
+     1
+    ]
+   },
+   "davet": "Pazartesi 09.30, toplantı odası. Genel müdür Tülin Arıkan seni dinleyecek. Üç dakikan var, sonra üç soru soracak.\n\nÖn bilgi: \"Stajı gün gün dinlemek istemiyorum. Bana bir sorunu baştan sona göster, nasıl emin olduğunu ve ne değiştiğini anlat. Olmayanı da söyleyebilirsin.\"",
+   "ek": [
+    {
+     "id": "cihaz",
+     "ad": "Kullandığım ölçü aletleri",
+     "sn": 20,
+     "metin": "Sinyal kaydedici ve akım kaydedici kullandım. Her birinin nasıl çalıştığını anlatacağım."
+    },
+    {
+     "id": "gunluk",
+     "ad": "Gün gün stajım",
+     "sn": 25,
+     "metin": "İlk gün ekiple tanıştım, ikinci gün eğitim aldım, üçüncü gün sahaya indim. Sırayla anlatacağım."
+    }
+   ]
+  }
+ }
+}

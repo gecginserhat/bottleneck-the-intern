@@ -1,0 +1,25 @@
+saniye ⇒ seconds
+Aç ⇒ Open
+ile konuşma ⇒ =: conversation
+için sayım ⇒ =: the count you did
+İncelememe göre nedeni: {1}. ⇒ The cause, from what I found: {1}.
+Motor ⇒ Motor
+Bir jantın katkısı ⇒ Contribution of one wheel
+Escape ⇒ Escape
+Kâr ⇒ Profit
+kâr {1} ⇒ profit {1}
+Bir jant fabrikasında stajyersin ⇒ You are an intern in a wheel factory
+Hat yavaşlıyor, jantlar geri dönüyor, para kayboluyor. Her hafta bir birimde çalışır ve tek bir sorunun sebebini bulursun. Bunu dört adımda yaparsın. ⇒ The line slows down, wheels come back, money is lost. Each week you work in one unit and find the cause of one problem. You do it in four steps.
+Yöneticin sorunu mail ile anlatır. Maili masada oku, o hafta neyi çözeceğini seç. ⇒ Your manager describes the problem in a mail. Read it at your desk and choose what you are solving that week.
+Sahaya in: hattı izle, süre tut, çalışanlarla konuş, kayıtlara bak. Öğrendiklerin deftere kendiliğinden yazılır. Her iş süre harcar, gün 18.00\'de biter. ⇒ Go to the floor: watch the line, time the machines, talk to people, check the records. What you learn goes into your notebook by itself. Everything takes time, and the day ends at 18:00.
+Sebebi, onu gösteren bulguları ve neyin değişeceğini seç. Mail senin yerine yazılır. Yöneticin kanıtına bakar, onaylar ya da geri gönderir. ⇒ Choose the cause, the findings that show it and what should change. The mail is written for you. Your manager looks at your evidence, then approves it or sends it back.
+Önerin ertesi gün hatta uygulanır, simülasyon sonucu hesaplar. Stajı atlayıp doğrudan fabrikayı da yönetebilirsin: arızayı düzelt, makine ve eleman ekle, kasayı büyüt. ⇒ Your proposal runs on the line the next day and the simulation works out the result. You can also skip the internship and manage the factory yourself: fix breakdowns, add machines and people, grow the cash.
+Nasıl oynanır ⇒ How to play
+Atla ⇒ Skip
+Dört adım, kısa anlatım ⇒ Four steps, a short guide
+Dil ⇒ Language
+Dil: Türkçe ⇒ Language: English
+Switch to English. Her dilin kaydı ayrı saklanır ⇒ Türkçeye geç. Each language keeps its own save
+Yarım kalan bir İngilizce stajın var. Dili değiştirince kaldığın yerden açılır. ⇒ You have an unfinished internship in Turkish. Switch the language and it opens where you left off.
+English ⇒ English
+Türkçe ⇒ Türkçe

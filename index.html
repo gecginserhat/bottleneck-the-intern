@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Bottleneck: The Intern</title>
+<meta name="claude:search" content="A serious internship game played in the browser, in English or Turkish. The player is an engineer starting an internship in a wheel factory: they watch the stations of a 3D factory, time the machines, talk to operators and chiefs, filter record tables, collect evidence in a notebook and send a proposal to their manager by mail. The result comes from a production simulation. In factory management mode the player fixes problems, adds and removes machines and people, and follows cost, profit and cash. Tarayıcıda oynanan Türkçe ve İngilizce jant fabrikası staj oyunu. Factory simulation, industrial engineering, detective and business game.">
+<meta name="description" content="A 3D internship game in a wheel factory. Watch the line, talk to the crew, find the bottleneck and prove it to your manager.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://gecginserhat.github.io/bottleneck-the-intern/"><meta property="og:title" content="Bottleneck: The Intern"><meta property="og:description" content="A 3D internship game in a wheel factory. Watch the line, talk to the crew, find the bottleneck and prove it to your manager."><meta property="og:image" content="https://gecginserhat.github.io/bottleneck-the-intern/docs/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css">
+</head><body>
+<canvas id="tuval" aria-label="3D wheel factory"></canvas>
+<div id="etiket"></div>
+<div id="ust" hidden></div>
+<button id="seyirBtn" aria-label="Watch full screen"></button><button id="seyirDon">Go back</button>
+<main id="govde"></main>
+<nav id="nav" aria-label="Main places" hidden></nav>
+<div id="haber" role="status" aria-live="polite"></div>
+<div id="ek"></div>
+<div id="yuk"><b>Bottleneck</b><span id="yaz">Setting up the factory</span><i id="cub"></i></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<script type="module">
+// Dil: varsayılan İngilizce, Türkçe seçilirse kök klasördeki asıl dosyalar açılır. en/ klasörü onların İngilizce kopyasıdır.
+let dil = ''; try { dil = localStorage.getItem('darbogaz.dil'); } catch { /* kayıt kapalı */ } const tr = (dil || location.hash.slice(1)) === 'tr', $ = i => document.getElementById(i);
+if (tr) { document.documentElement.lang = 'tr'; document.title = 'Darboğaz: Stajyer'; $('yuk').firstChild.textContent = 'Darboğaz'; $('yaz').textContent = 'Fabrika kuruluyor'; $('seyirDon').textContent = 'Geri dön'; for (const [i, a] of [['tuval', 'Üç boyutlu jant fabrikası'], ['seyirBtn', 'Tam ekran izle'], ['nav', 'Ana yerler']]) $(i).setAttribute('aria-label', a); }
+const son = m => { $('yaz').textContent = m; $('cub').hidden = true; };
+addEventListener('error', e => e.message && $('yuk') && son((tr ? 'Oyun açılamadı: ' : 'The game could not be opened: ') + e.message));
+import(tr ? './ana.js' : './en/ana.js').catch(e => son((tr ? 'Oyun açılamadı. Bağlantını kontrol edip sayfayı yenile. (' : 'The game could not be opened. Check your connection and reload the page. (') + e.message + ')'));
+</script>
+</body></html>

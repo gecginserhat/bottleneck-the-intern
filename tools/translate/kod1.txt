@@ -1,0 +1,333 @@
+Pütür ⇒ Rough spots
+Akma ⇒ Runs
+Gözenek ⇒ Porosity
+Çizik ⇒ Scratch
+Göbek deliği ⇒ Center bore
+Tezgâh ⇒ Machining
+Sevkiyat ⇒ Shipping
+DÖKÜM PRESİ ⇒ CASTING PRESS
+BOYA KABİNİ ⇒ PAINT BOOTH
+modeli açılamadı ⇒ model could not be opened
+Motor arka yatağı ⇒ motor rear housing
+Motor ön yatağı ⇒ motor front housing
+İğ arka yatağı ⇒ spindle rear housing
+İğ ön yatağı ⇒ spindle front housing
+Kusur ⇒ Defect
+Sonuç ⇒ Result
+Değişim ⇒ Change
+Operatör ⇒ Operator
+Atma ⇒ Trip
+Attı ⇒ Tripped
+Geciken ⇒ Late
+Zamanında ⇒ On time
+Çıkış ⇒ Out
+Mal kabul ⇒ Receiving
+Jant ⇒ Wheels
+Tek sefer ⇒ One-time
+Her gün ⇒ Per day
+Pazartesi ⇒ Monday
+Pzt ⇒ Mon
+E-irsaliye ⇒ E-delivery note
+Normal ⇒ Normal
+Acil ⇒ Emergency
+IR- ⇒ DN-
+jant ⇒ wheels
+yok ⇒ none
+TL ⇒ TL
+bin TL ⇒ =k TL
+çıkarıldı ⇒ removed
+{1} bakımı ⇒ {1} maintenance
+{1} yıprandı ⇒ {1} is worn
+Makine durumu yüzde {1}. Yüzde 40'ın altında arıza başlar. ⇒ Machine condition is {1} percent. Below 40 percent, breakdowns start.
+Bakım yap ⇒ Do maintenance
+Satılmayan jant birikiyor ⇒ Unsold wheels are piling up
+Depoda {1} jant var. Hat günde {2} çıkarıyor, müşteriler {3} alıyor. ⇒ There are {1} wheels in stock. The line makes {2} a day, customers buy {3}.
+Müşteri bul ⇒ Find a customer
+Dün {1} jant eksik teslim edildi ⇒ Yesterday's delivery was {1} wheels short
+Eksik her jant için 300 TL ceza ödeniyor. Hattı hızlandır ya da satış sözünü azalt. ⇒ Every missing wheel costs a 300 TL penalty. Speed up the line or promise fewer wheels.
+Müşterilere bak ⇒ See customers
+Hattı günde {1} janttan {2} janta çıkardın. ⇒ You raised the line from {1} wheels a day to {2}.
+Hat günde {1} jantla başladı, {2} jantla bitti. Çıkışı tek bir istasyon belirler, önce orası açılmalıydı. ⇒ The line started at {1} wheels a day and ended at {2}. A single station sets the output, and that one had to be opened up first.
+{1}: ilk gün {2} jant fazla çıkardı. ⇒ {1}: {2} extra wheels on the first day.
+{1} için {2} ödedin, ilk gün çıktı artmadı. Darboğaz o gün başka yerdeydi. ⇒ You paid {2} for this: {1}. Output didn't rise on the first day. The bottleneck was somewhere else that day.
+{1} dönem boyunca kaldı: {2} ödendi, çıktıya katkısı yoktu. ⇒ This stayed for the whole period: {1}. You paid {2} and it added nothing to output.
+İşe yaramayan gideri çıkardın: {1}, günde {2}. ⇒ You removed an expense that wasn't helping: {1}, {2} a day.
+Eksik teslim için toplam {1} ceza ödedin. ⇒ You paid {1} in penalties for missing deliveries.
+{1} gün depoda 100'den fazla satılmamış jant bekledi. Müşteri eklemek gecikti. ⇒ For {1} days more than 100 unsold wheels sat in stock. Customers were added too late.
+Tezgâh iğinin sesi geldi, rulman değişmedi. Arıza 85 bin TL ve yarım güne mal oldu. ⇒ The CNC spindle was making noise and the bearing wasn't replaced. The breakdown cost 85k TL and half a day.
+Düzeltilmeden kalan sorun: {1}. ⇒ Problems left unfixed: {1}.
+Öğle molası ⇒ Lunch break
+Dünkü sonuç: {adet} jant ⇒ Yesterday's result: {adet} wheels
+Dün hat {adet} jantla kapandı. ⇒ Yesterday the line closed at {adet} wheels.
+Stajyer endüstri mühendisi ⇒ Industrial engineering intern
+Stajyer makine mühendisi ⇒ Mechanical engineering intern
+Stajyer elektrik-elektronik mühendisi ⇒ Electrical and electronics engineering intern
+Stajyer mühendis ⇒ Engineering intern
+Görevi al ⇒ Get the job
+Araştır ⇒ Investigate
+Öneri yaz ⇒ Propose
+Sonucu gör ⇒ See the result
+Ynt: ⇒ Re:
+{1} yazdı: {2}. ⇒ {1} wrote: {2}
+{1} {2} gibi cevap yazacak. ⇒ {1} will reply around {2}.
+Sonuç elinde. Kapanış raporunu yazıp birimi bitirebilirsin. ⇒ You have your result. You can write the closing report and finish the unit.
+Önerin onaylandı, yarın sabah uygulanacak. ⇒ Your proposal was approved. It starts tomorrow morning.
+Önerin bugün uygulanıyor. Sonuç günü kapatınca belli olur. ⇒ Your proposal is being tried today. End the day to see the result.
+Son önerin sonucu değiştirmedi. Bulgularını yeniden oku. ⇒ Your last proposal didn't change the result. Read your findings again.
+Bu hafta neyi çözdüğünü seç. ⇒ Choose what you are solving this week.
+Yarım kalan önerin var, tamamla. ⇒ You have an unfinished proposal. Complete it.
+Sahaya in, {1} istasyonunu kendi gözünle izle. ⇒ Go to the floor and watch the {1} station with your own eyes.
+Bulgularından {1} için yeni soru doğdu{2}. ⇒ Your findings gave you a new question for {1}{2}.
+, {1} gibi yerinde olur ⇒ , who is back around {1}
+, bugün yerinde yok ⇒ , who is out today
+Epey bulgun var. Sebebi bulduysan önerini yaz. ⇒ You have plenty of findings. If you know the cause, write your proposal.
+Açmadığın kayıt: {1}{2}. ⇒ Records you haven't opened: {1}{2}.
+ve {1} tane daha ⇒ and {1} more
+Okunmamış bir mailin var. ⇒ You have an unread mail.
+{1} okunmamış mailin var. ⇒ You have {1} unread mails.
+İzleme bir saatten kısa, gün geneli farklı çıkabilir. ⇒ You watched for less than an hour, so the whole day may differ.
+{1} ölçümü ⇒ {1} measurement
+açık ⇒ open
+güveniyor ⇒ trusting
+mesafeli ⇒ distant
+temkinli ⇒ cautious
+incelemesi ⇒ reviewed
+{1}{2}, {3} dağılımı: {4}. ⇒ {1}{2}, by {3}: {4}.
+Günde {1} jant için bir janta {2} saniye düşüyor. ⇒ For {1} wheels a day, each wheel gets {2} seconds.
+Bir jant {1} saniye sürerse günde en çok {2} jant çıkar. ⇒ If one wheel takes {1} seconds, at most {2} wheels come out per day.
+Günde {1} yerine {2} {3}: {4} {5} {6}, günde {7} TL{8}.{9} ⇒ {2} {3} a day instead of {1}: {4} {6}, worth {7} TL a day{8}.{9}
+eksik ⇒ fewer
+fazla ⇒ more
+(günlük maliyet düşülmüş) ⇒ (after the daily cost)
+Harcama {1} iş gününde geri döner. ⇒ The spending pays back in {1} working days.
+Hesap: ⇒ Math:
+jant başına düşen süre ⇒ time per wheel
+günlük kapasite ⇒ daily capacity
+kazanç ve geri dönüş ⇒ gain and payback
+{1} merhaba, ⇒ Hello {1},
+Merhaba, ⇒ Hello,
+Dayandığım bulgular:\n ⇒ =My findings:\n
+Önerim: {1}. ⇒ My proposal: {1}.
+Maliyeti {1}{2} bin TL. ⇒ It costs {2}k TL{1}.
+günde ⇒ =␣a day
+İyi çalışmalar,\n{1}\n{2} ⇒ Best regards,\n{1}\n{2}
+Yeni sipariş noktası {1} palet. ⇒ New reorder point: {1} pallets.
+Önerdiğim sıra: ⇒ The sequence I propose:
+{1}{2} bin ⇒ {2}k{1}
+Mail: ⇒ Mail:
+Danışman mühendise soru ⇒ Question to the mentor engineer
+Vaka çözülmedi ⇒ Case not solved
+Çok iyi ⇒ Very good
+İyi ⇒ Good
+Yeterli ⇒ Sufficient
+Nedeni doğru yere koydun: ⇒ You found the right cause:
+Neden olarak "{1}" dedin. Asıl neden: {2}. ⇒ You gave the cause as "{1}". The real cause: {2}.
+Bir neden söylemedin. Asıl neden: ⇒ You didn't name a cause. The real cause:
+Aynı sonucu {1} ayrı kaynaktan doğruladın. ⇒ You confirmed the same result from {1} different sources.
+Bulguların tek kaynağa dayanıyor. Saha, kayıt, ölçüm ve insan birbirini doğrulamalı. ⇒ Your findings rest on a single source. The floor, records, measurements and people should confirm each other.
+{1} yanlış nedeni kanıtla eledin. ⇒ You ruled out {1} wrong causes with evidence.
+Diğer nedenleri kanıtla elemedin. Neyin sebep olmadığını gösterebilmek, sebebi bulmak kadar önemli. ⇒ You didn't rule out the other causes with evidence. Showing what isn't the cause matters as much as finding the cause.
+{1} bulguyu gösterdiğinden fazlasına bağladın. Örnek: "{2}" tek başına "{3}" nedenini {4}. ⇒ You read more into {1} of your findings than they show. For example, "{2}" on its own {4} the cause "{3}".
+desteklemiyor ⇒ doesn't support
+elemiyor ⇒ doesn't rule out
+Önerin ilk gün tuttu ama kalıcı olmadı. Gelecek haftanın ortalaması {1} {2}, hedef {3}. ⇒ Your proposal worked on the first day but didn't last. Next week averages {1} {2}, the target is {3}.
+{1} ölçüm ya da sayımın sahadakiyle tutmuyor: {2}. ⇒ Measurements or counts that don't match the floor ({1}): {2}.
+Onay aldın, öncesinde {1} mailin geri döndü. ⇒ You got approval after {1} returned mails.
+Öneri mailin ilk seferde onay aldı. ⇒ Your proposal was approved the first time.
+Son mailin son günün mesai bitimine kaldı, yöneticin okuyamadan gün kapandı. ⇒ Your last mail went out at the end of the last day, and the day closed before your manager could read it.
+{1} öneri mailin geri döndü, hiçbiri onaylanmadı. ⇒ None of your proposals was approved, {1} came back.
+Yöneticine onaylanacak bir öneri göndermedin. ⇒ You didn't send your manager a proposal to approve.
+"{1}" uygulandı ama sonucu değiştirmedi. ⇒ "{1}" was tried but didn't change the result.
+{1} gün ara rapor gönderdin. ⇒ You sent an end-of-day note on {1} days.
+{1} iş arkadaşının mailini cevapsız bıraktın. Kısa bir "yetişemem" bile yeterdi. ⇒ You left {1} coworker mails unanswered. Even a short "I can't make it" would have been enough.
+Gün sonu notlarını atladın. Yöneticin ne yaptığını senden duymak ister. ⇒ You skipped the end-of-day notes. Your manager wants to hear from you what you did.
+Danışmandan {1} kez yardım aldın, her biri teşhis puanından 6 düşürdü. ⇒ You asked the mentor for help {1} times, and each time cost 6 points of your diagnosis score.
+okunamadı ⇒ could not be read
+Bu tarayıcı kayda izin vermiyor. Sayfayı kapatırsan ilerleme silinir. ⇒ This browser doesn't allow saving. If you close the page, your progress is lost.
+Açık ⇒ Clear
+Bulutlu ⇒ Cloudy
+Yağmurlu ⇒ Rainy
+Günün özeti ⇒ Summary of the day
+{1}, {2}. gün ⇒ {1}, day {2}
+Adım {1}, {2}. İşlerim ⇒ Step {1}, {2}. My tasks
+Adım {1}/4 ⇒ Step {1}/4
+Ses {1} ⇒ Sound {1}
+kapalı ⇒ off
+Menü ⇒ Menu
+Saha ⇒ Floor
+Masa ⇒ Desk
+Defter ⇒ Notebook
+{1} okunmamış ⇒ {1} unread
+Bugün için çalışma vaktin bitti. Günü kapatabilirsin. ⇒ Your working time for today is over. You can end the day.
+Geri dön ⇒ Go back
+{1} dk ⇒ {1} min
+dk ⇒ min
+sn ⇒ s
+Henüz bir iş yapmadın. ⇒ You haven't done anything yet.
+Haftanın adımları ⇒ Steps of the week
+İşlerim ⇒ My tasks
+Bugün {1} dk kaldı ⇒ {1} min left today
+Açık işin yok. ⇒ You have no open tasks.
+Takıldım, danışmana sor ⇒ I'm stuck, ask the mentor
+Her ipucu teşhis puanından 6 düşürür ⇒ Each hint costs 6 points of your diagnosis score
+Bugün yaptıkların ({1}) ⇒ What you did today ({1})
+Takvimde: {1}. ⇒ In the calendar: {1}.
+Günü kapat ⇒ End the day
+Devam et ⇒ Continue
+Cevap beklendi ⇒ Waited for a reply
+Danışman mühendis ⇒ Mentor engineer
+Tamam ⇒ OK
+Kapanış raporu ⇒ Closing report
+Seçince {1} haftan biter ve yöneticin değerlendirmeni yazar. ⇒ Once you choose, your {1} week ends and your manager writes your review.
+Henüz bitirme ⇒ Don't finish yet
+Haftayı bitir ⇒ Finish the week
+Akşam oldu ⇒ It's evening
+Bu son gün. Kapatınca yöneticin değerlendirmeni yazacak. ⇒ This is the last day. When you end it, your manager writes your review.
+Yöneticine bugün yazdın. Günü kapatabilirsin. ⇒ You wrote to your manager today. You can end the day.
+Yöneticin gün sonunda kısa bir not bekliyor. İstersen yazmadan da kapatabilirsin. ⇒ Your manager expects a short note at the end of the day. You can also end the day without writing.
+Kısa not gönder, 15 dk ⇒ Send a short note, 15 min
+Haftayı kapat ⇒ End the week
+Ertesi güne geç ⇒ Go to the next day
+Günlük rapor, ⇒ Daily report,
+Bu sabah önerin uygulanıyor: {1}. Sonucu akşam belli olur. ⇒ Your proposal starts this morning: {1}. You see the result in the evening.
+Önerinin sonucu ⇒ Result of your proposal
+Önce, günde ⇒ Before, per day
+Sonra, günde ⇒ After, per day
+Dün ⇒ Yesterday
+Hedef ⇒ Target
+en çok ⇒ at most
+İşi burada kapatabilir ya da haftanın kalanında daha iyisini arayabilirsin. ⇒ You can finish here, or look for something better in the rest of the week.
+Bulgularına dön: hangisi bu nedeni gerçekten gösteriyordu? ⇒ Go back to your findings: which one really showed this cause?
+Devam edeceğim ⇒ I'll go on
+Sahaya in ⇒ Go to the floor
+Defteri aç ⇒ Open the notebook
+Güne {1} ile başladın, saat {2}. ⇒ You started the day with this: {1}. It is {2}.
+Gelen kutusu ⇒ Inbox
+Değerlendirmen yazılıyor ⇒ Your review is being written
+Simülasyon gelecek haftayı koşturuyor. ⇒ The simulation is running next week.
+Birim açılamadı. Bağlantını kontrol et. ⇒ The unit could not be opened. Check your connection.
+Sunum açılamadı. Bağlantını kontrol et. ⇒ The presentation could not be opened. Check your connection.
+Fabrika açılamadı. Bağlantını kontrol et. ⇒ The factory could not be opened. Check your connection.
+Hoş geldin, ⇒ Welcome,
+birimi ⇒ unit
+Her hafta bu dört adımdan geçer. Nerede olduğun ve açık işlerin ekranın üstündeki "Adım" düğmesinde yazar. Yaptığın her iş süre harcar, gün 18.00'de biter. ⇒ Every week goes through these four steps. The "Step" button at the top shows where you are and your open tasks. Everything you do takes time, and the day ends at 18:00.
+Oyundaki sayılar kurgudur. Hat 20 kat hızlı gösterilir. ⇒ The numbers in the game are fictional. The line is shown at 20 times its real speed.
+Gelen kutusunu aç ⇒ Open the inbox
+Staj planı ⇒ Internship plan
+{1} mühendisliği. Birimler sırayla ilerler. İstersen başka bir birime geçebilirsin, kaldığın yer saklanır. ⇒ {1} engineering. Units go in order. You can switch to another unit, your place is kept.
+Sunum puanı {1} ⇒ Presentation score {1}
+{1} birimin kanıtıyla sunabilirsin ⇒ You can present with evidence from {1} units
+En az bir birim bitince açılır ⇒ Opens after you finish at least one unit
+{1}, genel puan {2} ⇒ {1}, overall score {2}
+{1}. gündesin ⇒ You are on day {1}
+Henüz başlamadın ⇒ Not started yet
+Buradasın ⇒ You are here
+Bak ⇒ View
+Başla ⇒ Start
+Fabrika yönetimi ⇒ Factory management
+Dönem bitti ⇒ The period is over
+İşe alındın. ⇒ You got the job.
+Sorunları düzelt, makine ve eleman ekle çıkar, parayı yönet ⇒ Fix problems, add or remove machines and people, manage the money
+Staj defterini aç ⇒ Open the internship logbook
+Kapat ⇒ Close
+Birimler ve puanların ⇒ Units and your scores
+Mühendislik dalı: {1} ⇒ Engineering field: {1}
+Başka bir dalda da staj yapabilirsin, bu staj saklanır ⇒ You can do an internship in another field too, this one is kept
+Işık ⇒ Light
+Saate göre değişir ⇒ Changes with the time of day
+Gece ⇒ Night
+Gündüz ⇒ Day
+Hava ⇒ Weather
+Güne göre değişir ⇒ Changes from day to day
+Görüntü ⇒ Graphics
+Telefonuna göre ayarlanır ⇒ Adjusts to your phone
+Hep yüksek, pil daha çabuk biter ⇒ Always high, uses more battery
+Hafif, pil ve ısınma için ⇒ Light, for battery and heat
+Hattı oynat ⇒ Play the line
+Görüntüyü durdur ⇒ Pause the view
+Oyun saatini etkilemez ⇒ Doesn't affect the game clock
+Baştan başla ⇒ Start over
+Yalnız {1} stajı ve yönettiğin fabrika silinir ⇒ Only the {1} internship and the factory you manage are deleted
+Oyundaki sayılar kurgudur, gerçek bir fabrikadan alınmadı. Hat 20 kat hızlı gösterilir. ⇒ The numbers in the game are fictional and not taken from a real factory. The line is shown at 20 times its real speed.
+Baştan başlansın mı? ⇒ Start over?
+{1} stajının bütün birimlerindeki defterin, maillerin ve puanların, varsa yönettiğin fabrika silinecek. Yalnız bu haftayı yenilemek istersen hafta sonu değerlendirmesinden yapabilirsin. ⇒ {1} internship: your notebook, mails and scores in all units will be deleted, and the factory you manage, if any. To replay only this week, use the review at the end of the week.
+Vazgeç ⇒ Cancel
+Sil ve başla ⇒ Delete and start
+Mühendislik dalı ⇒ Engineering field
+Araçlar ve vakalar dala göre değişir. ⇒ The tools and cases depend on the field.
+{1} birim bitti ⇒ {1} units finished
+İlk birimdesin ⇒ You are in the first unit
+{1} yeni mail ⇒ {1} new mails
+geldi. ⇒ arrived.
+Deftere yazıldı. ⇒ Added to the notebook.
+Yeni mail: ⇒ New mail:
+Darboğaz: Stajyer ⇒ Bottleneck: The Intern
+Adın soyadın ⇒ Your full name
+Mühendisliğin ⇒ Your engineering field
+, hazırlanıyor ⇒ , in preparation
+Staja başla ⇒ Start the internship
+Doğrudan fabrikayı yönet ⇒ Go straight to managing the factory
+Jant fabrikasında {1} birimde birer hafta çalışacak, sonunda genel müdüre sunum yapacaksın. İlk birimin: {2}.{3} ⇒ You will work in {1} units of a wheel factory, one week each, and present to the general manager at the end. Your first unit: {2}.{3}
+bir ⇒ one
+iki ⇒ two
+üç ⇒ three
+dört ⇒ four
+beş ⇒ five
+Bu dalda yarım kalan stajın var, kaldığın yerden açılır. ⇒ You have an unfinished internship in this field, it opens where you left off.
+Çalışıyor ⇒ Running
+Jant bekliyor ⇒ Waiting for a wheel
+Çıkışı dolu ⇒ Output side full
+Arızalı ⇒ Broken down
+Bakımda ⇒ In maintenance
+Kısa duruş ⇒ Micro-stop
+Bidon değişiyor ⇒ Changing the drum
+Renk değişiyor ⇒ Changing color
+Külçe yok ⇒ No ingots
+Uç değişiyor ⇒ Changing the insert
+Genel ⇒ Overview
+Soracak yeni bir şeyin var. ⇒ You have something new to ask.
+{1} yerinde değil ⇒ {1} is not here
+{1} gibi {2} olur. Beklersen o saate kadar başka iş yapamazsın. ⇒ Back around {1}, {2}. If you wait, you can't do anything else until then.
+{1} olsun, bekle ⇒ Wait until {1}
+Başka işe geç ⇒ Do something else
+beklendi ⇒ : waited
+İstasyonlar ⇒ Stations
+Dün {1}, hedef {2}: ⇒ Yesterday {1}, target {2}:
+günde {1} TL kayıp ⇒ {1} TL lost
+Sıradaki iş ⇒ Next task
+Durup izle{1} ⇒ Stop and watch{1}
+, say ⇒ , count
+Daha önce baktın, yenisi eskisinin yerine geçer ⇒ You looked before, the new one replaces the old one
+Gördüğünü deftere yazarsın ⇒ You write what you see in the notebook
+Çetele tut ⇒ Keep a tally
+Kronometre tut ⇒ Use the stopwatch
+En az 3 tur, 5 tur daha güvenilir ⇒ At least 3 cycles, 5 are more reliable
+Bu haftaki konunla ilgili burada ölçülecek bir şey yok. ⇒ There is nothing to measure here for this week's topic.
+{1}{2} bin TL ⇒ {2}k TL{1}
+{1}: ne değişsin? ⇒ {1}: what should change?
+Birini seç. Sebebini ve bulgularını ekleyip yöneticine gönderirsin. Onaylarsa ertesi gün uygulanır. ⇒ Pick one. You add the cause and your findings and send it to your manager. If approved, it starts the next day.
+Bütün hattı etkiler ⇒ Affects the whole line
+Düzeltme öner ⇒ Propose a fix
+Seçenekler ve maliyetleri ⇒ Options and their costs
+Ekranda sayıp yaz. Görüntüyü parmağınla çevirebilirsin. ⇒ Count on the screen and enter it. You can turn the view with your finger.
+Azalt ⇒ Less
+Artır ⇒ More
+Devam ⇒ Next
+{1}: neyi ölçüyorsun? ⇒ {1}: what are you measuring?
+Görüntü {1}x ⇒ View {1}x
+Turlar ⇒ Cycles
+{1}. turu sil ⇒ Delete cycle {1}
+En az 3 tur gerekiyor ({1}/3) ⇒ At least 3 cycles needed ({1}/3)
+{1} turla bitir ⇒ Finish with {1} cycles
+Sıradaki: {1}. jant, {2} ⇒ Next: wheel {1}, {2}
+Kapıdan geçecek jantı bekle ⇒ Wait for a wheel to pass the gate
+Son işareti geri al ⇒ Undo the last mark
+Kapı lambası kırmızı yanıp jant etiketlenirse rettir. ⇒ If the gate lamp turns red and the wheel gets a tag, it's a reject.
+Çetele ⇒ Tally
+İşaretlerin burada sıralanır. Harf jantın rengidir. ⇒ Your marks line up here. The letter is the color of the wheel.
+yeni bidon ⇒ new drum
+{1}, sana karşı {2} ⇒ {1}, {2} with you
+Şimdilik soracak başka bir şeyin yok. Yeni bir şey öğrenince tekrar gel. ⇒ You have nothing else to ask for now. Come back when you learn something new.
+İşine dönmesi gerekiyor. Devamı için sonra tekrar uğrayabilirsin. ⇒ They need to get back to work. You can come by again later.
+Teşekkür et ve ayrıl ({1} soru hakkın var) ⇒ Say thanks and leave ({1} questions left)
+Ayrıl ⇒ Leave

@@ -1,0 +1,1328 @@
+{
+ "id": "kalite",
+ "birim": "Kalite",
+ "surum": 1,
+ "tohum": 5212,
+ "firma": "Yeldere Jant",
+ "hedef": 6,
+ "netDakika": 480,
+ "katki": 620,
+ "olcut": {
+  "alan": "ret",
+  "ad": "ret",
+  "yon": -1,
+  "enUcuk": 1,
+  "pay": 2.5,
+  "konu": "Dünkü sonuç: {adet} ret",
+  "gunSonu": "Dün {adet} jant boyadan reddedildi."
+ },
+ "gunler": [
+  "30 Mart Pazartesi",
+  "31 Mart Salı",
+  "1 Nisan Çarşamba",
+  "2 Nisan Perşembe",
+  "3 Nisan Cuma"
+ ],
+ "ilkDakika": 30,
+ "karsilama": "Bayram izni bitti. Bu hafta kalitedesin, yöneticin Deniz Yalın. Boyadan dönen jantlar iki aydır azalmıyor.",
+ "sureler": {
+  "gozlem": 30,
+  "olcum": 60,
+  "konusma": 20,
+  "kayit": 30,
+  "hesap": 10,
+  "mail": 15,
+  "danisman": 10
+ },
+ "takvim": [
+  {
+   "gun": 1,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Kalite ekibiyle tanışma"
+  },
+  {
+   "gun": 1,
+   "dk": 420,
+   "sure": 45,
+   "ad": "Boyahane güvenlik eğitimi"
+  },
+  {
+   "gun": 2,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah kalite toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah kalite toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 390,
+   "sure": 60,
+   "ad": "Müşteri denetimi hazırlığı"
+  },
+  {
+   "gun": 4,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah kalite toplantısı"
+  },
+  {
+   "gun": 5,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah kalite toplantısı"
+  }
+ ],
+ "ayar": {
+  "robot": [
+   1,
+   1.3,
+   1,
+   1
+  ],
+  "boya": {
+   "bidon": 48,
+   "ilk": 7,
+   "ilkRet": 0.75,
+   "ret": 0.02
+  }
+ },
+ "gecmis": [
+  {
+   "gun": "23 Mar Pzt"
+  },
+  {
+   "gun": "24 Mar Sal"
+  },
+  {
+   "gun": "25 Mar Çar"
+  },
+  {
+   "gun": "26 Mar Per"
+  },
+  {
+   "gun": "27 Mar Cum"
+  }
+ ],
+ "sorun": [
+  {
+   "id": "ret",
+   "metin": "Boyadan günde 6 yerine 19 civarı jant ret dönüyor."
+  },
+  {
+   "id": "adet",
+   "metin": "Hat günde yeterli jant çıkaramıyor."
+  },
+  {
+   "id": "kapi",
+   "metin": "Kontrol kapısı sağlam jantları da reddediyor."
+  }
+ ],
+ "dogruSorun": "ret",
+ "nedenler": [
+  {
+   "id": "boyaci",
+   "ad": "Boyacı tabancayı yanlış ayarlıyor"
+  },
+  {
+   "id": "renk",
+   "ad": "Siyah boyanın kalitesi düşük"
+  },
+  {
+   "id": "dokum",
+   "ad": "Dökümden gelen yüzey gözenekli"
+  },
+  {
+   "id": "bidon",
+   "ad": "Yeni vernik bidonu kullanıma hazır olmadan takılıyor"
+  },
+  {
+   "id": "kabin",
+   "ad": "Kabinin havası nemli, boya tutmuyor"
+  }
+ ],
+ "kok": "bidon",
+ "gozlem": [
+  {
+   "soru": "Dökümden çıkan jantların yüzeyi nasıl?",
+   "say": null,
+   "ad": "Döküm yüzeyi",
+   "secenek": [
+    {
+     "id": "temiz",
+     "metin": "Düzgün, gözle görülür gözenek yok",
+     "dogru": [
+      "her",
+      1
+     ],
+     "not": "Dökümden çıkan jantların yüzeyi düzgün, gözenek görmedim.",
+     "destek": [],
+     "curutur": [
+      "dokum"
+     ]
+    },
+    {
+     "id": "gozenek",
+     "metin": "Çoğunda delik ve gözenek var",
+     "dogru": [
+      "yok",
+      1
+     ],
+     "not": "Dökümden çıkan jantların çoğunda gözenek var.",
+     "destek": [
+      "dokum"
+     ]
+    },
+    {
+     "id": "catlak",
+     "metin": "Kenarları çatlak",
+     "dogru": [
+      "yok",
+      1
+     ],
+     "not": "Dökümden çıkan jantların kenarı çatlak.",
+     "destek": [
+      "dokum"
+     ]
+    }
+   ]
+  },
+  null,
+  {
+   "soru": "Vernik bidonu değişince ne oluyor?",
+   "say": null,
+   "ad": "Bidon değişimi",
+   "hazirla": "bidon",
+   "kamera": 13,
+   "secenek": [
+    {
+     "id": "bekler",
+     "metin": "Yeni bidon karıştırılıyor, önce deneme jantı boyanıyor",
+     "dogru": [
+      "yok",
+      1
+     ],
+     "not": "Yeni bidon karıştırılıp deneme jantıyla başlıyor.",
+     "destek": [
+      "boyaci"
+     ],
+     "curutur": [
+      "bidon"
+     ]
+    },
+    {
+     "id": "hemen",
+     "metin": "Yeni bidon takılır takılmaz sıradaki jant boyanıyor",
+     "dogru": [
+      "her",
+      1
+     ],
+     "not": "Yeni bidon bir buçuk dakikada takılıyor, karıştırma ve deneme olmadan sıradaki jant boyanıyor.",
+     "destek": [
+      "bidon"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "durur",
+     "metin": "Kabin uzun süre boş bekliyor",
+     "dogru": [
+      "yok",
+      1
+     ],
+     "not": "Bidon değişiminde kabin uzun süre boş kalıyor.",
+     "destek": [
+      "kabin"
+     ]
+    }
+   ]
+  },
+  null
+ ],
+ "olcum": {
+  "cetele": {
+   "ad": "Kontrol çetelesi",
+   "istasyon": [
+    2
+   ],
+   "enAz": 12,
+   "tam": 15,
+   "acik": "Kontrol kapısından geçen her jantı işaretle.",
+   "soru": "Retler nerede toplandı?",
+   "secenek": [
+    {
+     "id": "dagin",
+     "metin": "Baştan sona dağınık",
+     "not": "Çetele: {n} jantın {ret} tanesi ret, dağınık görünüyor.",
+     "destek": [
+      "boyaci",
+      "kabin"
+     ]
+    },
+    {
+     "id": "siyah",
+     "metin": "Yalnız siyah jantlarda",
+     "not": "Çetele: {n} jantın {ret} tanesi ret, siyahta toplanmış.",
+     "destek": [
+      "renk"
+     ]
+    },
+    {
+     "id": "bidon",
+     "metin": "Bidon değiştikten sonraki ilk jantlarda",
+     "dogru": true,
+     "not": "Çetele: {n} jantın {ret} tanesi ret. Bu retlerin {ilk} tanesi bidon değişiminden sonraki ilk {ilkS} jantın içinde.",
+     "destek": [
+      "bidon"
+     ],
+     "curutur": [
+      "boyaci",
+      "renk"
+     ]
+    },
+    {
+     "id": "once",
+     "metin": "Bidon bitmeye yakınken",
+     "not": "Çetele: {n} jantın {ret} tanesi ret, bidonun sonuna denk geliyor.",
+     "destek": [
+      "renk"
+     ]
+    }
+   ]
+  }
+ },
+ "tablolar": [
+  {
+   "id": "ret",
+   "ad": "Ret listesi",
+   "alt": "Kontrol kapısı, ret edilen her jant",
+   "tur": "ret",
+   "ekip": [
+    "C. Aydın",
+    "F. Koç"
+   ],
+   "deger": "Adet",
+   "birim": "ret",
+   "aciklama": "Kapı ret nedenini kameradan okur. Boyacı sütunu vardiya çizelgesinden gelir: sabah C. Aydın, öğleden sonra F. Koç.",
+   "kanit": [
+    {
+     "id": "kay.ret.saat",
+     "grup": "Saat",
+     "suz": {},
+     "saatler": 4,
+     "metin": "Retlerin yüzde {saatPay} kadarı günün dört saatinde toplanıyor: {saatler}.",
+     "destek": [
+      "bidon"
+     ],
+     "curutur": [
+      "kabin"
+     ]
+    },
+    {
+     "id": "kay.ret.boyaci",
+     "grup": "Boyacı",
+     "suz": {},
+     "metin": "Ret iki boyacıda da var: {sira1} {deger1}, {sira2} {deger2}.",
+     "destek": [],
+     "curutur": [
+      "boyaci"
+     ]
+    },
+    {
+     "id": "kay.ret.renk",
+     "grup": "Renk",
+     "suz": {},
+     "metin": "En çok ret {sira1} jantta: {deger1} tane.",
+     "destek": [
+      "renk"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "kay.ret.kusur",
+     "grup": "Kusur",
+     "suz": {},
+     "metin": "En sık kusur {sira1}: {toplam} retin {deger1} tanesi. Gözenek yalnız {Gözenek}.",
+     "destek": [],
+     "curutur": [
+      "dokum"
+     ]
+    },
+    {
+     "id": "kay.ret.gun",
+     "grup": "Gün",
+     "suz": {},
+     "metin": "Boyadan günde ortalama {gunOrt} jant ret dönüyor.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "kontrol",
+   "ad": "Kontrol kapısı özeti",
+   "alt": "Sağlam ve ret, renge göre",
+   "tur": "kontrol",
+   "ekip": [
+    "C. Aydın",
+    "F. Koç"
+   ],
+   "deger": "Adet",
+   "birim": "jant",
+   "aciklama": "Hatta siyah jant diğer renklerin toplamı kadar üretiliyor.",
+   "kanit": [
+    {
+     "id": "kay.kontrol.siyah",
+     "grup": "Sonuç",
+     "suz": {
+      "Renk": "Siyah"
+     },
+     "oran": "Ret",
+     "metin": "Siyah jantlarda ret oranı yüzde {oran}, bütün jantlarda yüzde {oranGenel}.",
+     "destek": [],
+     "curutur": [
+      "renk"
+     ]
+    },
+    {
+     "id": "kay.kontrol.tum",
+     "grup": "Sonuç",
+     "suz": {},
+     "oran": "Ret",
+     "metin": "Kapıdan geçen {toplam} jantın {Ret} tanesi ret, oran yüzde {oran}.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "bidon",
+   "ad": "Vernik bidonu değişim defteri",
+   "alt": "Boyahane, elle tutuluyor",
+   "tur": "bidon",
+   "deger": "Adet",
+   "birim": "bidon değişimi",
+   "suzmez": [
+    "Değişim"
+   ],
+   "aciklama": "Her sabah yeni bidonla başlanır. Bir bidon yaklaşık 48 jant yetiyor.",
+   "kanit": [
+    {
+     "id": "kay.bidon.saat",
+     "grup": "Saat",
+     "suz": {},
+     "saatler": 4,
+     "metin": "Vernik bidonu en çok şu saatlerde değişiyor: {saatler}.",
+     "destek": [
+      "bidon"
+     ],
+     "curutur": []
+    },
+    {
+     "id": "kay.bidon.gun",
+     "grup": "Gün",
+     "suz": {},
+     "metin": "Günde ortalama {gunOrt} vernik bidonu açılıyor.",
+     "destek": [],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "foy",
+   "ad": "Vernik teknik föyü",
+   "alt": "Üretici belgesi",
+   "tur": "belge",
+   "kolon": [
+    "Özellik",
+    "Değer"
+   ],
+   "satir": [
+    [
+     "Uygulama sıcaklığı",
+     "20-25 °C"
+    ],
+    [
+     "Karıştırma",
+     "Kullanımdan önce 15 dk"
+    ],
+    [
+     "Akış süresi",
+     "18-22 sn"
+    ],
+    [
+     "Depolama",
+     "5-35 °C"
+    ],
+    [
+     "Raf ömrü",
+     "12 ay"
+    ]
+   ],
+   "aciklama": "Föydeki akış süresi, verniğin ne kadar akıcı olduğunu gösterir. Süre uzadıkça boya koyudur.",
+   "kanit": [
+    {
+     "id": "kay.foy",
+     "metin": "Teknik föy: vernik 20-25 derecede ve 15 dakika karıştırıldıktan sonra kullanılmalı.",
+     "destek": [
+      "bidon"
+     ],
+     "curutur": []
+    }
+   ]
+  },
+  {
+   "id": "fiyat",
+   "ad": "Teklif ve maliyet listesi",
+   "alt": "Satın alma, Mart 2026",
+   "tur": "maliyet",
+   "kolon": [
+    "İş",
+    "Bin TL",
+    "Ödeme"
+   ],
+   "aciklama": "Bir ret jantın sökülüp yeniden boyanması 620 TL alınır.",
+   "kanit": []
+  }
+ ],
+ "hesapTur": [
+  "oran",
+  "kazanc"
+ ],
+ "hesapEtiket": {
+  "simdi": "Şu an günde ret",
+  "sonra": "Beklediğin günlük ret",
+  "katki": "Bir retin maliyeti, TL"
+ },
+ "hesaplar": [
+  {
+   "id": "oran",
+   "ad": "Ret oranı nedir?",
+   "alan": [
+    [
+     "ret",
+     "Ret edilen jant"
+    ],
+    [
+     "toplam",
+     "Toplam jant"
+    ]
+   ],
+   "adim": [
+    [
+     "oran",
+     "ret / toplam * 100"
+    ]
+   ],
+   "metin": "{toplam} jantın {ret} tanesi ret, oran yüzde {oran}."
+  }
+ ],
+ "oneriler": [
+  {
+   "id": "boyaci_egitim",
+   "istasyon": 2,
+   "neden": [
+    "boyaci"
+   ],
+   "ad": "Boyacıları tabanca ayarı eğitimine gönder",
+   "maliyet": 35,
+   "odeme": "tek",
+   "etki": {
+    "boya": {
+     "ret": 0.015
+    }
+   },
+   "denenir": false,
+   "ilgili": "boyaci",
+   "onay": "Eğitim firmasından eğitmen yarın sabah geliyor, uygulamayı kabinde yaptıracak. Cemal Usta'ya ben anlatacağım, kolay bir konuşma olmayacak.",
+   "sonuc": {
+    "yok": "Eğitim yapıldı, gün {adet} retle kapandı. Öncesi {once}. Eğitmen de tabanca ayarında bir yanlış bulmadı. Cemal Usta haklı olarak kırgın. Verilere yeniden bakmamız gerekiyor."
+   }
+  },
+  {
+   "id": "siyah_tedarik",
+   "istasyon": 2,
+   "neden": [
+    "renk"
+   ],
+   "ad": "Siyah boyayı başka tedarikçiden al",
+   "maliyet": 55,
+   "odeme": "tek",
+   "etki": {
+    "boya": {
+     "ret": 0.02
+    }
+   },
+   "denenir": true,
+   "ilgili": "depo",
+   "onay": "Satın almadan numune partiyi istettim, yarın sabahtan itibaren siyahlar yeni boyayla boyanacak.",
+   "sonuc": {
+    "yok": "Yeni siyah boyayla {adet} ret çıktı, öncesi {once}. Bronzda ve gümüşte de aynı oranda ret var. Adede değil orana baksaydık bunu baştan görürdük."
+   }
+  },
+  {
+   "id": "kumlama",
+   "istasyon": 0,
+   "neden": [
+    "dokum"
+   ],
+   "ad": "Boyadan önce bütün jantları kumla",
+   "maliyet": 8,
+   "odeme": "gun",
+   "etki": {
+    "boya": {
+     "ret": 0.015
+    }
+   },
+   "denenir": true,
+   "ilgili": "usta",
+   "onay": "Halil Usta ile konuştum, kumlama kabinini yarın sabah hatta alıyoruz.",
+   "sonuc": {
+    "yok": "Bütün jantları kumladık, yine {adet} ret. Öncesi {once}. Gözenek zaten listenin en sonundaydı."
+   }
+  },
+  {
+   "id": "bidon_isit",
+   "istasyon": 2,
+   "neden": [
+    "bidon"
+   ],
+   "ad": "Kabin yanına ısıtmalı bidon dolabı ve karıştırıcı koy, yedek bidonu önceden hazırla",
+   "maliyet": 40,
+   "odeme": "tek",
+   "etki": {
+    "boya": {
+     "ilkRet": 0.05
+    }
+   },
+   "denenir": true,
+   "ilgili": "boyaci",
+   "onay": "Eski dolap bakım atölyesinde duruyormuş, tamir edilip karıştırıcıyla birlikte yarın sabah kabinin yanına kuruluyor. İlk bidonu gece içine alacaklar.",
+   "sonuc": {
+    "tuttu": "Gün {adet} retle kapandı, öncesi {once}. Bidon değişimlerinden sonra kapının başında bekledim, jantlar temiz geçti. Eline sağlık.",
+    "az": "Gün {adet} retle kapandı, öncesi {once}. Belirgin düşüş var, hedefe az kaldı."
+   }
+  },
+  {
+   "id": "deneme_jant",
+   "istasyon": 2,
+   "neden": [
+    "bidon"
+   ],
+   "ad": "Her bidon değişiminde ilk 3 kat boyayı hurda jantta dene",
+   "maliyet": 3,
+   "odeme": "gun",
+   "etki": {
+    "boya": {
+     "ilk": 4
+    }
+   },
+   "denenir": true,
+   "ilgili": "boyaci",
+   "onay": "Yer doğru görünüyor. Hurda jantları kabinin girişine aldırdım, yarından itibaren her yeni bidonda önce onlar boyanacak.",
+   "sonuc": {
+    "az": "Hurda jantla başlayınca {adet} ret çıktı, öncesi {once}. Düştü ama vernik üçüncü jantta hâlâ koyu. Bidonun neden böyle geldiğine de bak.",
+    "yok": "Hurda jantla başladık, {adet} ret çıktı. Öncesi {once}. Yetmedi."
+   }
+  },
+  {
+   "id": "iklim",
+   "istasyon": 2,
+   "neden": [
+    "kabin"
+   ],
+   "ad": "Boya kabinine iklimlendirme kur",
+   "maliyet": 310,
+   "odeme": "tek",
+   "etki": {
+    "boya": {
+     "ret": 0.018
+    }
+   },
+   "denenir": false,
+   "ilgili": "bakim",
+   "onay": "Büyük harcama, genel müdürden sözlü onay aldım. Kiralık ünite yarın sabah bağlanıyor.",
+   "sonuc": {
+    "yok": "Ünite akşama kadar çalıştı, {adet} ret çıktı. Öncesi {once}. Nem zaten sınırın içindeydi, kaydı duruyordu. Bu faturayı açıklamam gerekecek."
+   }
+  },
+  {
+   "id": "kontrolcu",
+   "istasyon": -1,
+   "neden": [
+    "boyaci",
+    "renk",
+    "dokum",
+    "bidon",
+    "kabin"
+   ],
+   "ad": "Kontrol kapısına ikinci bir kontrolcü koy",
+   "maliyet": 2.5,
+   "odeme": "gun",
+   "etki": {
+    "boya": {
+     "bidon": 48
+    }
+   },
+   "denenir": true,
+   "ilgili": "ik",
+   "onay": "Yarın laboratuvardan bir arkadaş kapıda duracak. Ama şunu not et: kontrol etmek hatayı bulur, hatayı önlemez.",
+   "sonuc": {
+    "yok": "İkinci kontrolcüyle {adet} ret yakaladık, öncesi {once}. Aynı hatayı iki kişi gördü, hata yerinde duruyor."
+   }
+  }
+ ],
+ "kararlar": [
+  {
+   "id": "onay",
+   "ad": "Kalıcı uygulama onayı",
+   "cumle": "Uygun görürseniz yarın sabah uygulanması için onayınızı rica ederim."
+  },
+  {
+   "id": "deneme",
+   "ad": "Bir vardiyalık deneme izni",
+   "cumle": "Yarın bir vardiya denemek için izninizi rica ederim. Sonucu akşam sayıyla paylaşırım."
+  },
+  {
+   "id": "bilgi",
+   "ad": "Yalnız bilgi veriyorum",
+   "cumle": "Bilginize sunarım."
+  }
+ ],
+ "yonetici": "kalite",
+ "kurallar": {
+  "bilgi": "Notunu okudum, teşekkürler. İçinde bulgu göremedim. Bir gözlem ya da bir sayı eklersen birlikte değerlendiririz.",
+  "bilgiKanitli": "Bulgunu dosyaya ekledim. Sayının hangi günleri kapsadığını hep yaz, ileride karşılaştırırken lazım oluyor.",
+  "kanitYok": "Bunu neye dayanarak söylüyorsun? Hangi gün, kaç jant, hangi kusur? Dayanağı olmayan bir düzeltici faaliyeti açamam.",
+  "nedenYok": "Önerin var ama kök neden boş. Formda ilk satır odur. Retin nedenini yaz, sonra faaliyeti konuşalım.",
+  "nedenUymuyor": "Kök neden olarak \"{neden}\" yazmışsın, faaliyet ise \"{oneri}\". Bu faaliyet o nedeni ortadan kaldırmaz. İkisini eşleştir.",
+  "kanitUymuyor": "Eklediğin bulguları okudum. Hiçbiri \"{neden}\" sonucuna götürmüyor. Arada bir adım eksik.",
+  "kanitCelisiyor": "Eklediğin bulgulardan biri seninle çelişiyor: \"{kanit}\". Bu dururken o nedeni yazamam.",
+  "guvenilmez": "\"{kanit}\" yazmışsın. Kapının kamera kaydıyla karşılaştırdım, tutmuyor. Yeniden say, bu kez acele etme.",
+  "tekKanit": "Bir bulgu ipucudur, kanıt değildir. İkinci bir yerden doğrula. İstersen önce bir vardiyalık deneme aç.",
+  "tekKaynak": "Bulguların hepsi aynı kaynaktan. Kayıtta gördüğünü sahada, sahada gördüğünü kayıtta doğrula, sonra karar verelim.",
+  "rakamYok": "Ne kadar kazanacağız, kaça mal olacak? Günlük ret kaçtan kaça düşecek, bunu yazmadan onaya sunamam.",
+  "rakamYanlisTur": "Oran hesabın doğru olabilir ama onay formunda günlük kazanç isteniyor. Ret kaçtan kaça iner, kaç lira eder?",
+  "rakamBaz": "Bugünkü reti günde {yazilan} almışsın. Kapı kaydının ortalaması {gercek}. Hangisi doğru, kontrol eder misin?",
+  "rakamUcuk": "Günde {yazilan} ret hedeflemişsin. Sıfır hataya yakın bir sayı için elimizde dayanak yok. Kaç rette kalacağını nasıl buldun?",
+  "rakamEksi": "Beklediğin ret bugünkünden düşük değil. Bu durumda faaliyetin gerekçesi kalmıyor.",
+  "maliyetYok": "Maliyet satırı boş. Satın almanın listesinde bütün işlerin fiyatı var.",
+  "maliyetYanlis": "Maliyete {yazilan} yazmışsın. Satın almanın listesindeki tutar ya da ödeme biçimi farklı. Düzeltip yeniden gönder.",
+  "denenmez": "Bunu bir vardiya deneyip geri alamayız. Kalıcı onay istiyorsan kanıtını ve kazancını tamamla.",
+  "tekrar": "Bu faaliyet zaten açık, uygulanıyor. Yeni bir önerin varsa onu yaz.",
+  "denemeOnay": "Bir vardiyalık denemeyi açtım. {onay} Akşam ret listesine birlikte bakarız.",
+  "denemeKalici": "Deneme retleri düşürdü, faaliyeti kalıcıya çevirdim.",
+  "denemeGeri": "Denemeyi kapattım, eski duruma dönüyoruz.",
+  "bilgisiz": "Küçük bir not: bu iş {kisi} tarafını doğrudan ilgilendiriyor. Bilgi alanına eklemeyi unutma, değişikliği sahada öğrenmesi doğru olmaz.",
+  "onayKapanis": "Sonucu yarın akşam ret listesinden okuruz."
+ },
+ "yanlisKisi": {
+  "boyaci": "Ben tabancamı bilirim, onay işini bilmem. Sen bunu Deniz Hanım'a yaz. Maile de akşam bakabildim, kusura bakma.",
+  "depo": "Merhaba, ben malzemeyi veririm, boyahanede ne değişeceğine kalite karar verir. Deniz Hanım'a yazman gerekiyor.",
+  "mudur": "Bu hafta kalitedesin, yöneticin Deniz Hanım. Ona yaz, bana gelecekse ondan gelsin.",
+  "usta": "Evlat boya benim işim değil. Deniz Hanım'a yolla.",
+  "bakim": "Merhaba, kabinin bakımı bende ama ret konusu kalitede. Deniz Hanım'a ilet, beni bilgiye eklersin.",
+  "ik": "Merhaba, bu konu için doğru kişi Deniz Hanım. Bana staj evrakını yollaman yeterli.",
+  "planlama": "Selam, retler beni de yakıyor ama karar bende değil. Deniz Hanım'a yazar mısın?"
+ },
+ "kisiler": [
+  {
+   "id": "kalite",
+   "ad": "Deniz Yalın",
+   "unvan": "Kalite mühendisi",
+   "hitap": "Deniz Hanım",
+   "guven": 45,
+   "yer": 3,
+   "nokta": "Kontrol kapısının yanında",
+   "musait": [
+    [
+     30,
+     180
+    ],
+    [
+     300,
+     540
+    ]
+   ],
+   "mesgul": "Deniz Hanım laboratuvarda. 12.00'ye kadar ya da 14.00'ten sonra kontrol kapısında olur.",
+   "selam": [
+    "Merhaba, on dakikam var.",
+    "Merhaba, gel bakalım.",
+    "Hoş geldin. Yeni ne buldun, anlat."
+   ],
+   "sorular": [
+    {
+     "id": "tanim",
+     "soru": "Ret sayısını nasıl ölçüyorsunuz, hedef ne?",
+     "cevap": "Kontrol kapısı her jantı tarıyor, kusuru kendisi yazıyor. Günde 6 reti kabul ediyoruz, şu an 19 civarındayız. Bir reti sökmek, kumlamak, yeniden boyamak 620 lira.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.kalite.tanim",
+      "metin": "Deniz Hanım: Hedef günde en çok 6 ret, şu an 19 civarı. Bir ret 620 TL.",
+      "destek": [],
+      "curutur": []
+     }
+    },
+    {
+     "id": "onceki",
+     "soru": "Retler hep bu kadar yüksek miydi?",
+     "cevap": "Hayır. Ocak sonuna kadar günde beş altıydı. Şubatın ilk haftasında yükseldi ve orada kaldı. O hafta boyahanede kimse değişmedi, bunu biliyorum. Başka ne değişti, bulamadım.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.kalite.onceki",
+      "metin": "Deniz Hanım: Ret ocak sonuna kadar 5-6 idi, şubat başında yükseldi. Boyahanede kimse değişmedi.",
+      "destek": [],
+      "curutur": [
+       "boyaci"
+      ]
+     }
+    },
+    {
+     "id": "kabin",
+     "soru": "Kabinin nemi ve sıcaklığı izleniyor mu?",
+     "cevap": "Her saat başı ölçülüyor. Nem yüzde 45 ile 55 arasında, sınırımız 60. Retin yoğun olduğu saatlerde de farklı değil.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.kalite.kabin",
+      "metin": "Deniz Hanım: Kabin nemi bütün gün yüzde 45-55, sınır 60. Ret yoğunken de aynı.",
+      "destek": [],
+      "curutur": [
+       "kabin"
+      ]
+     }
+    },
+    {
+     "id": "mail",
+     "soru": "Size bir öneri getirirsem içinde ne olmalı?",
+     "cevap": "Kök neden, en az iki farklı kaynaktan bulgu, ret kaçtan kaça inecek ve maliyeti. Hangi tarihlerin verisine baktığını da bil, sorarım.",
+     "guven": 5
+    },
+    {
+     "id": "suclu",
+     "soru": "Halil Usta boyacıyı suçluyor. Siz de öyle mi düşünüyorsunuz?",
+     "cevap": "Ben kişiye değil dağılıma bakarım. İki boyacımız var, sabah ve öğleden sonra. Listeyi boyacıya göre ayırırsan sorunun cevabını kendin görürsün.",
+     "guven": 4
+    },
+    {
+     "id": "basit",
+     "soru": "Boyacıyı değiştirseniz olmaz mı?",
+     "cevap": "Kanıtsız birinin işiyle oynamam. Bunu bir daha dayanaksız söyleme lütfen.",
+     "guven": -10
+    }
+   ]
+  },
+  {
+   "id": "boyaci",
+   "ad": "Cemal Aydın",
+   "unvan": "Boyacı",
+   "hitap": "Cemal Usta",
+   "guven": 24,
+   "yer": 3,
+   "nokta": "Boya bidonlarının başında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Sen de mi ret için geldin? Söyle.",
+    "Buyur mühendis.",
+    "Gel, gel. Sen dinliyorsun en azından."
+   ],
+   "sorular": [
+    {
+     "id": "tanis",
+     "soru": "Kolay gelsin Cemal Usta. Suçlu aramıyorum, işi sizden öğrenmek istiyorum. Bir jantı nasıl boyarsınız?",
+     "cevap": "On sekiz yıldır boyarım. Önce havasını, sonra tabancanın mesafesini ayarlarım, elim ezberlemiş. Kaç haftadır herkes bana bakıyor, ilk sen nasıl yaptığımı sordun.",
+     "guven": 16
+    },
+    {
+     "id": "neden",
+     "soru": "Ret çıktığında siz sahada ne görüyorsunuz?",
+     "cevap": "Tabanca aynı, ayar aynı. Bakıyorsun bir saat tertemiz gidiyor, sonra birden üst üste pütür geliyor. Beş altı jant sonra kendi kendine düzeliyor. Ben hiçbir şeye dokunmuyorum.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.boyaci.neden",
+      "metin": "Cemal Usta: Pütür birden başlıyor, beş altı jant sonra ayara dokunmadan düzeliyor.",
+      "destek": [
+       "bidon"
+      ],
+      "curutur": [
+       "boyaci"
+      ]
+     }
+    },
+    {
+     "id": "bidon",
+     "soru": "Pütür başladığı anda ne değişmiş oluyor?",
+     "kosul": {
+      "soruldu": [
+       "boyaci.neden"
+      ],
+      "guven": 34
+     },
+     "cevap": "Değişen... Bidon yeni takılmış oluyor çoğu zaman. Yeni bidon koyu akar, elini koysan buz gibi. Birkaç jantta açılır, sonra güzel gider.",
+     "guven": 8,
+     "kanit": {
+      "id": "kon.boyaci.bidon",
+      "metin": "Cemal Usta: Pütür başladığında bidon yeni takılmış oluyor. Yeni bidon soğuk ve koyu akıyor.",
+      "destek": [
+       "bidon"
+      ],
+      "curutur": [
+       "renk"
+      ]
+     }
+    },
+    {
+     "id": "dolap",
+     "soru": "Yeni bidonu takmadan önce ısıtıp karıştırıyor musunuz?",
+     "kosul": {
+      "kanit": [
+       "kay.foy",
+       "goz.2",
+       "kon.boyaci.bidon"
+      ],
+      "guven": 34
+     },
+     "cevap": "Eskiden kabinin yanında ısıtmalı dolap vardı, yedek bidon orada beklerdi. Ocak sonunda bozuldu, kaldırdılar. O gün bugündür depodan gelen bidon doğrudan takılıyor, hat beklemesin diye.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.boyaci.dolap",
+      "metin": "Cemal Usta: Isıtmalı bidon dolabı ocak sonunda bozulup kaldırıldı. Bidon artık doğrudan takılıyor.",
+      "destek": [
+       "bidon"
+      ],
+      "curutur": [
+       "boyaci"
+      ],
+      "ayrinti": true
+     }
+    },
+    {
+     "id": "suc",
+     "soru": "Retlerin sizin elinizden çıktığını söylüyorlar, ne diyorsunuz?",
+     "cevap": "Kim diyorsa gelsin tabancayı o tutsun. Başka soracağın yoksa işim var.",
+     "guven": -16
+    }
+   ]
+  },
+  {
+   "id": "depo",
+   "ad": "Sevim Kaya",
+   "unvan": "Depo sorumlusu",
+   "hitap": "Sevim Hanım",
+   "guven": 40,
+   "yer": 4,
+   "nokta": "Sevkiyatın yanında",
+   "musait": [
+    [
+     60,
+     180
+    ],
+    [
+     240,
+     480
+    ]
+   ],
+   "mesgul": "Sevim Hanım mal kabulde. 10.00-12.00 ve 13.00-17.00 arasında sevkiyatın yanında olur.",
+   "selam": [
+    "Merhaba, malzeme mi lazım?",
+    "Merhaba, buyurun.",
+    "Gel, bir çay söyleyeyim. Ne lazım?"
+   ],
+   "sorular": [
+    {
+     "id": "nerede",
+     "soru": "Vernik bidonları depoda nerede duruyor?",
+     "cevap": "İçeride yer kalmadı, yılbaşından beri arka sundurmada. Üstü kapalı, yağmur almaz. Sabahları orası altı yedi derece oluyor ama föyde beşin altına inmesin yazıyor, ona dikkat ediyorum.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.depo.soguk",
+      "metin": "Sevim Hanım: Vernik bidonları arka sundurmada duruyor, sabahları 6-7 derece.",
+      "destek": [
+       "bidon"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "parti",
+     "soru": "Son aylarda siyah boyanın tedarikçisi ya da partisi değişti mi?",
+     "cevap": "Değişmedi. Aynı firma, aynı ürün kodu. Aralıkta gelen partiyi hâlâ kullanıyoruz, ocakta da oydu.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.depo.parti",
+      "metin": "Sevim Hanım: Siyah boyanın firması ve partisi aralıktan beri aynı.",
+      "destek": [],
+      "curutur": [
+       "renk"
+      ]
+     }
+    },
+    {
+     "id": "isteme",
+     "soru": "Boyahane yeni bidonu ne zaman istiyor?",
+     "cevap": "Eskisi bittiği dakika. Telefon çalar, forklift götürür, takarlar. Bir gün önceden söyleseler içeri alırım, benim için zor değil.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.depo.isteme",
+      "metin": "Sevim Hanım: Boyahane bidonu eskisi bitince istiyor, bekletilmeden takılıyor.",
+      "destek": [
+       "bidon"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "suc",
+     "soru": "Depo malzemeye düzgün baksa bu kadar ret olmazdı, değil mi?",
+     "cevap": "Ben föye göre saklıyorum, kaydım da var. Böyle konuşacaksak Deniz Hanım'la beraber gelin.",
+     "guven": -14
+    }
+   ]
+  }
+ ],
+ "digerKisiler": [
+  {
+   "id": "mudur",
+   "ad": "Nihat Karaca",
+   "unvan": "Üretim müdürü",
+   "hitap": "Nihat Bey"
+  },
+  {
+   "id": "usta",
+   "ad": "Halil Demirtaş",
+   "unvan": "Vardiya ustası",
+   "hitap": "Halil Usta"
+  },
+  {
+   "id": "bakim",
+   "ad": "Gülay Ersöz",
+   "unvan": "Bakım şefi",
+   "hitap": "Gülay Hanım"
+  },
+  {
+   "id": "ik",
+   "ad": "Pelin Sarı",
+   "unvan": "İnsan kaynakları",
+   "hitap": "Pelin Hanım"
+  },
+  {
+   "id": "planlama",
+   "ad": "Okan Tezel",
+   "unvan": "Planlama uzmanı",
+   "hitap": "Okan Bey"
+  },
+  {
+   "id": "danisman",
+   "ad": "Feride Uluğ",
+   "unvan": "Danışman mühendis",
+   "hitap": "Feride Hanım",
+   "yazilmaz": true
+  },
+  {
+   "id": "sistem",
+   "ad": "Bilgi işlem",
+   "unvan": "Otomatik ileti",
+   "hitap": "",
+   "yazilmaz": true
+  }
+ ],
+ "postalar": [
+  {
+   "id": "gorev",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "kalite",
+   "konu": "Bu haftaki konun: boyadan dönen jantlar",
+   "metin": "Merhaba {ad},\n\nKaliteye hoş geldin. Günde en çok 6 ret kabul ediyoruz, şubattan beri 19 civarındayız. Herkesin bir tahmini var, kimsenin elinde veri yok.\n\nCuma akşamına kadar senden beklediğim:\n1. Retlerin kök nedeni.\n2. En az iki ayrı kaynaktan bulgu.\n3. Öneri, maliyeti ve ret kaçtan kaça inecek.\n\nRet listesi, kontrol kapısı özeti ve boyahanenin defteri sana açıldı. Onayladığım faaliyet ertesi sabah başlar.\n\nDeniz Yalın\nKalite mühendisi"
+  },
+  {
+   "id": "ustaMail",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "usta",
+   "konu": "boya",
+   "metin": "Selam evlat,\n\nDeniz Hanım seni boyaya vermiş. Boşuna yorulma, Cemal'in eli bozuldu. Eskiden böyle değildi. Söylüyorum kimse dinlemiyor.\n\nHalil"
+  },
+  {
+   "id": "mudurIyi",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "mudur",
+   "konu": "Geçen birim",
+   "kosul": {
+    "birim": [
+     "uretim",
+     true
+    ]
+   },
+   "metin": "{ad},\n\nTezgâh robotu bıraktığın gibi çalışıyor, hat o günden beri 130'un üstünde. Şimdi çıkan jantı da sağlam çıkarmamız lazım. Kolay gelsin.\n\nNihat"
+  },
+  {
+   "id": "mudurKotu",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "mudur",
+   "konu": "Geçen birim",
+   "kosul": {
+    "birim": [
+     "uretim",
+     false
+    ]
+   },
+   "metin": "{ad},\n\nSen gittikten sonra tezgâhın robotunu ölçtük, kışın yavaşlatılmış, açtık. Hat 130'u geçti. Orada takıldığın yer buydu, aklında olsun. Kalitede kolay gelsin.\n\nNihat"
+  },
+  {
+   "id": "okan1",
+   "gun": 1,
+   "dk": 240,
+   "kimden": "planlama",
+   "konu": "Siyah jantlar",
+   "metin": "Merhaba,\n\nMüşterinin siyah siparişinden geçen hafta en çok ret siyahta çıktı, teslim kayıyor. Boya tedarikçisine bir baksanız iyi olur.\n\nOkan Tezel"
+  },
+  {
+   "id": "yemek",
+   "gun": 1,
+   "dk": 180,
+   "kimden": "sistem",
+   "konu": "Yemekhane haftalık menü",
+   "metin": "Pazartesi: tarhana, tas kebabı, pilav\nSalı: mercimek, ıspanak, makarna\nÇarşamba: ezogelin, tavuk, bulgur\nPerşembe: düğün çorbası, nohut, pilav\nCuma: domates çorbası, balık, salata\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "gulay1",
+   "gun": 2,
+   "dk": 90,
+   "kimden": "bakim",
+   "konu": "Kaldırılan ekipman listesi, imza",
+   "metin": "Merhaba {ad},\n\nOcak ayında sahadan kaldırılan ekipmanların listesini kaliteye bildirmem gerekiyor. Deniz Hanım seni gösterdi. Ekte üç kalem var: sevkiyat el terazisi, boyahane bidon dolabı, tezgâh önü paspas. Okuduğunu yazman yeterli.\n\nGülay Ersöz",
+   "yanit": [
+    {
+     "ad": "Okudum. Bidon dolabı neden kaldırıldı, yerine bir şey kondu mu?",
+     "sure": 10,
+     "puan": 2,
+     "kanit": {
+      "id": "istek.dolap",
+      "kaynak": "insan",
+      "metin": "Gülay Hanım: Boyahanenin ısıtmalı bidon dolabı 29 Ocak'ta rezistansı yandığı için kaldırıldı, yerine bir şey konmadı.",
+      "destek": [
+       "bidon"
+      ],
+      "curutur": []
+     },
+     "cevap": "Rezistansı yandı, 29 Ocak'ta söktük. Yenisi için talep gelmedi, atölyede duruyor. Bildiğim kadarıyla yerine bir şey konmadı."
+    },
+    {
+     "ad": "Okudum, teşekkür ederim.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Teşekkürler, listeyi kapattım."
+    }
+   ]
+  },
+  {
+   "id": "kalite2",
+   "gun": 2,
+   "dk": 30,
+   "kimden": "kalite",
+   "konu": "Dün",
+   "metin": "Merhaba {ad},\n\nDün {dun} ret çıktı. Akşam bana kısa bir not yazar mısın? Hangi veriye baktın, hangi ihtimali eledin. Bulgu eklersen dosyaya koyarım.\n\nDeniz"
+  },
+  {
+   "id": "sifre",
+   "gun": 2,
+   "dk": 240,
+   "kimden": "sistem",
+   "konu": "Yazıcı bakımı",
+   "metin": "Kalite ofisindeki yazıcı 14.00-15.00 arasında bakımda olacaktır.\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "denetim",
+   "gun": 3,
+   "dk": 60,
+   "kimden": "mudur",
+   "konu": "Denetimde ne diyelim",
+   "metin": "{ad},\n\nMüşteri denetçisi retlerin nedenini soracak. Boyacı kaynaklı deyip geçelim mi, senin elinde ne var?\n\nNihat",
+   "yanit": [
+    {
+     "ad": "Elimdeki kayıtta ret iki boyacıda da benzer. Kök nedeni araştırıyoruz, bu hafta sonuçlanacak denebilir.",
+     "sure": 5,
+     "puan": 2,
+     "cevap": "Doğrusu bu. Öyle söylüyorum."
+    },
+    {
+     "ad": "Evet, boyacı kaynaklı diyebilirsiniz.",
+     "sure": 5,
+     "puan": -3,
+     "cevap": "Söyledim, denetçi kayıt istedi, gösteremedik. Bir daha emin olmadan yazma."
+    }
+   ]
+  },
+  {
+   "id": "kalite3",
+   "gun": 3,
+   "dk": 30,
+   "kimden": "kalite",
+   "konu": "Takvim hatırlatması",
+   "kosul": {
+    "oneriYok": true
+   },
+   "metin": "Merhaba {ad},\n\nHenüz bir faaliyet önerisi görmedim. Onaydan sonra uygulama ertesi sabah başlıyor, sonucu akşam görüyoruz. Perşembeye kalırsa düzeltme şansımız olmaz.\n\nDeniz"
+  },
+  {
+   "id": "ik1",
+   "gun": 4,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Staj yoklama çizelgesi",
+   "metin": "Merhaba {ad},\n\nMart ayı yoklama çizelgeni okulun istiyor. İmzalayıp bırakabilir misin?\n\nPelin",
+   "yanit": [
+    {
+     "ad": "İmzalayıp öğlen bırakıyorum.",
+     "sure": 5,
+     "puan": 1,
+     "cevap": "Aldım, teşekkürler."
+    },
+    {
+     "ad": "Yarın sabah getiririm.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Olur, unutma lütfen."
+    }
+   ]
+  },
+  {
+   "id": "ik2",
+   "gun": 5,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Birim değerlendirmen bugün",
+   "metin": "Merhaba {ad},\n\nKalitedeki haftan bugün bitiyor. Akşam Deniz Hanım değerlendirmeni yazacak. Defterini tamamlamayı unutma.\n\nPelin"
+  }
+ ],
+ "ipuclari": [
+  {
+   "kosulYok": [
+    "kay.ret.saat",
+    "cet.2",
+    "kon.boyaci.neden"
+   ],
+   "metin": "Toplam sayıya bakıp kalma, listeyi ayır. Aynı retleri bir boyacıya göre, bir renge göre, bir saate göre topla. Hangisinde dağılım düz, hangisinde tepe yapıyor?"
+  },
+  {
+   "kosulYok": [
+    "kay.bidon.saat",
+    "goz.2",
+    "cet.2",
+    "kon.boyaci.bidon"
+   ],
+   "metin": "Retler belli saatlerde toplanıyorsa o saatlerde boyahanede bir şey oluyor demektir. Boyahanenin kendi tuttuğu deftere bak, sonra kapıda durup çetele tut."
+  },
+  {
+   "kosulYok": [
+    "kon.boyaci.dolap",
+    "kon.depo.soguk",
+    "kay.foy",
+    "istek.dolap"
+   ],
+   "metin": "Neyin değiştiğini bulduysan neden sorun yarattığını sor. Malzeme nerede bekliyor, üreticisi nasıl kullanılmasını istiyor, şubattan önce nasıl yapılıyordu?"
+  },
+  {
+   "kosulYok": [],
+   "metin": "Elinde yeterince şey var. İki ayrı kaynaktan bulgu ve beklediğin kazançla Deniz Hanım'a yaz."
+  }
+ ],
+ "yorumlar": [
+  {
+   "yoksa": [
+    "kay.ret.boyaci"
+   ],
+   "metin": "Ret listesini boyacıya göre ayırmadın. Suçlananın suçlu olmadığını gösteren en kısa yol oydu."
+  },
+  {
+   "yoksa": [
+    "kay.kontrol.siyah",
+    "kon.depo.parti",
+    "cet.2"
+   ],
+   "metin": "Siyahta ret adedi yüksek diye şüphe kaldı. Siyahın üretimi de fazla, orana bakınca fark kalmıyordu."
+  },
+  {
+   "yoksa": [
+    "cet.2",
+    "goz.2"
+   ],
+   "metin": "Bidon değişimini sahada izlemedin. Üst üste gelen retler orada gözle görülüyordu."
+  },
+  {
+   "yoksa": [
+    "kon.boyaci.dolap",
+    "istek.dolap"
+   ],
+   "metin": "Şubatta neyin değiştiğini, yani ısıtmalı dolabın kaldırıldığını bulmadın."
+  }
+ ],
+ "guvenYorumu": {
+  "kisi": "boyaci",
+  "esik": 45,
+  "metin": "Cemal Usta haftalardır suçlanıyordu, sana açıldı. İnsanları dinlemeden bu sorun çözülmezdi."
+ },
+ "sonYazi": {
+  "iyi": "Bu dosyayı kapatıyorum. Kök nedeni buldun, iki ayrı yerden doğruladın, sonucu kapıda gördük.",
+  "eh": "Sonuca ulaştın, dosyan eksik kaldı. Neleri tamamlaman gerektiğini aşağıya yazdım.",
+  "sayi": "Ret düştü ama kök nedeni sağlam gösteremedin. Aynı sorun geri gelirse elimizde dayanak olmayacak.",
+  "kotu": "Retler bu hafta hedefe inmedi. Neyi kaçırdığını aşağıya tek tek yazdım.",
+  "baslik": "Retlerin yeni hali",
+  "birim": "ret"
+ },
+ "yontem": {
+  "ad": "Tabakalama, çetele ve Pareto analizi",
+  "anlat": "Toplam sayı nedeni saklar. Aynı veriyi kişiye, renge, saate göre ayırınca dağılım bir yerde tepe yapar. Tepenin olduğu yerde sahaya inilir ve \"o sırada ne değişti\" diye sorulur.",
+  "formul": [
+   {
+    "ad": "Ret oranı",
+    "f": "ret edilen ÷ toplam jant × 100",
+    "o": "{baz} ÷ {adet} × 100 = yüzde {oran}"
+   },
+   {
+    "ad": "Pareto payı",
+    "f": "bir grubun reti ÷ toplam ret × 100",
+    "o": "bidonun ilk 7 jantı üretimin yüzde {ilkJant} kadarı, retlerin yüzde {ilkPay} kadarı"
+   },
+   {
+    "ad": "Kural",
+    "f": "adetleri değil oranları karşılaştır",
+    "o": "siyahta ret adedi yüksek, oranı diğer renklerle aynı"
+   }
+  ]
+ },
+ "kapanis": {
+  "soru": "Ret bir daha yükselmesin diye ne öneriyorsun?",
+  "secenek": [
+   {
+    "ad": "Cemal Usta bidonlara daha çok dikkat etsin.",
+    "puan": 0,
+    "yorum": "Kapanışta çözümü bir kişinin dikkatine bıraktın. Fatih'in vardiyasında kimse bilmeyecek."
+   },
+   {
+    "ad": "Ret sayısı ay sonunda raporlansın.",
+    "puan": 1,
+    "yorum": "Kapanışta yalnız ay sonu raporunu istedin. Bozuk jantlar o güne kadar çıkmaya devam eder."
+   },
+   {
+    "ad": "Bidon değişimi talimata yazılsın: hazırlanmamış bidon hatta takılmasın, ilk beş jant ayrıca kontrol edilsin.",
+    "puan": 3,
+    "yorum": "Kapanışta bidon hazırlığını talimata, ilk jantları kontrole bağladın."
+   }
+  ]
+ },
+ "ilkIstasyon": 2
+}

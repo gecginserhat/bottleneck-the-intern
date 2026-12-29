@@ -1,0 +1,1303 @@
+{
+ "id": "talas",
+ "birim": "Talaşlı imalat",
+ "surum": 1,
+ "tohum": 5209,
+ "firma": "Yeldere Jant",
+ "hedef": 132,
+ "netDakika": 480,
+ "katki": 850,
+ "gunler": [
+  "30 Mart Pazartesi",
+  "31 Mart Salı",
+  "1 Nisan Çarşamba",
+  "2 Nisan Perşembe",
+  "3 Nisan Cuma"
+ ],
+ "ilkDakika": 30,
+ "karsilama": "Bu hafta talaşlı imalattasın, yöneticin Nihat Karaca. Tezgâh hızlı çalışıyor ama göbek deliği ölçü dışı çıkan jantlar kapıdan dönüyor.",
+ "sureler": {
+  "gozlem": 30,
+  "olcum": 60,
+  "konusma": 20,
+  "kayit": 30,
+  "hesap": 10,
+  "mail": 15,
+  "danisman": 10
+ },
+ "takvim": [
+  {
+   "gun": 1,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Ekiple tanışma"
+  },
+  {
+   "gun": 1,
+   "dk": 420,
+   "sure": 45,
+   "ad": "Ölçü aletleri eğitimi"
+  },
+  {
+   "gun": 2,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah üretim toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah üretim toplantısı"
+  },
+  {
+   "gun": 4,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah üretim toplantısı"
+  },
+  {
+   "gun": 5,
+   "dk": 0,
+   "sure": 30,
+   "ad": "Sabah üretim toplantısı"
+  },
+  {
+   "gun": 3,
+   "dk": 390,
+   "sure": 60,
+   "ad": "Müşteri denetimi hazırlığı"
+  }
+ ],
+ "ayar": {
+  "robot": [
+   1,
+   1.4,
+   1,
+   1
+  ],
+  "takim": {
+   "aralik": 45
+  }
+ },
+ "gecmis": [
+  {
+   "gun": "23 Mar Pzt"
+  },
+  {
+   "gun": "24 Mar Sal"
+  },
+  {
+   "gun": "25 Mar Çar"
+  },
+  {
+   "gun": "26 Mar Per"
+  },
+  {
+   "gun": "27 Mar Cum"
+  }
+ ],
+ "ilkIstasyon": 1,
+ "olcut": {
+  "alan": "saglam",
+  "ad": "sağlam jant",
+  "yon": 1,
+  "konu": "Dünkü sonuç: {adet} sağlam jant",
+  "gunSonu": "Dün kapıdan {adet} sağlam jant geçti."
+ },
+ "hesapEtiket": {
+  "simdi": "Şu an günde sağlam jant",
+  "sonra": "Beklediğin günlük sağlam jant",
+  "katki": "Bir sağlam jantın katkısı, TL"
+ },
+ "sorun": [
+  {
+   "id": "olcu",
+   "metin": "Göbek deliği ölçü dışı çıkan jantlar kapıdan dönüyor, günde 132 sağlam jant çıkmıyor."
+  },
+  {
+   "id": "hiz",
+   "metin": "Tezgâh yavaş kesiyor, sıra birikiyor."
+  },
+  {
+   "id": "boya",
+   "metin": "Boyada kusurlu jant sayısı arttı."
+  }
+ ],
+ "dogruSorun": "olcu",
+ "nedenler": [
+  {
+   "id": "operator",
+   "ad": "Operatör ölçü ayarını yanlış giriyor"
+  },
+  {
+   "id": "uc",
+   "ad": "Kesici uç ömrünü aşıyor, aşındıkça delik kayıyor"
+  },
+  {
+   "id": "malzeme",
+   "ad": "Dökümden sert jant geliyor"
+  },
+  {
+   "id": "alet",
+   "ad": "Ölçü aleti yanlış gösteriyor"
+  },
+  {
+   "id": "isinma",
+   "ad": "Tezgâh sabah soğukken ölçü kaçırıyor"
+  }
+ ],
+ "kok": "uc",
+ "gozlem": [
+  null,
+  {
+   "soru": "Tezgâhta ne görüyorsun?",
+   "say": null,
+   "ad": "Tezgâh gözlemi",
+   "hazirla": "uc",
+   "kamera": 12,
+   "secenek": [
+    {
+     "id": "kisa",
+     "metin": "Sarı ışıkla durdu, operatör talaş temizliyor",
+     "dogru": [
+      "kisa",
+      0.06
+     ],
+     "not": "Tezgâh sarı ışıkla durdu, operatör talaş temizledi.",
+     "destek": []
+    },
+    {
+     "id": "uc",
+     "metin": "Operatör kapağı açtı, kesici ucu yenisiyle değiştiriyor",
+     "dogru": [
+      "uc",
+      0.06
+     ],
+     "not": "Operatör kesici ucu değiştirdi. Çıkardığı ucun kenarı yuvarlanmış, yüzeyi yanık. Ölçü ayarına dokunmadı.",
+     "destek": [
+      "uc"
+     ],
+     "curutur": [
+      "operator"
+     ]
+    },
+    {
+     "id": "ariza",
+     "metin": "Bakım ekibi başında, makine arızalı",
+     "dogru": [
+      "ariza",
+      0.4
+     ],
+     "not": "Tezgâh arızalıydı, bakım ekibi başındaydı.",
+     "destek": []
+    },
+    {
+     "id": "calisiyor",
+     "metin": "Hiç durmadan çalışıyor",
+     "dogru": [
+      "calisiyor",
+      0
+     ],
+     "not": "Tezgâh izlediğim sürede hiç durmadı.",
+     "destek": []
+    }
+   ]
+  },
+  null,
+  null
+ ],
+ "olcum": {
+  "kumpas": {
+   "cihaz": "kumpas",
+   "ad": "Delik çapını ölç",
+   "istasyon": [
+    1
+   ],
+   "acik": "Komparatörle paletteki jantlara bak",
+   "kamera": 12,
+   "soru": "Ölçüler nasıl değişiyor?",
+   "secenek": [
+    {
+     "id": "sabit",
+     "metin": "Hepsi aynı miktarda kaymış",
+     "not": "{n} jantın hepsinde benzer sapma var: {enaz} ile {enc} mikron arası.",
+     "destek": [
+      "operator",
+      "alet"
+     ]
+    },
+    {
+     "id": "dagin",
+     "metin": "Sapma rastgele, bir düzeni yok",
+     "not": "{n} jantta sapma rastgele: {enaz} ile {enc} mikron arası, {dis} tanesi sınır dışı.",
+     "destek": [
+      "malzeme"
+     ]
+    },
+    {
+     "id": "asinma",
+     "metin": "Jant jant büyüyor, yeni uç takılınca başa dönüyor",
+     "not": "{n} jant ölçtüm: sapma {enaz} mikrondan başlayıp {enc} mikrona büyüyor, yeni uçta sıfırlanıyor. Sınırı aşan en erken jant, ucun {ilkDis}. jantı.",
+     "destek": [
+      "uc"
+     ],
+     "curutur": [
+      "malzeme",
+      "alet",
+      "operator"
+     ]
+    },
+    {
+     "id": "normal",
+     "metin": "Hepsi sınırın içinde",
+     "not": "{n} jantın hepsi sınırın içinde, en büyük sapma {enc} mikron.",
+     "destek": [],
+     "curutur": [
+      "uc"
+     ]
+    }
+   ]
+  }
+ },
+ "tablolar": [
+  {
+   "id": "saglam",
+   "ad": "Saatlik sağlam jant",
+   "alt": "Kontrol kapısı",
+   "tur": "saglam",
+   "aciklama": "Ret sütunu göbek deliği ölçü dışı çıkan jantlardır.",
+   "kanit": [
+    {
+     "id": "kay.saglam.gun",
+     "metin": "Kapıdan günde ortalama {gunOrt} sağlam jant geçiyor, hedef 132.",
+     "destek": [],
+     "curutur": [],
+     "grup": "Gün",
+     "suz": {}
+    }
+   ],
+   "deger": "Sağlam",
+   "birim": "sağlam jant"
+  },
+  {
+   "id": "ret",
+   "ad": "Ölçü reti listesi",
+   "alt": "Kontrol kapısı, göbek deliği",
+   "tur": "olcuret",
+   "aciklama": "Operatör sütunu vardiya çizelgesinden gelir.",
+   "kanit": [
+    {
+     "id": "kay.ret.saat",
+     "metin": "Ölçü reti günün her saatinde var: 09.00'da {09.00}, 13.00'te {13.00}, 16.00'da {16.00}. Sabaha özgü değil.",
+     "destek": [],
+     "curutur": [
+      "isinma"
+     ],
+     "grup": "Saat",
+     "suz": {}
+    },
+    {
+     "id": "kay.ret.operator",
+     "metin": "Ölçü reti iki operatörde de var: {sira1} {deger1}, {sira2} {deger2}.",
+     "destek": [],
+     "curutur": [
+      "operator"
+     ],
+     "grup": "Operatör",
+     "suz": {}
+    },
+    {
+     "id": "kay.ret.gun",
+     "metin": "Günde ortalama {gunOrt} jant göbek deliğinden dönüyor.",
+     "destek": [],
+     "curutur": [],
+     "grup": "Gün",
+     "suz": {}
+    }
+   ],
+   "ekip": [
+    "M. Şen",
+    "S. Balcı"
+   ],
+   "deger": "Adet",
+   "birim": "ret"
+  },
+  {
+   "id": "uc",
+   "ad": "Uç değişim defteri",
+   "alt": "Tezgâhın yanında, elle tutuluyor",
+   "tur": "uc",
+   "aciklama": "Uç, işareti gelince değiştirilir.",
+   "kanit": [
+    {
+     "id": "kay.uc",
+     "metin": "Uç defterine göre uçlar hep {sira1} kullanılmış, {deger1} değişimin tamamı böyle.",
+     "destek": [
+      "uc"
+     ],
+     "curutur": [],
+     "grup": "Kullanım",
+     "suz": {}
+    },
+    {
+     "id": "kay.uc.gun",
+     "metin": "Günde ortalama {gunOrt} uç değişiyor.",
+     "destek": [],
+     "curutur": [],
+     "grup": "Gün",
+     "suz": {}
+    }
+   ],
+   "deger": "Adet",
+   "birim": "uç değişimi"
+  },
+  {
+   "id": "resim",
+   "ad": "Jant göbeği parça resmi",
+   "alt": "Teknik arşiv, JN-066",
+   "tur": "belge",
+   "aciklama": "Sapma yalnız artı yönde kabul edilir.",
+   "kanit": [
+    {
+     "id": "kay.resim",
+     "metin": "Resimde göbek deliği 66,60 mm, sapma en çok 0,05 mm (50 mikron). Sınır dışı parça sevk edilemiyor.",
+     "destek": [],
+     "curutur": []
+    }
+   ],
+   "cizim": "gobek",
+   "kolon": [
+    "Ölçü",
+    "İstenen"
+   ],
+   "satir": [
+    [
+     "Göbek deliği",
+     "Ø 66,60 +0,05 / 0"
+    ],
+    [
+     "Bijon deliği",
+     "5 × Ø 14"
+    ],
+    [
+     "1 mikron",
+     "0,001 mm"
+    ]
+   ]
+  },
+  {
+   "id": "katalog",
+   "ad": "Kesici uç kataloğu",
+   "alt": "Tedarikçi, alüminyum sayfası",
+   "tur": "belge",
+   "aciklama": "Süreler hassas delik işlemede, soğutma sıvısıyla.",
+   "kanit": [
+    {
+     "id": "kay.katalog",
+     "metin": "Uç kataloğu jantta kullandığımız malzeme için bir uca 25 ile 30 jant arası ömür veriyor.",
+     "destek": [
+      "uc"
+     ],
+     "curutur": []
+    }
+   ],
+   "kolon": [
+    "Uç",
+    "Malzeme",
+    "Ömür"
+   ],
+   "satir": [
+    [
+     "Kaplamasız",
+     "Alüminyum döküm",
+     "25-30 jant"
+    ],
+    [
+     "Kaplamalı",
+     "Alüminyum döküm",
+     "32-38 jant"
+    ],
+    [
+     "Kaplamasız",
+     "Saf alüminyum",
+     "45-55 jant"
+    ]
+   ]
+  },
+  {
+   "id": "sertlik",
+   "ad": "Döküm sertlik raporu",
+   "alt": "Laboratuvar, geçen hafta",
+   "tur": "belge",
+   "aciklama": "Kabul sınırı 75 ile 90 Brinell.",
+   "kanit": [
+    {
+     "id": "kay.sertlik",
+     "metin": "Geçen hafta dökülen jantların sertliği her gün sınırın içinde, 79 ile 82 arası.",
+     "destek": [],
+     "curutur": [
+      "malzeme"
+     ]
+    }
+   ],
+   "kolon": [
+    "Gün",
+    "Sertlik",
+    "Sonuç"
+   ],
+   "satir": [
+    [
+     "23 Mar Pzt",
+     "80",
+     "Uygun"
+    ],
+    [
+     "24 Mar Sal",
+     "79",
+     "Uygun"
+    ],
+    [
+     "25 Mar Çar",
+     "82",
+     "Uygun"
+    ],
+    [
+     "26 Mar Per",
+     "81",
+     "Uygun"
+    ],
+    [
+     "27 Mar Cum",
+     "80",
+     "Uygun"
+    ]
+   ]
+  },
+  {
+   "id": "fiyat",
+   "ad": "Teklif ve maliyet listesi",
+   "alt": "Satın alma, Mart 2026",
+   "tur": "maliyet",
+   "aciklama": "Kazanılan her sağlam jantın katkısı 850 TL alınır. Bir kesici uç 480 TL.",
+   "kanit": [],
+   "kolon": [
+    "İş",
+    "Bin TL",
+    "Ödeme"
+   ]
+  }
+ ],
+ "hesapTur": [
+  "uckar",
+  "kazanc"
+ ],
+ "hesaplar": [
+  {
+   "id": "uckar",
+   "ad": "Uçtan ne kazanıyoruz, retten ne kaybediyoruz?",
+   "alan": [
+    [
+     "uc",
+     "Günde az kullanılan uç"
+    ],
+    [
+     "fiyat",
+     "Bir ucun fiyatı, TL"
+    ],
+    [
+     "ret",
+     "Günde ölçü reti"
+    ],
+    [
+     "katki",
+     "Bir jantın katkısı, TL"
+    ]
+   ],
+   "adim": [
+    [
+     "kazanc",
+     "uc * fiyat"
+    ],
+    [
+     "kayip",
+     "ret * katki"
+    ]
+   ],
+   "metin": "Ucu uzun kullanmak günde {kazanc} TL kazandırıyor. {ret} ret ise günde {kayip} TL kaybettiriyor.",
+   "denetim": {
+    "fiyat": [
+     480,
+     0.02
+    ],
+    "ret": [
+     39,
+     0.2
+    ],
+    "katki": [
+     850,
+     0.02
+    ]
+   },
+   "kanit": {
+    "id": "hes.uckar",
+    "destek": [
+     "uc"
+    ],
+    "curutur": []
+   }
+  }
+ ],
+ "oneriler": [
+  {
+   "id": "egitim",
+   "istasyon": 1,
+   "neden": [
+    "operator"
+   ],
+   "ad": "Ölçü ayarını şifreyle kilitle, iki operatöre eğitim ver",
+   "maliyet": 14,
+   "odeme": "tek",
+   "etki": {
+    "takim": {
+     "gurultu": 4.6
+    }
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Şifreyi bilgi işlem koyuyor, eğitim yarın sabah yarım saat.",
+   "sonuc": {
+    "yok": "Ayar kilitli, eğitim verildi, kapıdan {adet} sağlam jant geçti. Öncesi {once}. Ayarı kimse kurcalamıyormuş.",
+    "az": "Eğitimden sonra {adet} sağlam jant, öncesi {once}. Ayar zaten doğruymuş, fark gün içindeki oynamadan."
+   }
+  },
+  {
+   "id": "isil",
+   "istasyon": 0,
+   "neden": [
+    "malzeme"
+   ],
+   "ad": "Dökümden sonra ek ısıl işlemle jantı yumuşat",
+   "maliyet": 55,
+   "odeme": "tek",
+   "etki": {
+    "takim": {
+     "gurultu": 4.8
+    }
+   },
+   "denenir": false,
+   "ilgili": "kalite",
+   "onay": "Fırında yer açıldı, bu gece bağlıyorlar.",
+   "sonuc": {
+    "yok": "Isıl işlemli jantlardan {adet} sağlam çıktı, öncesi {once}. Sertlik zaten sınırın içindeymiş, ölçü yine kaydı.",
+    "az": "Isıl işlemden sonra {adet} sağlam jant, öncesi {once}. Ölçü yine kayıyor."
+   }
+  },
+  {
+   "id": "komparator",
+   "istasyon": 1,
+   "neden": [
+    "alet"
+   ],
+   "ad": "Yeni dijital ölçü cihazı al",
+   "maliyet": 120,
+   "odeme": "tek",
+   "etki": {
+    "takim": {
+     "gurultu": 4.9
+    }
+   },
+   "denenir": false,
+   "ilgili": "kalite",
+   "onay": "Cihaz Deniz Hanım'ın istediği modeldi, bu akşam geliyor.",
+   "sonuc": {
+    "yok": "Yeni cihaz aynı ölçüleri gösterdi. Kapıdan {adet} sağlam jant geçti, öncesi {once}. 120 bine eskisinin doğru olduğunu öğrendik.",
+    "az": "Yeni cihazla {adet} sağlam jant, öncesi {once}. Cihaz aynı ölçüleri gösteriyor."
+   }
+  },
+  {
+   "id": "aralik",
+   "istasyon": 1,
+   "neden": [
+    "uc"
+   ],
+   "ad": "Kesici ucu daha erken, sabit bir jant sayısında değiştir",
+   "maliyet": 2.4,
+   "odeme": "gun",
+   "etki": {
+    "takim": {}
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Defterdeki sayıyı değiştiriyorum, tezgâhın sayacına da yazılıyor. Yarın sabahtan itibaren.",
+   "sonuc": {
+    "tuttu": "Kapıdan {adet} sağlam jant geçti, öncesi {once}. Uca günde birkaç bin daha verdik, kırka yakın jant kurtardık. İyi iş.",
+    "az": "Kapıdan {adet} sağlam jant geçti, öncesi {once}. Sayı arttı ama hedefe yetmedi. Ya son jantlar hâlâ sınır dışı ya da uç değiştirmekten kesmeye vakit kalmıyor.",
+    "yok": "Kapıdan {adet} sağlam jant geçti, öncesi {once}. Seçtiğin sayı işe yaramadı."
+   },
+   "girdi": "sayi",
+   "sayi": {
+    "yol": [
+     "takim",
+     "aralik"
+    ],
+    "ad": "Uç kaç jantta bir değişsin?",
+    "enAz": 4,
+    "enCok": 70,
+    "simdi": 45,
+    "metin": "Uç {g} jantta bir değişsin."
+   }
+  },
+  {
+   "id": "kaplama",
+   "istasyon": 1,
+   "neden": [
+    "uc"
+   ],
+   "ad": "Kaplamalı uca geç, değişim aralığını aynı bırak",
+   "maliyet": 4.5,
+   "odeme": "gun",
+   "etki": {
+    "takim": {
+     "egim": 0.4,
+     "hiz": 0.02
+    }
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Kaplamalı uçtan bir kutu numune vardı, yarın onu takıyoruz.",
+   "sonuc": {
+    "tuttu": "Kaplamalı uçla {adet} sağlam jant, öncesi {once}.",
+    "az": "Kaplamalı uçla {adet} sağlam jant, öncesi {once}. Ret azaldı ama son jantlar yine sınır dışı. Uç dayanıklı, kırk beş janta yine yetmiyor.",
+    "yok": "Kaplamalı uçla {adet} sağlam jant, öncesi {once}. Uç kırk beş janta yetmiyor."
+   }
+  },
+  {
+   "id": "isit",
+   "istasyon": 1,
+   "neden": [
+    "isinma"
+   ],
+   "ad": "Vardiyadan önce tezgâhı yarım saat boşta ısıt",
+   "maliyet": 4,
+   "odeme": "gun",
+   "etki": {
+    "takim": {
+     "bas": 7
+    }
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Murat yarın yarım saat erken gelecek.",
+   "sonuc": {
+    "yok": "Tezgâh ısınmış başladı, {adet} sağlam jant çıktı. Öncesi {once}. Ret yine gün boyu sürdü.",
+    "az": "Isıtmayla {adet} sağlam jant, öncesi {once}. Ret yine gün boyu sürdü."
+   }
+  },
+  {
+   "id": "mesai",
+   "istasyon": -1,
+   "neden": [
+    "operator",
+    "uc",
+    "malzeme",
+    "alet",
+    "isinma"
+   ],
+   "ad": "Her gün 2 saat fazla mesai yap",
+   "maliyet": 46,
+   "odeme": "gun",
+   "etki": {
+    "mesai": 120
+   },
+   "denenir": true,
+   "ilgili": "operator",
+   "onay": "Mesai yazıyorum. Ret oranı aynı kalırsa çöpe giden de artar, bunu bil.",
+   "sonuc": {
+    "tuttu": "Mesaiyle {adet} sağlam jant, öncesi {once}. Ret de arttı, üstüne günde 46 bin mesai.",
+    "az": "Mesaiyle {adet} sağlam jant, öncesi {once}. Ret de arttı, üstüne günde 46 bin mesai ödüyoruz.",
+    "yok": "Mesaiye rağmen {adet} sağlam jant, öncesi {once}."
+   }
+  }
+ ],
+ "kararlar": [
+  {
+   "id": "onay",
+   "ad": "Kalıcı uygulama onayı",
+   "cumle": "Uygun görürseniz yarın sabah uygulanması için onayınızı rica ederim."
+  },
+  {
+   "id": "deneme",
+   "ad": "Bir vardiyalık deneme izni",
+   "cumle": "Yarın bir vardiya denemek için izninizi rica ederim. Sonucu akşam sayıyla paylaşırım."
+  },
+  {
+   "id": "bilgi",
+   "ad": "Yalnız bilgi veriyorum",
+   "cumle": "Bilginize sunarım."
+  }
+ ],
+ "yonetici": "mudur",
+ "kurallar": {
+  "bilgi": "Notunu aldım. Karar isteyeceksen önerini, maliyetini ve ne kazanacağımızı da yaz.",
+  "bilgiKanitli": "Takip ettiğini görmek iyi. Bulduğunun üstüne git, ikinci bir yerden de doğrula.",
+  "kanitYok": "Bunu neye dayanarak söylüyorsun? Sahada ne gördün, ne ölçtün, onu yaz. Kanaatle hat değiştirmem.",
+  "nedenYok": "Öneriyi yazmışsın ama delik neden kayıyor, onu yazmamışsın. Önce nedenini söyle, sonra çözümü konuşalım.",
+  "nedenUymuyor": "Neden olarak \"{neden}\" diyorsun, önerin ise \"{oneri}\". İkisi birbirini tutmuyor. Kafanda netleştir, öyle yaz.",
+  "kanitUymuyor": "Eklediğin bulgular \"{neden}\" demiyor. Hangi kanıt bunu gösteriyor? Bir daha bak.",
+  "kanitCelisiyor": "Eklediğin bulgulardan biri kendi söylediğini çürütüyor: \"{kanit}\". Önce bunu açıkla.",
+  "guvenilmez": "\"{kanit}\" yazmışsın. Ben de indim baktım, bu sayı tutmuyor. Tekrar say, tekrar ölç. Yanlış rakamla karar vermem.",
+  "tekKanit": "Tek bulguyla kalıcı değişiklik yapmam. Bunu başka bir yerden de doğrula: ölçtüysen kayda bak, konuştuysan sahaya in. Ya da bir vardiyalık deneme iste.",
+  "tekKaynak": "Bulguların hepsi aynı yerden geliyor. Başka bir kaynaktan da doğrula: saha, kayıt, ölçüm, insan. İkisi aynı şeyi söylerse konuşuruz.",
+  "rakamYok": "Ne kadar kazanacağız, kaça mal olacak? Günde kaç sağlam jant fazla geçer, bana onu yaz.",
+  "rakamYanlisTur": "Bu hesap güzel ama sorumun cevabı değil. Günde kaç sağlam jant kazanıyoruz, kaç lira ediyor?",
+  "rakamBaz": "Bugünkü sayıyı günde {yazilan} sağlam jant almışsın. Kapıda {gercek} görünüyor. Hesabını düzelt.",
+  "rakamUcuk": "Günde {yazilan} sağlam jant bekliyorsun. Bu hat o sayıyı görmedi.",
+  "rakamEksi": "Beklediğin sayı bugünkünden yüksek değil. O zaman neden yapalım?",
+  "maliyetYok": "Maliyetini yazmamışsın. Satın almanın listesine baktın mı?",
+  "maliyetYanlis": "Maliyete {yazilan} demişsin, satın alma başka söylüyor. Listeyi aç, tekrar yaz.",
+  "denenmez": "Bunun denemesi olmaz, ya alırız ya almayız. Onay istiyorsan kazancını ve kanıtını koy.",
+  "tekrar": "Bunu zaten uyguladık. Yeni bir şeyin varsa onu yaz.",
+  "denemeOnay": "Bir vardiya için tamam. {onay} Akşam sayıya bakarız.",
+  "denemeKalici": "Deneme sayıyı artırdı, geri almıyoruz. Kalıcı olarak böyle devam.",
+  "denemeGeri": "Denemeyi geri aldık, eski ayarla devam.",
+  "bilgisiz": "Bir de şunu unutma: bu iş {kisi} tarafını ilgilendiriyor, bundan sonra bilgiye ekle.",
+  "onayKapanis": "Sonucu yarın akşam sayıdan okuruz.",
+  "girdiYok": "Ucu daha erken değiştirelim diyorsun. Kaç jantta bir? Sayıyı yaz.",
+  "girdiUcuk": "{yazilan} jant yazmışsın. Bu sayı ya ucun ömründen çok fazla ya da operatör uç değiştirmekten iş yapamaz.",
+  "girdiAyni": "Yazdığın sayı bugünkü sayı. Neyi değiştiriyoruz?"
+ },
+ "yanlisKisi": {
+  "operator": "Ben defterde yazan sayıya uyarım, değiştirmek bana düşmez. Nihat Bey'e yaz. Paydosta gördüm mailini.",
+  "kalite": "Selam, ben ölçerim, tezgâhın çalışma şekline üretim karar verir. Nihat Bey'e yönlendirmen lazım.",
+  "bakim": "Merhaba, tezgâh arızalı değil, bu üretimin kararı. Nihat Bey'e yazman gerekiyor.",
+  "ik": "Merhaba, bu konuda yöneticin Nihat Bey. Ona iletmelisin.",
+  "planlama": "Merhaba, karar Nihat Bey'in. Sağlam jant sayısı değişirse bana da haber ver."
+ },
+ "kisiler": [
+  {
+   "id": "mudur",
+   "ad": "Nihat Karaca",
+   "unvan": "Üretim müdürü",
+   "hitap": "Nihat Bey",
+   "guven": 40,
+   "yer": 0,
+   "nokta": "Orta masada",
+   "musait": [
+    [
+     30,
+     150
+    ],
+    [
+     300,
+     540
+    ]
+   ],
+   "mesgul": "Nihat Bey toplantıda. 11.30'a kadar ya da 14.00'ten sonra orta masada olur.",
+   "selam": [
+    "Söyle, kısa olsun.",
+    "Buyur.",
+    "Gel, ne buldun?"
+   ],
+   "sorular": [
+    {
+     "id": "durum",
+     "soru": "Ölçü sorununu sizden dinleyebilir miyim?",
+     "cevap": "Tezgâh günde 140 kesiyor, kapıdan yüz tane geçiyor. Yarısı operatörün ayarından derim. Rakam getir.",
+     "guven": 4,
+     "kanit": {
+      "id": "kon.mudur.durum",
+      "metin": "Nihat Bey: Tezgâh günde 140 jant kesiyor, yüz kadarı kapıdan geçiyor. Operatörün ayarından şüpheleniyor.",
+      "destek": [
+       "operator"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "uc",
+     "soru": "Uçlar neden 45 jantta bir değişiyor?",
+     "cevap": "Ocakta uca çok para gidiyordu. Otuzda değişiyordu, kırk beşe çıkardık. Ayda elli bin tasarruf etti. O zamandan beri ret... Dur, o da ocakta mı başladı?",
+     "guven": 8,
+     "kanit": {
+      "id": "kon.mudur.uc",
+      "metin": "Nihat Bey: Tasarruf için uç değişimi ocakta 30 janttan 45 janta çıkarılmış. Ret artışı da o zamana denk geliyor.",
+      "destek": [
+       "uc"
+      ],
+      "curutur": [
+       "malzeme"
+      ],
+      "ayrinti": true
+     },
+     "kosul": {
+      "kanit": [
+       "kay.uc",
+       "kay.katalog",
+       "cih.kumpas.1",
+       "kon.operator.uc"
+      ]
+     }
+    },
+    {
+     "id": "mail",
+     "soru": "Öneri yazarsam sizin için en önemlisi ne?",
+     "cevap": "Kaç sağlam jant, kaç lira, neye dayanıyor. Üç satırda anlat.",
+     "guven": 4
+    },
+    {
+     "id": "suc",
+     "soru": "Bu işi sizin tasarruf kararınız mı bozdu?",
+     "cevap": "O karar o günün rakamıyla alındı. Elinde yenisi varsa göster, yoksa bu cümleyi kurma.",
+     "guven": -14
+    }
+   ]
+  },
+  {
+   "id": "operator",
+   "ad": "Murat Şen",
+   "unvan": "Tezgâh operatörü",
+   "hitap": "Murat",
+   "guven": 36,
+   "yer": 2,
+   "nokta": "Tezgâhın kumandasında",
+   "musait": [
+    [
+     0,
+     540
+    ]
+   ],
+   "mesgul": "",
+   "selam": [
+    "Buyur, elim işte ama söyle.",
+    "Gel, ne lazım?",
+    "Geldin mi, bak sana ne göstereceğim."
+   ],
+   "sorular": [
+    {
+     "id": "tanis",
+     "soru": "Kolay gelsin. Ölçü ayarını nasıl yaptığını izleyebilir miyim?",
+     "cevap": "Sabah mastarla sıfırlarım, sonra dokunmam. Ayar değişikliğini makine kaydeder, bak, bu hafta hiç yok.",
+     "guven": 10,
+     "kanit": {
+      "id": "kon.operator.ayar",
+      "metin": "Murat: Ölçü ayarı sabah mastarla sıfırlanıyor, gün içinde kimse değiştirmiyor. Makine kaydı da bunu gösteriyor.",
+      "destek": [],
+      "curutur": [
+       "operator"
+      ]
+     }
+    },
+    {
+     "id": "uc",
+     "soru": "Ucu değiştirme vaktine nasıl karar veriyorsun?",
+     "cevap": "Defterde 45 yazıyor, 45. Eskiden 30 idi. Son on beş jantta sesi değişiyor, yüzey de matlaşıyor. Söyledim, uç pahalı dediler.",
+     "guven": 7,
+     "kanit": {
+      "id": "kon.operator.uc",
+      "metin": "Murat: Uç eskiden 30 jantta değişiyordu, şimdi 45. Son on beş jantta kesme sesi değişiyor, yüzey matlaşıyor.",
+      "destek": [
+       "uc"
+      ],
+      "curutur": []
+     }
+    },
+    {
+     "id": "sabah",
+     "soru": "Sabah ilk jantlarda ölçü kaçıyor mu?",
+     "cevap": "Yok, sabah ucu yeni takmışsam en iyi jantlar onlar olur.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.operator.sabah",
+      "metin": "Murat: Sabahın ilk jantlarında ölçü sorunu yok, uç yeniyse en iyileri onlar.",
+      "destek": [
+       "uc"
+      ],
+      "curutur": [
+       "isinma"
+      ]
+     },
+     "kosul": {
+      "soruldu": [
+       "operator.uc"
+      ],
+      "guven": 42
+     }
+    },
+    {
+     "id": "suc",
+     "soru": "Ayarı yanlış giriyor olabilir misin?",
+     "cevap": "Kaydı orada, aç bak. Suçlu arıyorsan yanlış kapıdasın.",
+     "guven": -14
+    }
+   ]
+  },
+  {
+   "id": "kalite",
+   "ad": "Deniz Yalın",
+   "unvan": "Kalite mühendisi",
+   "hitap": "Deniz Hanım",
+   "guven": 46,
+   "yer": 3,
+   "nokta": "Kontrol kapısının yanında",
+   "musait": [
+    [
+     60,
+     540
+    ]
+   ],
+   "mesgul": "Deniz Hanım laboratuvarda, 10.00'da kapının yanında olur.",
+   "selam": [
+    "Merhaba. Verilere baktın mı?",
+    "Merhaba, buyur.",
+    "Gel, birlikte bakalım."
+   ],
+   "sorular": [
+    {
+     "id": "alet",
+     "soru": "Ölçü aletine ne kadar güvenebiliriz?",
+     "cevap": "Komparatör şubatta kalibre edildi. Her sabah mastarla kontrol ediyorum, sapması iki mikronu geçmiyor.",
+     "guven": 5,
+     "kanit": {
+      "id": "kon.kalite.alet",
+      "metin": "Deniz Hanım: Ölçü aleti şubatta kalibre edildi, her sabah mastarla kontrol ediliyor, sapması 2 mikronu geçmiyor.",
+      "destek": [],
+      "curutur": [
+       "alet"
+      ]
+     }
+    },
+    {
+     "id": "sira",
+     "soru": "Dönen jantlar arka arkaya mı geliyor, dağınık mı?",
+     "cevap": "İlginç, arka arkaya. On, on beş tane üst üste dönüyor, sonra uzun süre hiç dönmüyor. Rastgele olsa böyle olmazdı.",
+     "guven": 6,
+     "kanit": {
+      "id": "kon.kalite.sira",
+      "metin": "Deniz Hanım: Ölçü retleri dağınık değil, 10-15 jant üst üste dönüyor, sonra uzun süre hiç dönmüyor.",
+      "destek": [
+       "uc"
+      ],
+      "curutur": [
+       "malzeme"
+      ]
+     }
+    },
+    {
+     "id": "kurtar",
+     "soru": "Dönen jant kurtarılabiliyor mu?",
+     "cevap": "Delik büyükse hayır, eritip yeniden döküyoruz. Bütün emek gidiyor.",
+     "guven": 3
+    }
+   ]
+  }
+ ],
+ "digerKisiler": [
+  {
+   "id": "bakim",
+   "ad": "Gülay Ersöz",
+   "unvan": "Bakım şefi",
+   "hitap": "Gülay Hanım"
+  },
+  {
+   "id": "ik",
+   "ad": "Pelin Sarı",
+   "unvan": "İnsan kaynakları",
+   "hitap": "Pelin Hanım"
+  },
+  {
+   "id": "planlama",
+   "ad": "Okan Tezel",
+   "unvan": "Planlama uzmanı",
+   "hitap": "Okan Bey"
+  },
+  {
+   "id": "danisman",
+   "ad": "Feride Uluğ",
+   "unvan": "Danışman mühendis",
+   "hitap": "Feride Hanım",
+   "yazilmaz": true
+  },
+  {
+   "id": "sistem",
+   "ad": "Bilgi işlem",
+   "unvan": "Otomatik ileti",
+   "hitap": "",
+   "yazilmaz": true
+  }
+ ],
+ "postalar": [
+  {
+   "id": "gorev",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "mudur",
+   "konu": "Bu haftaki işin: göbek deliği",
+   "metin": "{ad},\n\nTezgâh hızlı, günde 140 jant kesiyor. Kapıdan ise yüz kadarı geçiyor, gerisi göbek deliği ölçü dışı diye dönüyor. Hedef günde 132 sağlam jant.\n\nHerkes bir şey söylüyor: operatör, döküm, ölçü aleti. Komparatör sende, parça resmi arşivde.\n\nCumaya kadar:\n1. Delik neden kayıyor.\n2. Kanıtın ne.\n3. Ne yapalım, kaça mal olur, günde kaç sağlam jant getirir.\n\nNihat Karaca"
+  },
+  {
+   "id": "milIyi",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "bakim",
+   "konu": "Hiza ölçümü",
+   "kosul": {
+    "birim": [
+     "mil",
+     true
+    ]
+   },
+   "metin": "Merhaba {ad},\n\nTezgâh iki haftadır korumadan durmadı, rulman hâlâ aynı. Yeni işinde kolay gelsin.\n\nGülay"
+  },
+  {
+   "id": "milKotu",
+   "gun": 1,
+   "dk": 30,
+   "kimden": "bakim",
+   "konu": "Tezgâhın titreşimi",
+   "kosul": {
+    "birim": [
+     "mil",
+     false
+    ]
+   },
+   "metin": "Merhaba {ad},\n\nSenden sonra motorun eksenini lazerle ölçtük, 0,32 mm kaçıkmış. Hizaladık, titreşim bitti. Dosyan açıktı, kapattım. Kolay gelsin.\n\nGülay"
+  },
+  {
+   "id": "kalite1",
+   "gun": 1,
+   "dk": 180,
+   "kimden": "kalite",
+   "konu": "Geçen haftanın sayısı",
+   "metin": "Merhaba {ad},\n\nGeçen hafta göbek deliğinden dönen jantları Kayıtlar'a ekledim. Listeyi saate ve operatöre göre toplayabilirsin. Günlerin ortalaması yanıltabilir, sıraya da bak.\n\nDeniz"
+  },
+  {
+   "id": "mudur2",
+   "gun": 2,
+   "dk": 30,
+   "kimden": "mudur",
+   "konu": "Dün",
+   "metin": "{ad},\n\nDün {dun} sağlam jant. Akşama iki satır yaz: ne ölçtün, neyi eledin.\n\nNihat"
+  },
+  {
+   "id": "okan1",
+   "gun": 2,
+   "dk": 120,
+   "kimden": "planlama",
+   "konu": "Sağlam jant sayısı",
+   "metin": "Merhaba {ad},\n\nPlana günde 140 yazıyorum ama müşteriye giden yüz. Hangisini yazayım?\n\nOkan",
+   "yanit": [
+    {
+     "ad": "Kapıdan geçeni yazın, günde yaklaşık {ort}. Değişirse haber veririm.",
+     "sure": 5,
+     "puan": 2,
+     "cevap": "Güzel, gerçek sayıyla çalışmak rahatlattı."
+    },
+    {
+     "ad": "140 yazın, bu hafta düzelir.",
+     "sure": 0,
+     "puan": -2,
+     "cevap": "Yazdım, akşam açık verdik. Bir dahakine kesin sayı isterim."
+    }
+   ]
+  },
+  {
+   "id": "murat1",
+   "gun": 2,
+   "dk": 300,
+   "kimden": "operator",
+   "konu": "eski uçlar",
+   "metin": "Kolay gelsin. Çıkan uçları kutuda biriktiriyorum, 30 jantlık ve 45 jantlık var. Yan yana koyunca farkı görürsün.\n\nMurat",
+   "yanit": [
+    {
+     "ad": "Geliyorum, büyüteçle birlikte bakalım.",
+     "sure": 30,
+     "puan": 2,
+     "kanit": {
+      "id": "istek.uc",
+      "kaynak": "saha",
+      "metin": "Murat ile uçlara büyüteçle baktım: 30 jantlık uçta kenar keskin, 45 jantlık uçta yarım milimetreye yakın aşınma var.",
+      "destek": [
+       "uc"
+      ],
+      "curutur": [
+       "operator"
+      ]
+     },
+     "cevap": "Fotoğrafını da çek, bana kimse inanmıyordu."
+    },
+    {
+     "ad": "Teşekkürler, şimdilik bakamıyorum.",
+     "sure": 0,
+     "puan": 1,
+     "cevap": "Kutu burada, ne zaman istersen."
+    }
+   ]
+  },
+  {
+   "id": "yemek",
+   "gun": 2,
+   "dk": 180,
+   "kimden": "sistem",
+   "konu": "Otopark düzenlemesi",
+   "metin": "Çarşamba günü arka otopark asfaltlanacaktır. Araçların ön otoparka bırakılması rica olunur.\n\nBu ileti otomatik gönderilmiştir."
+  },
+  {
+   "id": "mudur3",
+   "gun": 3,
+   "dk": 60,
+   "kimden": "mudur",
+   "konu": "Öneri",
+   "kosul": {
+    "oneriYok": true
+   },
+   "metin": "{ad},\n\nHâlâ bir öneri görmedim. Bugün yazarsan yarın uygularız, sonucu hafta bitmeden görürsün.\n\nNihat"
+  },
+  {
+   "id": "ik1",
+   "gun": 4,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Staj ara görüşmesi",
+   "metin": "Merhaba {ad},\n\nİkinci birimin bitiyor. Sunumundan önce on dakikalık bir görüşme yapalım, sana hangi saat uyar?\n\nPelin",
+   "yanit": [
+    {
+     "ad": "Cuma 15.00 benim için uygun.",
+     "sure": 5,
+     "puan": 1,
+     "cevap": "Takvime yazdım, görüşürüz."
+    },
+    {
+     "ad": "Haftaya haberleşelim.",
+     "sure": 0,
+     "puan": 0,
+     "cevap": "Peki, pazartesi yazarım."
+    }
+   ]
+  },
+  {
+   "id": "ik2",
+   "gun": 5,
+   "dk": 30,
+   "kimden": "ik",
+   "konu": "Birim değerlendirmen bugün",
+   "metin": "Merhaba {ad},\n\nTalaşlı imalattaki haftan bugün bitiyor. Akşam Nihat Bey değerlendirmeni yazacak. Defterini tamamlamayı unutma.\n\nPelin"
+  }
+ ],
+ "ipuclari": [
+  {
+   "kosulYok": [
+    "kay.ret.saat",
+    "kay.ret.operator"
+   ],
+   "metin": "Ret listesini önce saate, sonra operatöre göre topla. Suçlanan saat ya da kişi gerçekten öne çıkıyor mu?"
+  },
+  {
+   "kosulYok": [
+    "cih.kumpas.1",
+    "kon.kalite.sira"
+   ],
+   "metin": "Tek tek jantlara değil, sıraya bak. Paletteki jantları çıkış sırasıyla ölç. Sapma rastgele mi, bir yöne mi gidiyor, nerede başa dönüyor?"
+  },
+  {
+   "kosulYok": [
+    "kay.uc",
+    "kay.katalog",
+    "kon.operator.uc"
+   ],
+   "metin": "Başa döndüğü anda tezgâhta ne değişiyor? O şeyin defterini ve katalogdaki ömrünü yan yana koy."
+  },
+  {
+   "kosulYok": [],
+   "metin": "Elinde yeterince şey var. Önereceğin sayıyı ölçümündeki sınırı aşan ilk janttan çıkar. Çok erken değiştirmek de zaman yer."
+  }
+ ],
+ "yorumlar": [
+  {
+   "yoksa": [
+    "cih.kumpas.1"
+   ],
+   "metin": "Jantları çıkış sırasıyla ölçmedin. Sapmanın uçla birlikte büyüdüğünü en açık o gösteriyordu."
+  },
+  {
+   "yoksa": [
+    "kay.uc",
+    "kon.operator.uc",
+    "kon.mudur.uc"
+   ],
+   "metin": "Ucun kaç jantta bir değiştiğine bakmadın. Sorun, ocakta değişen o sayıdaydı."
+  },
+  {
+   "yoksa": [
+    "kay.katalog"
+   ],
+   "metin": "Uç kataloğunu açmadın. Ömür orada yazıyordu."
+  },
+  {
+   "yoksa": [
+    "kay.ret.operator",
+    "kon.operator.ayar"
+   ],
+   "metin": "Operatörü eleyecek kayda bakmadın. İki operatörde de aynı ret vardı."
+  }
+ ],
+ "guvenYorumu": {
+  "kisi": "operator",
+  "esik": 50,
+  "metin": "Murat ucun sesini sana anlattı. Suçlanan kişiyi dinlediğin için doğru yere baktın."
+ },
+ "sonYazi": {
+  "iyi": "Tasarruf diye aldığım kararın kaça patladığını bana rakamla gösterdin, kimseyi de suçlamadın. Bunu hatırlarım.",
+  "eh": "Sonuca ulaştın. Dosyanda eksikler var, aşağıya yazdım.",
+  "sayi": "Sayı yükseldi ama deliğin neden kaydığını bana sağlam gösteremedin.",
+  "kotu": "Kapıdan geçen jant sayısı hedefe ulaşmadı. Neyi kaçırdığını aşağıya yazdım.",
+  "baslik": "Kapıdan geçen sağlam jant",
+  "birim": "jant"
+ },
+ "yontem": {
+  "ad": "Takım ömrü ve aşınma takibi",
+  "anlat": "Kesici uç aşındıkça ölçü bir yöne doğru kayar ve kayma giderek hızlanır. Uç, ölçü sınırı aşmadan değiştirilir. Çok erken değiştirmek zaman ve uç harcar, geç değiştirmek ret üretir. Ömür ile kesme hızı arasındaki ilişkiyi Taylor denklemi verir. Ölçüleri sırayla çizip kaymayı görmeye kontrol grafiği denir.",
+  "formul": [
+   {
+    "ad": "Uç ömrü",
+    "f": "ölçü sınırına ulaşana kadar işlenen jant",
+    "o": "sınır {tol} mm, ilk sınır dışı jant {omur}. janttan sonra başlıyor"
+   },
+   {
+    "ad": "Değişim aralığı",
+    "f": "uç ömrü × güvenlik payı",
+    "o": "{omur} × 0,85 = yaklaşık {emniyetli} jant. Fabrikada {aralik} kullanılıyordu"
+   },
+   {
+    "ad": "Taylor denklemi",
+    "f": "V × Tⁿ = C",
+    "o": "V kesme hızı, T ömür. Hız artınca ömür katlanarak kısalır"
+   },
+   {
+    "ad": "Kayıp",
+    "f": "günlük ret × jantın katkısı",
+    "o": "{retGun} ret × 850 TL"
+   }
+  ]
+ },
+ "kapanis": {
+  "soru": "Uç değişim sayısı bir daha yanlış yere kaymasın diye ne öneriyorsun?",
+  "secenek": [
+   {
+    "ad": "Uç masrafı ay sonunda raporlansın.",
+    "puan": 1,
+    "yorum": "Kapanışta yalnız uç masrafını izledin. Zaten bu sayıya bakıldığı için aralık uzatılmıştı."
+   },
+   {
+    "ad": "Her on jantta bir ölçü alınıp grafiğe işlensin, sınıra yaklaşınca uç değişsin. Uç masrafı ile ret aynı raporda dursun.",
+    "puan": 3,
+    "yorum": "Kapanışta kararı ölçüye bağladın, masraf ile reti yan yana koydun. Bir daha biri için öteki feda edilmez."
+   },
+   {
+    "ad": "Operatör sesi değişince ucu değiştirsin.",
+    "puan": 0,
+    "yorum": "Kapanışta kararı kulağa bıraktın. Murat duyar, yeni gelen duymaz."
+   }
+  ]
+ }
+}

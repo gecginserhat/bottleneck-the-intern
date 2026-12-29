@@ -1,0 +1,89 @@
+{
+ "birimler": [
+  {
+   "id": "uretim",
+   "ad": "Üretim",
+   "dosya": "uretim.json",
+   "hazir": true
+  },
+  {
+   "id": "kalite",
+   "ad": "Kalite",
+   "dosya": "kalite.json",
+   "hazir": true
+  },
+  {
+   "id": "bakim",
+   "ad": "Bakım",
+   "dosya": "bakim.json",
+   "hazir": true
+  },
+  {
+   "id": "planlama",
+   "ad": "Planlama",
+   "hazir": true,
+   "dosya": "planlama.json"
+  },
+  {
+   "id": "depo",
+   "ad": "Depo ve satın alma",
+   "hazir": true,
+   "dosya": "depo.json"
+  },
+  {
+   "id": "mil",
+   "ad": "Mekanik bakım",
+   "dosya": "mil.json",
+   "hazir": true,
+   "dal": "makine"
+  },
+  {
+   "id": "talas",
+   "ad": "Talaşlı imalat",
+   "dosya": "talas.json",
+   "hazir": true,
+   "dal": "makine"
+  },
+  {
+   "id": "sinyal",
+   "ad": "Otomasyon",
+   "dosya": "sinyal.json",
+   "hazir": true,
+   "dal": "elektrik"
+  },
+  {
+   "id": "enerji",
+   "ad": "Enerji ve pano",
+   "dosya": "enerji.json",
+   "hazir": true,
+   "dal": "elektrik"
+  },
+  {
+   "id": "final",
+   "ad": "Final sunumu",
+   "hazir": true,
+   "dosya": "final.json",
+   "final": true
+  }
+ ],
+ "dallar": [
+  {
+   "id": "endustri",
+   "ad": "Endüstri",
+   "hazir": true,
+   "arac": "Zaman etüdü, süreç haritası, Pareto, stok ve kapasite hesabı"
+  },
+  {
+   "id": "makine",
+   "ad": "Makine",
+   "hazir": true,
+   "arac": "Titreşim ve sıcaklık ölçümü, teknik resim, aşınma, bakım planı"
+  },
+  {
+   "id": "elektrik",
+   "ad": "Elektrik-Elektronik",
+   "hazir": true,
+   "arac": "Sensör kaydı, pano, enerji ölçümü, otomasyon mantığı"
+  }
+ ]
+}

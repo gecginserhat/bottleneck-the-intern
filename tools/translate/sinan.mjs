@@ -1,0 +1,2 @@
+import * as acorn from 'acorn';import fs from 'fs';import path from 'path';let n=0;
+const gez=d=>{for(const x of fs.readdirSync(d,{withFileTypes:true})){const f=path.join(d,x.name);if(x.isDirectory()){if(!['node_modules','.git','tools'].includes(x.name))gez(f)}else if(f.endsWith('.js')){n++;const k=fs.readFileSync(f,'utf8');try{acorn.parse(k,{ecmaVersion:'latest',sourceType:'module'})}catch(e){console.log(f,e.message,k.slice(e.pos-160,e.pos+60))}}}};gez(new URL('../../',import.meta.url).pathname);console.log(n,'dosya ayrıştırıldı');
